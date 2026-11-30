@@ -1,8 +1,289 @@
 {
-  "updated": "2026-11-29 00:40:46 UTC",
+  "updated": "2026-11-30 01:22:58 UTC",
   "total": 50,
   "source": "PubMed (NCBI E-utilities)",
   "papers": [
+    {
+      "id": "pmid-43107336",
+      "pmid": "43107336",
+      "doi": "10.1016/j.ijnsa.2026.100747",
+      "title": "Identifying moderators and characterizing responder subgroups of complementary and integrative health treatment among active-duty service members with chronic pain: A secondary analysis of a quasi-experimental cohort study using a causal forest approach.",
+      "journal": "International journal of nursing studies advances",
+      "pub_date": "2027-06-01",
+      "authors": "Shimada S, Wi D, Flynn DM, Park C, Shiba K, Ledesma S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107336/",
+      "abstract": "Complementary and integrative health treatments (e.g., acupuncture, yoga) are widely used for chronic pain, yet the characteristics of individuals with chronic pain who are most likely to benefit from these treatments and the moderators of treatment effects remain poorly understood.\nTo identify moderators of complementary and integrative health treatment effects and characterize the subgroups of individuals most likely to benefit from these treatments.\nSecondary analysis of a quasi-experimental cohort design.\nSixteen US Military Health System pain specialty clinics.\nA total of 4612 active-duty service members, aged ≥ 17 years, receiving treatment for chronic pain between 2014 and 2023.\nUsing a machine-learning causal forest approach, we developed three prediction models of the conditional average treatment effect of complementary and integrative health treatment on the pain impact score at 6 months after initial assessment, stratified by the number of complementary and integrative health sessions received. We examined potential moderators using variable importance rankings, conditional average treatment effect-covariate scatter plots, and best linear projection. To characterize who is most likely to benefit, participants were stratified into high-benefit and low-benefit subgroups based on the estimated conditional average treatment effect, and their baseline characteristics were compared.\nA statistically significant average treatment effect on pain impact reduction and heterogeneity of treatment effect was observed only in the high-dose model (≥ 12 sessions; average treatment effect = -0.76 [-1.47, -0.04]). Conditional average treatment effect-covariate scatter plots revealed non-linear, U-shaped moderation patterns for covariates (e.g., sleep impairment, anxiety, and anger). Compared with the low-benefit subgroup, the high-benefit subgroup presented with greater sleep impairment (64.42 vs. 58.27; d = 0.68), anxiety (59.12 vs. 52.84; d = 0.60), anger (57.08 vs. 50.76; d = 0.55), and fatigue (62.04 vs. 57.24; d = 0.52), and lower physical function (38.05 vs. 40.35; d = -0.39) (all p < 0.001).\nThe causal forest approach revealed heterogeneity in the effects of complementary and integrative health treatment on chronic pain among active-duty service members. Treatment effectiveness appeared to be moderated by baseline characteristics in a potentially U-shaped manner, with participants with moderate symptom severity showing the greatest estimated benefit. These findings provide nurses and interdisciplinary care teams with evidence to inform individualized chronic pain management.\nNot registered.",
+      "first_seen": "2026-11-30 01:22:58 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
+      "title_ko": "현역 군인의 만성 통증에서 보완·통합의료 치료의 반응자 하위군과 조절요인 규명: 인과포리스트를 이용한 준실험 코호트 연구의 2차 분석",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Cohort",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "만성 통증이 있는 현역 군인에서 보완·통합의료 치료의 효과를 가장 잘 예측하는 조절요인과 반응자 하위군이 무엇인지 평가했다.",
+        "methods": "미국 군보건체계 통증 전문클리닉 16곳의 현역 군인 4612명을 대상으로, 보완·통합의료 치료의 6개월 통증 영향 점수에 대한 조건부 평균 치료효과를 인과포리스트로 분석한 준실험 코호트의 2차 분석이다.",
+        "results": "고용량(12회 이상) 치료군에서만 통증 영향 감소의 평균 치료효과와 이질성이 유의했으며, 수면장애·불안·분노 등은 비선형적으로, 중등도 증상에서 가장 큰 이득과 관련되었다.",
+        "clinical_takeaway": "보완·통합의료 치료는 만성 통증 환자 중 일부 하위군에서 더 큰 혜택이 예상될 수 있어, 초기 증상 특성을 고려한 개별화된 평가에 참고가 된다.",
+        "limitations": "준실험적 2차 분석으로 인과 해석에 제한이 있고, 관찰된 연관성이 실제 치료 반응을 완전히 대변하지는 않는다.",
+        "pico": {
+          "p": "만성 통증이 있는 17세 이상 현역 군인",
+          "i": "보완·통합의료 치료(예: 침구, 요가)",
+          "c": "명확한 정보 없음",
+          "o": "6개월 후 통증 영향 점수와 치료효과 이질성"
+        }
+      },
+      "categories": [
+        "수면/정신",
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43107072",
+      "pmid": "43107072",
+      "doi": "10.1002/ccr3.74022",
+      "title": "Sequential Treatment of Pyoderma Gangrenosum With Glucocorticoids and Topical Traditional Chinese Medicine: A Case Report and Literature Review.",
+      "journal": "Clinical case reports",
+      "pub_date": "2026-12-01",
+      "authors": "Guan Y, Wang R, Yang J, Wu H, Yao J, Bian Y et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107072/",
+      "abstract": "This case describes an elderly patient with ulcerative pyoderma gangrenosum (PG) receiving systemic corticosteroids and stage-adapted topical care. Compound Phellodendron Liquid (CPL) wet compresses were used during the inflammatory and exudative phase, followed by Moist Exposed Burn Ointment (MEBO) during repair. This sequential approach highlights individualized, wound-guided management.",
+      "first_seen": "2026-11-30 01:22:58 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
+      "title_ko": "글루코코르티코이드와 국소 전통중의약을 이용한 괴저성 농피증의 순차적 치료: 증례보고와 문헌고찰",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Case report",
+      "evidence_level": "낮음",
+      "clinical_applicability": "낮음",
+      "priority": "보류",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "궤양성 괴저성 농피증에서 단계별 국소 전통중의약을 포함한 순차적 치료가 어떤 임상적 의미를 가지는지 살펴본 증례이다.",
+        "methods": "노인 궤양성 괴저성 농피증 환자 1례에 전신 코르티코스테로이드와 상처 단계에 맞춘 국소 치료를 적용한 증례보고이다.",
+        "results": "염증·삼출기에는 Compound Phellodendron Liquid 습포를, 회복기에는 Moist Exposed Burn Ointment를 사용한 단계적 접근이 보고되었다.",
+        "clinical_takeaway": "괴저성 농피증에서 전신 스테로이드와 함께 상처 상태에 맞춘 국소 한약 기반 처치가 보조적으로 고려될 수 있으나, 근거는 증례 수준에 한정된다.",
+        "limitations": "단일 증례보고로 대조군이 없고 치료 효과를 일반화하기 어렵다.",
+        "pico": {
+          "p": "궤양성 괴저성 농피증 환자",
+          "i": "전신 코르티코스테로이드와 단계별 국소 전통중의약 치료",
+          "c": "명확한 정보 없음",
+          "o": "상처의 염증, 삼출, 회복 경과"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43107039",
+      "pmid": "43107039",
+      "doi": "10.1016/j.mtbio.2026.103844",
+      "title": "Traditional Chinese medicine-ferroptosis crosstalk in inflammatory diseases: Molecular mechanisms, nanotherapeutic strategies, and translational opportunities.",
+      "journal": "Materials today. Bio",
+      "pub_date": "2026-12-01",
+      "authors": "Meng X, Zhang L, Guan L, Ge C, Feng S, Zhang L et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107039/",
+      "abstract": "Ferroptosis, an iron-dependent form of regulated cell death driven by the accumulation of oxidized membrane lipids, has emerged as an important interface between metabolic dysfunction, tissue injury, and inflammation. Increasing evidence indicates that ferroptosis is not merely a terminal consequence of inflammatory damage but can participate in a self-amplifying inflammatory cycle. This framework provides a mechanistic rationale for reconsidering Traditional Chinese Medicine (TCM), whose compounds and multicomponent formulas can affect several interacting processes, although their causal contributions require separate assessment. In this review, we organize current evidence around four mechanistic dimensions through which TCM-derived compounds, extracts, and prescriptions modulate pathological ferroptotic stress: restoration of iron homeostasis, suppression of lipid peroxidation, reinforcement of endogenous antioxidant defenses, and remodeling of the inflammatory microenvironment. We further examine disease-relevant ferroptotic vulnerabilities in rheumatoid arthritis, inflammatory bowel disease, sepsis, metabolic dysfunction-associated steatotic liver disease, and pulmonary inflammatory and fibrotic disorders. Particular attention is given to nanotherapeutic strategies that address the poor solubility, instability, rapid metabolism, and limited tissue exposure of many TCM-derived bioactives while creating opportunities for cell- and tissue-selective ferroptosis modulation. We critically evaluate limitations of the current evidence base, including incomplete causal validation of ferroptosis, pharmacokinetic uncertainty, formula complexity, batch-to-batch variability, and the context dependence of ferroptotic responses. Our synthesis links the affected control point to target-cell identity, the strength of mechanistic evidence, and the delivery requirements; proposed precision approaches are considered in relation to these unresolved questions. The therapeutic objective should not be indiscriminate ferroptosis inhibition, but restoration of disease-, tissue-, and cell-specific ferroptotic homeostasis within the inflammatory microenvironment.",
+      "first_seen": "2026-11-30 01:22:58 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
+      "title_ko": "염증성 질환에서 전통중의약–페롭토시스 상호작용: 분자기전, 나노치료 전략, 그리고 중개적 기회",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "전통중의약이 염증성 질환에서 페롭토시스 관련 병태를 어떤 기전으로 조절할 수 있는지 검토한 논문이다.",
+        "methods": "류마티스관절염, 염증성 장질환, 패혈증, 대사기능장애 관련 지방간질환, 폐 염증·섬유화 질환에서의 전통중의약 관련 근거를 기전별로 정리한 서술적 고찰이다.",
+        "results": "전통중의약 유래 성분과 처방은 철 항상성 회복, 지질 과산화 억제, 항산화 방어 강화, 염증 미세환경 재구성을 통해 병적 페롭토시스 스트레스를 조절할 가능성이 제시되었다.",
+        "clinical_takeaway": "염증성 질환에서 한약은 페롭토시스의 일률적 억제보다 질환·조직·세포 특이적 항상성 회복 관점에서 해석할 필요가 있다.",
+        "limitations": "페롭토시스의 인과성 검증과 약동학, 처방 복잡성, 배치 간 변이, 맥락 의존성에 대한 불확실성이 남아 있다.",
+        "pico": {
+          "p": "류마티스관절염, 염증성 장질환, 패혈증, 대사기능장애 관련 지방간질환, 폐 염증·섬유화 질환 환자 또는 관련 병태",
+          "i": "전통중의약 유래 성분, 추출물, 처방 및 나노전달 전략",
+          "c": "명확한 정보 없음",
+          "o": "페롭토시스 관련 병태, 철 항상성, 지질 과산화, 항산화 방어, 염증 미세환경"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43107580",
+      "pmid": "43107580",
+      "doi": "10.1007/s11030-026-11773-2",
+      "title": "SBCM-ITI: a structure-informed multimodal framework with bidirectional cross-attention for natural-product constituent-target interaction prediction.",
+      "journal": "Molecular diversity",
+      "pub_date": "2026-11-29",
+      "authors": "Wang X, Zou Y, Huang Y, Liu W, Wang J",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107580/",
+      "abstract": "Traditional Chinese medicine (TCM) contains structurally diverse constituents with potential interactions across multiple biological targets. Computational prediction can support target prioritization and reduce the experimental search space. Here, we present SBCM-ITI, a multimodal framework that integrates SchNet-derived three-dimensional molecular representations with residue-level AAindex-based protein features. Sample-wise bidirectional cross-attention models constituent-target compatibility, while global-local feature aggregation and nonlinear classification produce the final interaction score. SBCM-ITI was evaluated on the TCMTS, KIBA, and Davis datasets using pair-level warm-start splits and repeated experiments. Prespecified compound-cold and target-cold analyses, together with a TCMTS scaffold-cold analysis, were added to quantify protocol-specific generalization degradation. The model achieved stable and competitive warm-start performance, whereas the cold-start results showed that degradation depended strongly on the dataset and held-out entity type. Ablation analyses indicated complementary contributions from the geometry-aware molecular encoder, target-side feature extractor, bidirectional cross-modal interaction module, and nonlinear classifier. Representation analyses further characterized the influence of cross-modal interaction learning on the fused feature space. A curcumin-curdione case study demonstrated the use of SBCM-ITI for recovering selected reported associations and prioritizing exploratory constituent-target candidates. Molecular docking was reported only as descriptive structural context for selected pairs. SBCM-ITI provides a structure-informed computational framework for constituent-target prioritization and hypothesis generation in natural-product research. Model scores, attention responses, and docking poses should not be interpreted as experimental evidence of direct binding, biological mechanism, or pharmacological synergy.",
+      "first_seen": "2026-11-30 01:22:58 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
+      "title_ko": "천연물 성분-표적 상호작용 예측을 위한 구조 기반 다중모달 상호주의 교차-주의 프레임워크 SBCM-ITI",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Safety",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "interaction"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "천연물 성분과 단백질 표적의 상호작용을 구조 정보를 활용해 더 잘 예측할 수 있는가?",
+        "methods": "SchNet 기반 3차원 분자 표현과 AAindex 기반 단백질 특징을 결합한 다중모달 예측 모델을 TCMTS, KIBA, Davis 데이터셋에서 비교·검증한 연구이다.",
+        "results": "SBCM-ITI는 warm-start 조건에서 안정적이고 경쟁적인 성능을 보였으며, cold-start에서는 데이터셋과 보류된 엔티티 유형에 따라 성능 저하 양상이 달라졌다.",
+        "clinical_takeaway": "한약/본초 연구에서 이 모델은 성분-표적 우선순위화와 가설 생성에 참고할 수 있으나, 예측 점수와 도킹 결과를 직접적인 결합 근거로 해석하면 안 된다.",
+        "limitations": "도킹은 설명적 맥락으로만 제시되었고, 예측 성능의 일반화는 cold-start 설정과 데이터셋에 크게 의존했다.",
+        "pico": {
+          "p": "TCMTS, KIBA, Davis 데이터셋의 천연물 성분-표적 쌍",
+          "i": "SchNet 3차원 분자 표현과 AAindex 단백질 특징을 결합한 SBCM-ITI 예측 프레임워크",
+          "c": "기존 비교 모델 및 warm-start 대비 cold-start 조건",
+          "o": "성분-표적 상호작용 예측 성능"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43107476",
+      "pmid": "43107476",
+      "doi": "10.1111/cpr.70307",
+      "title": "Beyond Conventional Delivery: Tetrahedral DNA Nanostructures as Dual-Functional Platforms for Traditional Chinese Medicine-Mediated Anti-Inflammatory Therapy.",
+      "journal": "Cell proliferation",
+      "pub_date": "2026-11-29",
+      "authors": "Fan J, Fang C, Luo Z, Huang Y, He W, Feng C et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107476/",
+      "abstract": "Traditional Chinese medicine (TCM)-derived bioactive compounds exhibit anti-inflammatory activity through the regulation of multiple pathways. However, their clinical translation and therapeutic efficacy are often limited by poor water solubility, low bioavailability, rapid metabolic clearance, and insufficient lesion-targeting capability. Tetrahedral DNA nanostructures (TDNs) represent a class of self-assembled, programmable, and biocompatible framework nucleic acid nanomaterials with well-defined spatial geometry, structural stability, and efficient cellular uptake. Unlike conventional nanocarriers that primarily function as passive delivery vehicles, TDNs integrate versatile cargo-loading capacity with intrinsic bioactive properties, providing a dual-functional nanoplatform. TDNs can accommodate chemically diverse TCM-derived bioactive compounds through different loading strategies, improving their stability, drug delivery performance, and effective delivery to inflammatory sites. Meanwhile, the intrinsic bioactivity of TDNs synergistically enhances TCM-mediated anti-inflammatory efficacy and promotes tissue homeostasis in microenvironments, facilitating optimised therapeutic outcomes. This review summarises the structural and biological properties of TDNs and their dual functionality. It also discusses recent research advances in TDN-based anti-inflammatory delivery systems for TCM-derived bioactive compounds, as well as major challenges in terms of biosafety and clinical translation. Furthermore, this review highlights future directions for the development of TDN-based delivery systems for TCM-derived anti-inflammatory therapeutics, aiming to provide comprehensive theoretical references for the development of high-efficiency TCM-associated anti-inflammatory nanotherapies based on DNA nanotechnology.",
+      "first_seen": "2026-11-30 01:22:58 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
+      "title_ko": "기존 전달을 넘어: 전통중의약 매개 항염 치료를 위한 이중 기능 플랫폼으로서의 사면체 DNA 나노구조",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Safety",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "safety"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "TCM 유래 항염 활성 성분의 전달 효율과 치료 효과를 TDN이 개선할 수 있는지 검토한 논문이다.",
+        "methods": "TCM 유래 생리활성 화합물의 TDN 기반 항염 전달 시스템과 관련한 최근 연구를 정리한 서술적 리뷰이다.",
+        "results": "TDN은 화합물 탑재와 자체 생리활성을 함께 제공해 안정성, 전달 성능, 염증 부위 표적화를 높일 가능성이 있다고 요약했다.",
+        "clinical_takeaway": "한약 유래 항염 성분의 나노전달체로서 TDN의 잠재력은 크지만, 실제 임상 적용 전에는 생체안전성과 번역 가능성 검증이 필요하다.",
+        "limitations": "본 논문은 리뷰로서 직접적인 임상 근거가 아니라 biosafety와 임상 번역의 한계가 남아 있다.",
+        "pico": {
+          "p": "TCM 유래 항염 생리활성 화합물",
+          "i": "사면체 DNA 나노구조(TDN) 기반 전달",
+          "c": "명확한 정보 없음",
+          "o": "안정성, 생체이용률, 표적 전달, 항염 효능"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43106393",
+      "pmid": "43106393",
+      "doi": "10.1007/s10735-026-11070-0",
+      "title": "Ziwuliuzhu acupuncture improves bladder function with circadian-related and neuroendocrine changes in a rat model of stress urinary incontinence.",
+      "journal": "Journal of molecular histology",
+      "pub_date": "2026-11-28",
+      "authors": "Huang A, Ding Z, Xu J, Cai P, Xu J, Cai W",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106393/",
+      "abstract": "To investigate the effects of Ziwuliuzhu acupuncture (ZA) on bladder function and circadian-related molecular and neuroendocrine changes in a rat model of stress urinary incontinence (SUI). A rat model of SUI was established using pudendal nerve crush combined with vaginal distension. Ninety-six female Sprague-Dawley rats were randomized into four groups: Sham, Sham + ZA, SUI, and SUI + ZA. ZA was administered daily at Jinggu (BL64) for 14 days. Urodynamic function, Rev-Erbα expression at four Zeitgeber time points, core clock gene expression, and neuroendocrine markers were evaluated. Compared with the SUI group, the SUI + ZA group showed improvements in leak point pressure and maximal bladder capacity. Fixed-period 24-h cosinor analysis identified a detectable first-harmonic component of Rev-Erbα expression in the SCN, adrenal glands, and bladder. Direct between-group comparisons showed tissue-specific differences in MESOR, amplitude, and acrophase; relative to SUI, SUI + ZA was associated with a lower SCN amplitude and earlier SCN acrophase, but higher amplitudes and later acrophases in the adrenal glands and bladder. The single-component fit was less satisfactory in the SUI adrenal and bladder profiles. ZA was also associated with changes in CLOCK, BMAL1, PER1, and PER2 expression and lower AVP levels, whereas CRF did not differ significantly between SUI and SUI + ZA groups. These findings indicate that ZA administered at the selected time window was accompanied by improved bladder function and tissue-specific changes in circadian-related measures; they do not establish circadian restoration, timing dependence, or causal mediation.",
+      "first_seen": "2026-11-30 01:22:58 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
+      "title_ko": "자오류주 침법이 스트레스성 요실금 랫드 모델에서 방광 기능과 일주기 관련·신경내분비 변화를 개선한다",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "RCT",
+      "evidence_level": "높음",
+      "clinical_applicability": "낮음",
+      "priority": "보류",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "자오류주 침법이 스트레스성 요실금 랫드 모델의 방광 기능과 일주기 관련 및 신경내분비 지표에 영향을 주는지 평가하였다.",
+        "methods": "음부신경 손상과 질 확장으로 유발한 랫드 SUI 모델에서 BL64에 14일간 매일 자오류주 침을 시행한 무작위 비교 동물실험이다.",
+        "results": "SUI+ZA군은 SUI군보다 누출점압과 최대 방광용적이 개선되었고, Rev-Erbα와 일부 시계유전자 및 AVP 발현/수치에 조직별 변화가 관찰되었다.",
+        "clinical_takeaway": "이 연구는 특정 시점에 시행한 침 자극이 동물 SUI 모델의 방광 기능과 일주기 관련 지표 변화와 연관될 수 있음을 시사하지만, 임상적 적용이나 인과성을 직접 입증하지는 않는다.",
+        "limitations": "동물모델 연구이며 시간대 의존성이나 일주기 회복의 인과적 기전은 확립되지 않았다.",
+        "pico": {
+          "p": "음부신경 손상과 질 확장으로 유발한 스트레스성 요실금 랫드",
+          "i": "자오류주 침법을 BL64에 14일간 매일 시행",
+          "c": "Sham, Sham+ZA, SUI, SUI+ZA 비교 중 SUI군",
+          "o": "누출점압, 최대 방광용적, Rev-Erbα 및 시계유전자와 신경내분비 지표 변화"
+        }
+      },
+      "categories": [
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43107422",
+      "pmid": "43107422",
+      "doi": "10.2147/JPR.S664191",
+      "title": "Warm-Needling Acupuncture Plus Tuina for Knee Osteoarthritis: Considerations Regarding Effect Estimates, Comparator Design, and Assay Standardization [Response to Letter].",
+      "journal": "Journal of pain research",
+      "pub_date": "2026-01-01",
+      "authors": "Zeng K, Xie G, Dong Y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107422/",
+      "abstract": "",
+      "first_seen": "2026-11-30 01:22:58 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
+      "title_ko": "",
+      "publication_types": [
+        "Journal Article",
+        "Comment"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "missing",
+      "summary": {
+        "question": "",
+        "methods": "",
+        "results": "",
+        "clinical_takeaway": "",
+        "limitations": "",
+        "pico": {
+          "p": "",
+          "i": "",
+          "c": "",
+          "o": ""
+        }
+      },
+      "categories": [
+        "근골격",
+        "침구/전침"
+      ]
+    },
     {
       "id": "pmid-42976568",
       "pmid": "42976568",
@@ -56,7 +337,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42966618/",
       "abstract": "Liver fibrosis is a critical pathological stage in the progression from chronic liver disease to cirrhosis, and the exploration of preventive agents derived from traditional Chinese medicine offers considerable potential. However, the precise role and molecular mechanism of ginsenoside Rh1 (Rh1) in liver fibrosis remain largely obscure. This study investigated the anti-fibrotic mechanism of Rh1, focusing on ferroptosis. In vitro, Rh1 dose-dependently suppressed the viability of activated hepatic stellate cells (HSCs) and concurrently induced key ferroptosis features. In vivo, Rh1 administration markedly attenuated carbon tetrachloride-induced liver fibrosis, improved histological architecture, and restored liver function. Mechanistically, transcriptomic analysis and molecular validation identified SLC7A11, a core regulator of ferroptosis, as a binding partner of Rh1. Rescue experiments confirmed that the pro-ferroptotic and anti-fibrotic effects of Rh1 were functionally dependent on SLC7A11 inhibition. In conclusion, our findings demonstrated that ginsenoside Rh1 alleviated liver fibrosis by targeting SLC7A11 to promote the ferroptosis in cultured HSCs, unveiling a novel pharmacological mechanism. This work provided a compelling preclinical rationale for developing Rh1 as a promising preventive agent against liver fibrosis.",
       "first_seen": "2026-11-29 00:40:46 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "진세노사이드 Rh1의 SLC7A11 억제를 통한 철사멸 유도와 간섬유화 억제 효과",
       "publication_types": [
         "Journal Article"
@@ -95,7 +376,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104228/",
       "abstract": "To evaluate the effects of Hewei Yangxue Formula (HYF) on gastrointestinal symptoms in non-small cell lung cancer (NSCLC) patients undergoing chemotherapy.\nIn this single-blind, prospective, randomized, controlled trial, a total of 86 NSCLC patients with Pi (Spleen)-Wei (Stomach) qi deficiency pattern undergoing chemotherapy were enrolled. Among them, 57 were treated with chemotherapy plus HYF (24 g, twice daily, for 2 cycles), while 29 received chemotherapy plus placebo granules under the same regimen. The primary outcome was Chinese medicine (CM) symptoms, especially the gastrointestinal symptoms, assessed using the MD Anderson Symptom Inventory-Traditional Chinese Medicine (MDASI-TCM). Secondary outcomes included nausea and vomiting assessment, nutritional status, disease control rate (DCR), and adverse events.\nUpon intervention, MDASI-TCM scoring revealed significantly enhanced relief in gastrointestinal symptoms (0.88 vs. 3.77; MD=-2.893, 95% CI: -4.338 to -1.447, P<0.001) and CM symptom scores (6.94 vs. 15.68; MD=-8.742, 95% CI: -11.189 to -6.295, P<0.001) in the treatment group than the control group. Additionally, compared with the control group, reduced incidences of vomiting (0 vs. 18.18%, P=0.007) and anorexia (24.00% vs. 59.09%, P=0.007) were observed in the treatment group. Furthermore, the treatment group presented obvious relief from delayed nausea and vomiting. Regarding nutritional status, no significant between-group differences were found in hemoglobin, albumin, or prealbumin (P>0.05), but the treatment group had significant weight gain from baseline (P<0.01). The DCR was 93.33% in the treatment group and 81.82% in the control group, with no statistically significant difference between the two groups (P>0.05). In safety analyses, the treatment group showed improved fatigue at cycle 2 (P<0.05) and reduced incidence of moderate and severe adverse events over time.\nHYF effectively alleviates gastrointestinal symptoms in NSCLC patients with Pi-Wei qi deficiency pattern undergoing chemotherapy and demonstrates a favorable safety profile. (Registration No. ChiCTR2400083612).",
       "first_seen": "2026-11-29 00:40:46 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "비위기허 변증의 비소세포폐암 환자에서 화위양혈방이 항암화학요법 중 위장관 증상을 완화한다: 무작위대조시험",
       "publication_types": [
         "Journal Article",
@@ -139,7 +420,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43106131/",
       "abstract": "Acute myocardial ischaemia (AMI) is a serious cardiovascular disease that can cause sudden death and disability. It has been reported that electroacupuncture pretreatment (EAP) has protective effects on AMI, but the mechanism is not fully understood. The cholinergic anti-inflammatory pathway (CAP) is an important regulatory pathway that plays a key role in the inflammatory response. The aim of this study was to explore the protective effect of EAP on AMI and its relationship with CAP in a mouse model.\nKunming mice were randomly divided into four groups: normal control group (NC), untreated model group (M), EAP-treated model group (EAP) and EAP-treated model group also receiving methyllycaconitine (MLA) - a relatively selective anatagonist of the α7 nicotinic acetylcholine receptor (α7nAChR). EAP stimulation was applied at the 'lateral line of the forehead #1' region. While the NC group received subcutaneous multi-point injections of normal saline (NS), the other three groups were injected with isoproterenol to establish an AMI model. The MLA group also underwent intraperitoneal injection of MLA citrate, while the other three groups received NS. Electrocardiography was used to measure T-wave and J-point voltages. Histopathological changes in myocardial tissue were observed using haematoxylin-eosin staining and transmission electron microscopy. Masson staining and immunohistochemistry were used to observe the degree of myocardial fibrosis and neutrophil expression, respectively. Serum creatine kinase (CK)-MB and cardiac troponin I (cTnI) levels, and myocardial tissue tumour necrosis factor (TNF)-α and interleukin (IL)-6 levels, were detected using enzyme-linked immunosorbent assay. Western blotting was used to detect the expression of choline acetyltransferase (ChAT), α7nAChR and nuclear factor (NF)-κB core proteins P50 and P65 in myocardial tissue.\nThe EAP group showed significant improvements in T-wave and J-point voltages, better arrangement of myocardial fibres, reduced cell necrosis, alleviated cellular oedema, minimal inflammatory cell infiltration, near-normal mitochondrial structure with minimal mitochondrial aggregation, and significantly reduced myocardial fibrosis and neutrophil expression. The EAP group also showed significantly lower serum CK-MB/cTnI and myocardial tissue TNF-α/IL-6 levels. In addition, the EAP group exhibited significantly increased expression of α7nAChR and ChAT in myocardial tissue, and significantly decreased expression of P50 and P65.\nEAP had a protective effect on AMI in mice, which was significantly reduced after blocking cholinergic receptors. The mechanism of EAP in preventing and treating AMI may be related to the activation of the CAP and inhibition of the NF-κB pathway.",
       "first_seen": "2026-11-29 00:40:46 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "콜린성 항염증 경로를 기반으로 한 생쥐 급성 심근허혈 예방을 위한 전침 전처치: 기전 연구",
       "publication_types": [
         "Journal Article"
@@ -178,7 +459,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43106128/",
       "abstract": "To investigate the associations between acupuncture intervention timing and treatment dosage and 12-month neurophysiological outcomes in chemotherapy-induced peripheral neuropathy (CIPN).\nIn this retrospective observational cohort study, 480 patients with nerve conduction study (NCS)-confirmed CIPN during platinum- or taxane-based chemotherapy were included. Patients were stratified into early acupuncture (⩽4 weeks after CIPN diagnosis, n=160), delayed acupuncture (>4 weeks, n=160), and control (pharmacotherapy only, n=160). Inverse probability of treatment weighting (IPTW) based on multinomial propensity scores balanced the three groups. Primary endpoints were sural sensory nerve action potential (SNAP) amplitude and sensory nerve conduction velocity (SNCV) at 12 months. Restricted cubic spline (RCS) models characterized the dose-response relationship, and Fine-Gray competing-risk models assessed predictors of CIPN improvement. An 8-week landmark analysis addressed immortal time bias. Secondary outcomes were prespecified as exploratory.\nAfter IPTW, early acupuncture was associated with significantly attenuated decline in sural SNAP amplitude (+ 2.78 μV vs control, 95% confidence interval (CI): + 2.23 to + 3.33, p<0.001) and greater SNCV improvement (+ 5.60 m/s, 95% CI: + 4.31 to + 6.89, p<0.001) at 12 months. The incidence of National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE) grade ⩾2 CIPN was 46.2% versus 73.8% in controls (absolute difference -27.6 percentage points) (odds ratio (OR) = 0.31, p<0.001). RCS analysis suggested a nonlinear dose-response association with an inflection at approximately 12 sessions (bootstrap 95% CI: 10.4-13.7). Qi-Deficiency and Blood-Stasis Traditional Chinese Medicine (TCM) syndrome (subdistribution hazard ratio (sHR) = 1.82, p=0.012), platinum-based regimen (sHR = 1.45, p=0.033), early intervention timing (sHR = 1.91, p=0.005), and baseline SNCV (sHR = 1.28 per 1 m/s, p<0.001) were independent predictors of CIPN improvement.\nIn this retrospective observational cohort, early acupuncture (⩽4 weeks after CIPN diagnosis) was associated with attenuated neurophysiological deterioration and lower symptom severity. An exploratory nonlinear dose-response association with an inflection at approximately 12 sessions was observed. Because of the observational design, these associative findings are hypothesis-generating and require confirmation in prospective, sham-controlled studies.",
       "first_seen": "2026-11-29 00:40:46 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "화학요법 유발 말초신경병증의 실제 진료에서 침 치료: 중재 시점, 용량, 장기 신경생리학적 결과를 평가한 후향적 코호트 연구",
       "publication_types": [
         "Journal Article"
@@ -221,7 +502,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105645/",
       "abstract": "Precision therapy for hepatocellular carcinoma (HCC) is challenging due to inadequate tumor targeting, frequent drug resistance, and severe systemic toxicity. In this study, we have constructed a Glypican-3 (GPC3)-targeted metal organic framework (MOF-818)-based multifunctional nanoplatform MOF-818@ICA@GOx/PDA/GPC3 (MIGG) that is co-loaded with glucose oxidase (GOx) and icariin to enable a synergistic starvation/oxidative therapy and apoptosis induction in HCC. The MIGG actively accumulates in tumor tissues via anti-GPC3 antibody-mediated targeting, exploiting the robust glycolytic metabolism of cancer cells to generate H2O2 in situ, inducing oxidative DNA damage. MIGG treatment induces apoptosis and alters the expression of genes associated with cellular stress and apoptosis. In vitro studies have demonstrated that the MIGG exhibits selective uptake and concentration-/time-dependent cytotoxicity with respect to GPC3-positive HCC cells, accompanied by a potent reactive oxygen species (ROS) burst and apoptosis. Transcriptomic analysis reveals upregulation of stress-response genes and enrichment of p53-associated and apoptosis-related gene sets. In an orthotopic HCC mouse model, the MIGG markedly suppressed tumor growth, improving liver function, inducing tumor necrosis and apoptosis, and remodeling the tumor microenvironment. This study establishes the MIGG as a precision therapeutic strategy that integrates traditional Chinese medicine with nanotechnology, offering a promising synergistic approach for HCC with significant clinical translation potential.",
       "first_seen": "2026-11-29 00:40:46 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "GPC3 표적 MOF-818 나노플랫폼을 이용한 간세포암의 시너지 치료: 한약과 나노기술의 통합",
       "publication_types": [
         "Journal Article"
@@ -262,7 +543,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104515/",
       "abstract": "To investigate the cell type-specific roles of GABAergic and enkephalinergic (ENKergic) neurons in the subnucleus reticularis dorsalis (SRD) in inflammatory pain and to determine the mechanisms underlying electroacupuncture (EA) analgesia.\nA mouse model of inflammatory pain was established by complete Freund's adjuvant (CFA) injection. In vivo fiber photometry was used to monitor the activity of GABAergic and ENKergic neurons in the SRD. Chemogenetic approaches were employed to selectively manipulate these neuronal populations, and in situ hybridization was performed to verify their molecular identities. Behavioral assays were conducted to evaluate CFA-induced pain responses, and the modulatory effects of EA on neuronal activity and pain behaviors were further assessed.\nCFA-induced inflammatory pain was associated with increased activity of GABAergic neurons in the SRD. Chemogenetic inhibition of these GABAergic neurons alleviated CFA-induced pain hypersensitivity, whereas their activation exacerbated nociceptive responses. Conversely, activation of ENKergic neurons produced significant analgesic effects, while their inhibition attenuated EA-induced analgesia. Notably, EA suppressed GABAergic neuronal activity while enhancing ENKergic neuronal activity, revealing a bidirectional modulation pattern of distinct neuronal populations within the SRD.\nInflammatory pain is associated with distinct alterations in GABAergic and ENKergic neuronal activity within the SRD. EA alleviates inflammatory pain by bidirectionally modulating these neuronal populations, highlighting cell type-specific mechanisms underlying SRD-mediated pain regulation.",
       "first_seen": "2026-11-29 00:40:46 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "SRD의 GABA성 및 엔케팔린성 뉴런의 양방향 조절을 통한 전침의 염증성 통증 완화",
       "publication_types": [
         "Journal Article"
@@ -301,7 +582,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43103602/",
       "abstract": "Sham acupuncture designs vary and may differ in contextual and physiological effects, complicating interpretation of acupuncture-specific effects in irritable bowel syndrome (IBS).\nTo compare manual acupuncture across prespecified sham designs in IBS and assess the suitability of sham controls.\nWe searched PubMed, Embase, Web of Science, Cochrane Library, SinoMed, CNKI, Wanfang, and VIP through 28 September 2025, supplemented by ClinicalTrials.gov and reference-list screening, without language restrictions. Parallel-group randomised controlled trials of manual body acupuncture in adults with IBS were classified into five prespecified nodes: SA, NSA, SATV, SATS, and WL. Two reviewers screened studies, extracted data, and assessed outcome-level risk of bias using RoB 2. Frequentist random-effects network meta-analysis with REML estimation was performed; certainty for SA versus SATS was assessed using GRADE.\nEight trials (1016 participants) were included. At end of treatment, SA improved IBS-AR (RR 1.58, 95% CI 1.09-2.28), IBS-SSS responder (RR 1.47, 95% CI 1.10-1.95), and the FDA composite responder outcome (RR 1.52, 95% CI 1.17-1.98) versus SATS; all were of moderate certainty. Where comparisons between sham designs were estimable, no clear or consistent differences were observed. Evidence for other outcomes was limited by sparse networks and imprecision. Four trials had at least one high-risk outcome.\nSA showed more consistent benefits than SATS for responder outcomes. Carefully specified sham procedures may serve as pragmatic comparators, but sparse and largely indirect evidence does not establish equivalence among sham designs or identify an optimal sham comparator.\nPROSPERO CRD420251182333.",
       "first_seen": "2026-11-29 00:40:46 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "과민성장증후군에서 침 샴 종류에 따른 침의 비교효과: 네트워크 메타분석",
       "publication_types": [
         "Journal Article",
@@ -341,7 +622,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43103601/",
       "abstract": "Battlefield Acupuncture (BFA) has been used for over a decade in the largest integrated healthcare system in the United States, the Veterans Affairs (VA) healthcare system. Research on BFA has primarily focused on its effects to reduce chronic pain, which has shown mixed evidence. There has been little study of the effects of BFA on other outcomes, including substance use, mental health, and quality of life. To contribute to the knowledge base, this study enrolled 52 veterans with co-occurring chronic pain and substance use disorders (SUDs) in a randomized trial of BFA compared to waitlist control. Over 8 weeks, the BFA group showed greater improvement in current pain level, depressive symptoms, anxiety symptoms, and quality of life compared to the waitlist group. But there were no group differences in functional outcomes related to pain or substance use outcomes. In conclusion, BFA may effectively treat pain and enhance mental health and quality of life for veterans with co-occurring pain and SUDs, supporting ongoing use of BFA in VA clinics to support veterans' health. Additional support beyond BFA may be necessary to improve substance use and functional outcomes related to pain.",
       "first_seen": "2026-11-29 00:40:46 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "동반된 통증과 물질사용장애에 대한 전장침(Battlefield Acupuncture) 무작위시험",
       "publication_types": [
         "Journal Article"
@@ -381,7 +662,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43057324/",
       "abstract": "Migraine remains the second largest cause of disability globally, accounting for 5.6% of the global disease burden and significantly affecting individuals during their peak productive years of age 25-39. Given that the clinical efficacy of current drugs is often suboptimal and accompanied by adverse reactions, there is an urgent need to develop safer treatments with definite curative effects. Although a large number of clinical studies show that Smilax glabra is effective in treating migraine, this application is not recorded in traditional Chinese medicine books, and research reports on its active ingredients and modern pharmacological mechanisms are lacking. This study utilized network pharmacological analysis and brain tissue chemical detection to identify the active components of Smilacis Glabrae Rhizoma in preventing and treating migraine. The analgesic effects of Smilax glabra Roxb., astilbin, and astilbin vesicles were further evaluated through writhing induced by acetic acid and heat-stimulated pain threshold tests in mice, as well as their impact on migraine model animals. Results from network pharmacology identified astilbin as a key active component, a finding supported by the detection of a characteristic peak of astilbin in brain tissue. Experimental data revealed that Smilax glabra Roxb., astilbin, and astilbin vesicles significantly reduced the writhing times induced by acetic acid, increased heat-stimulation pain thresholds, and reduced head scratching frequency in migraine model mice. Additionally, these treatments reduced serum NO and CGRP levels while improving 5-HT levels in the brain tissue of the model animals. This research constitutes the first study of the therapeutic effects of Smilax glabra Roxb. and its active components on migraine, confirming that astilbin is an active ingredient that treats migraine by reducing NO and CGRP levels and increasing 5-HT levels.",
       "first_seen": "2026-11-29 00:40:46 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "편축( Smilax glabra )의 편두통 치료 효과와 활성 성분에 관한 연구",
       "publication_types": [
         "Journal Article"
@@ -422,7 +703,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099295/",
       "abstract": "Efferocytosis is a process by which phagocytes recognize and clear apoptotic cells to maintain tissue homeostasis. Dysregulated efferocytosis contributes to various diseases, including inflammatory, autoimmune, degenerative, and neoplastic disorders, with disease-specific effects. This review summarizes the mechanisms underlying efferocytosis dysfunction and evaluates the therapeutic potential of natural products and traditional Chinese medicine (TCM) formulas that target this process. Representative interventions include eicosapentaenoic acid (EPA), ginsenoside Rb1, Huoxue Tongluo Tablets, Guanxinkang Decoction, and Baoganning Decoction, each influencing apoptotic cell clearance through distinct molecular targets and pathways. While these interventions may modulate inflammatory responses, tissue remodeling, and disease progression, most evidence is preclinical, and their active constituents, direct molecular targets, mechanistic links to therapeutic outcomes, and pharmacokinetic and safety profiles remain incompletely characterized. Further mechanistic validation and well-designed clinical studies are needed to clarify the therapeutic relevance of natural products targeting efferocytosis.",
       "first_seen": "2026-11-28 02:00:59 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "천연물로 유효사멸세포 제거(efferocytosis)를 표적화하기: 분자 기전과 치료적 가능성",
       "publication_types": [
         "Journal Article"
@@ -463,7 +744,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099253/",
       "abstract": "Polycystic ovary syndrome (PCOS) is a multifactorial endocrine disorder characterized by hormonal imbalance, oxidative stress, and chronic inflammation. The present study investigated the therapeutic potential of a hydroalcoholic leaf extract of Cinnamomum tamala in a letrozole-induced PCOS rat model. Acute toxicity assessment demonstrated an excellent safety profile of the hydroalcoholic leaf extract, with zero mortality, no observable behavioral or histopathological abnormalities, and stable blood glucose levels throughout the experimental period, supporting the safety of C. tamala as a promising phytotherapeutic agent. Vaginal smear analysis revealed a persistent diestrous phase in PCOS rats, whereas treatment with C. tamala restored normal estrous cyclicity, particularly at a dose of 200 mg/kg body weight. Hormonal profiling revealed significant restoration of serum estrogen, progesterone, luteinizing hormone, follicle-stimulating hormone, and testosterone levels following treatment. Biochemical analyses indicated that C. tamala significantly attenuated oxidative stress by reducing lipid peroxidation and enhancing antioxidant defenses, including glutathione, superoxide dismutase, and catalase. Furthermore, key glutathione cycle enzymes such as glucose-6-phosphate dehydrogenase (G6PDH), glutathione peroxidase (GPx), glutathione reductase (GR), and glutathione S-transferase (GST) were markedly restored. The extract also improved selected biochemical parameters, including ovarian glycogen and total protein content. Histopathological examination demonstrated substantial restoration of normal ovarian architecture, with reduced cyst formation and improved follicular development. Additionally, C. tamala exhibited potent anti-inflammatory effects by decreasing pro-inflammatory cytokines (TNF-α, TGF-β1, IL-1β, and IL-6) and elevating anti-inflammatory IL-10 levels. Overall, these findings suggest that C. tamala exerts protective effects against PCOS through modulation of endocrine function, oxidative stress, and inflammation, supporting its potential as a promising phytotherapeutic agent.",
       "first_seen": "2026-11-28 02:00:59 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "Cinnamomum tamala 잎 하이드로알코올 추출물의 레트로졸 유도 다낭성난소증후군 개선 효과",
       "publication_types": [
         "Journal Article"
@@ -507,7 +788,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098565/",
       "abstract": "Apoptosis resistance is one of the core mechanisms of drug resistance in cancer therapy, and targeting non-apoptotic programmed cell death has become an important direction to overcome anti-tumor resistance. Autophagic cell death (ACD) is a form of programmed cell death characterized by abundant autophagosome accumulation and a cell death modality that relies on the core autophagic machinery. Based on the functional role of autophagy in the death process, ACD can be classified into three subtypes: autophagy-associated cell death, autophagy-mediated cell death, and autophagy-dependent cell death. In recent years, naturally derived small molecules from traditional Chinese medicine (TCM) and their derivatives, owing to their multi-target regulatory features and favorable safety profiles, have become a research hotspot for inducing ACD in cancer therapy. However, the common mechanistic features and druggability optimization strategies among these compounds remain insufficiently summarized. Therefore, in this review, we summarize the molecular mechanisms of ACD and their implications for targeted therapy, and systematically review recent advances in TCM small molecules and their derivatives that exert anticancer effects by inducing ACD. In addition, we systematically summarize the mechanistic diversity by which these compounds induce ACD, analyze the clinical translation challenges they face, including tumor microenvironment heterogeneity, pharmacokinetic bottlenecks, and methodological limitations, and discuss potential solutions such as structural optimization and nano-based delivery systems, aiming to provide a theoretical basis and new insights for the development of ACD-targeting anticancer therapeutics. Despite these translational challenges, TCM small molecules and their derivatives hold great potential as a novel strategy for ACD-targeted anticancer therapy.",
       "first_seen": "2026-11-28 02:00:59 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "전통 중국의학 유래 저분자 화합물과 유도체를 이용한 자가포식성 세포사멸 표적 암 치료",
       "publication_types": [
         "Journal Article",
@@ -549,7 +830,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098520/",
       "abstract": "Gout is the most common form of inflammatory arthritis caused by monosodium urate (MSU) crystal deposition in joints and tissues. Current gout therapies are associated with adverse effects, including gastrointestinal disturbances, rashes, and severe allergic reactions. Chrysanthemum morifolium has been used in Traditional Chinese Medicine for over 3000 years and exhibits anti-inflammatory properties due to its rich flavonoid content. This study evaluated the anti-inflammatory activity of ethyl acetate (EtOAc) crude extract, fractions, and selected flavonoids (luteolin, eriodictyol-7-O-glucoside, and 2-(3',4'-dihydroxyphenyl)-3,6,7,8-tetramethoxy-4H-chromen-4-one) from C. morifolium dried flowers against MSU crystal-induced inflammation in RAW 264.7 macrophages. The anti-hyperuricemic effects of luteolin and eriodictyol-7-O-glucoside were further assessed in a potassium oxonate (PO)-induced rat model. Cytotoxicity assays confirmed the safety of all samples within the tested concentrations. The extract, fractions, and selected flavonoids significantly reduced inflammatory markers including IL-1β, nitric oxide (NO), and reactive oxygen species (ROS). Among the flavonoids, 2-(3',4'-dihydroxyphenyl)-3,6,7,8-tetramethoxy-4H-chromen-4-one) showed the strongest NO inhibition, while luteolin and eriodictyol-7-O-glucoside effectively suppressed IL-1β and ROS production. Fraction 3 and luteolin reduced PGE2 production. Acute toxicity studies established oral LD50 values for luteolin and eriodictyol-7-O-glucoside at 283.33 and 304.17 mg, respectively. Both flavonoids and their combination significantly reduced serum uric acid levels and inhibited xanthine oxidase activity in PO-induced rats. These findings demonstrate the potential of C. morifolium dried flowers as a therapeutic candidate for managing hyperuricemia and gout-associated inflammation.",
       "first_seen": "2026-11-28 02:00:59 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "국화(Chrysanthemum morifolium) 꽃 유래 생리활성 플라보노이드의 저요산혈증 및 항염 활성: 생체 내·외 근거",
       "publication_types": [
         "Journal Article"
@@ -592,7 +873,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098465/",
       "abstract": "Tiansiyin (TSY), a classic traditional Chinese medicine formula composed of Cuscuta chinensis Lam.(Cuscuta chinensis Jean-Baptiste Lamarck) and Morinda officinalis F.C.How, has been historically documented and traditionally used for treating disorders associated with kidney-yang deficiency. In traditional Chinese medicine theory, kidney-yang deficiency is often accompanied by low mood, cognitive dullness, and mental fatigue, suggesting a potential ethnopharmacological basis for the use of TSY in neuropsychiatric conditions. However, its antidepressant effects and underlying molecular mechanisms have not been scientifically investigated.\nThis study aimed to evaluate the antidepressant-like efficacy of TSY and elucidate its molecular mechanisms, with a particular focus on the PDE1a/cAMP/PKA/CREB signaling pathway and hippocampal neurogenesis, in order to provide pharmacological validation for its traditional use in kidney-yang deficiency-related mental symptoms.\nThe chemical composition of TSY was analyzed using UHPLC-Q Exactive Orbitrap mass spectrometry. A chronic social defeat stress (CSDS) model was established in male C57BL/6J mice. TSY was administered orally at low (10 g/kg), medium (15 g/kg), and high (20 g/kg) doses for two weeks, with fluoxetine (20 mg/kg) as a positive control. Depression-like behaviors were assessed using the sucrose preference test (SPT), forced swim test(FST), social interaction test (SIT), novel object recognition test (NOR), and novelty-suppressed feeding test (NSF). Hippocampal neurogenesis, neuronal differentiation, and synaptic plasticity were evaluated via immunohistochemistry, immunofluorescence, Golgi staining, and Western blotting. RNA-Seq transcriptomics, molecular docking, MicroScale Thermophoresis and stereotaxic injection of AAV-PDE1a-OE were employed to explore the molecular mechanism.\nLC-MS identified 505 compounds in TSY, with terpenoids, lipids, phenolic acids, and flavonoids as major components. Behavioral tests demonstrated that TSY (especially medium and high doses) significantly alleviated CSDS-induced anhedonia, behavioral despair, social avoidance, memory impairment, and anxiety-like behavior. TSY promoted hippocampal neurogenesis by increasing Ki67+ and EdU+ proliferating cells, enhanced neuronal differentiation (DCX+ dendrite complexity), and restored synaptic integrity by upregulating SYN and PSD-95 while increasing dendritic spine density. Mechanistically, TSY inhibited the stress-induced upregulation of PDE1a, reactivated the cAMP/PKA/CREB signaling pathway, and elevated BDNF expression. RNA-Seq, MicroScale Thermophoresis and molecular docking revealed that the active components hyperoside and nystose directly bind to PDE1a. Critically, hippocampal PDE1a overexpression via AAV-PDE1a-OE reversed the behavioral, neurogenic, synaptic, and molecular effects of TSY, confirming PDE1a as a key regulatory node.\nTSY exerts potent antidepressant effects by inhibiting PDE1a, thereby activating the cAMP/PKA/CREB/BDNF signaling axis, which in turn promotes hippocampal neurogenesis, neuronal differentiation, and synaptic plasticity. These findings provide a pharmacological explanation for the traditional use of TSY in kidney-yang deficiency-related mental symptoms and identify PDE1a as a promising therapeutic target for depression. TSY or its active components hyperoside and nystose may serve as novel candidates for antidepressant drug development.",
       "first_seen": "2026-11-28 02:00:59 UTC",
-      "last_seen": "2026-11-28 02:00:59 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "천사음이 PDE1a/cAMP/PKA/CREB 신호경로를 통해 우울 증상을 완화한다",
       "publication_types": [
         "Journal Article"
@@ -634,7 +915,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098440/",
       "abstract": "Acupuncture, electroacupuncture and transcutaneous acupoint electrical stimulation (Acu‑TENS) are frequently utilized as adjuvant interventions for chronic obstructive pulmonary disease (COPD). Although multiple randomized controlled trials (RCTs) have investigated the clinical benefits of acupoint‑stimulation therapies, comprehensive quantitative head‑to‑head comparisons of their efficacy and safety are scarce. This network meta‑analysis (NMA) sought to systematically compare clinical outcomes of the three acupoint‑stimulation modalities as add‑on interventions to usual care among patients with COPD.\nWe performed this network meta‑analysis following PRISMA‑NMA reporting guidelines. Comprehensive literature retrieval was conducted across CNKI, Wanfang, VIP, PubMed and Cochrane Library from database inception to 20 September 2026. Eligible RCTs investigating acupuncture, electroacupuncture or Acu‑TENS for COPD were included. Two independent reviewers performed study selection and data extraction; Cohen's κ‑statistic was calculated to evaluate inter‑rater agreement for study eligibility and phase classification. Risk‑of‑bias assessment was conducted using the RoB 2 tool for randomized trials. Primary outcomes covered pulmonary function indicators, and secondary outcomes included exercise tolerance, symptom scales, inflammatory biomarkers and safety indicators. All analyses were performed under the consistency assumption for star‑shaped evidence networks without closed loops, where formal incoherence assessment was not feasible. All comparative estimates between active acupoint‑stimulation interventions were derived exclusively from indirect comparisons, which rely heavily on the transitivity assumption. Leave‑one‑out sensitivity analysis was implemented to test the robustness of treatment rankings derived from the surface under the cumulative ranking curve (SUCRA). Post‑hoc exploratory subgroup analyses stratified by COPD disease phase and intervention duration were conducted. SUCRA values represent relative ranking probability and do not inherently denote clinically meaningful superiority. Confidence in evidence was appraised using the CINeMA framework. Comparison‑adjusted funnel plots were generated for outcomes with sufficient available data.\nA total of 40 RCTs involving 2591 COPD participants and 14 clinical endpoints were included. All evidence networks were star‑shaped without closed loops; comparisons between different active acupoint‑stimulation modalities relied entirely on indirect evidence under an untested consistency assumption. For pulmonary function, relative to usual care (UC), Acu‑TENS combined with usual care (TEAS_UC) showed a statistically significant improvement in forced expiratory volume in one second (FEV₁) (WMD 0.41L, 95%CI 0.06‑0.76L), and acupuncture combined with usual care (ACU_UC) also statistically significant improved FEV₁ (WMD 0.31L, 95%CI 0.18‑0.44L). For exercise tolerance, ACU_UC produced a statistically significant increase in 6‑minute‑walk distance (6MWD) versus UC (WMD 73.62m, 95%CI 42.26‑104.98m). For respiratory symptoms, TEAS_UC yielded a statistically significant reduction in COPD Assessment Test (CAT) score (WMD -6.28, 95%CI -9.47 to -3.09) compared with UC. SUCRA‑based relative probability rankings suggested differential performance across endpoints, yet several rankings shifted after excluding individual studies, indicating limited stability. Most pairwise comparisons yielded low or very‑low confidence evidence according to CINeMA assessments. Safety data were sparse across included trials, with no documented serious adverse events or adverse‑event‑related treatment withdrawals.\nThree acupoint‑stimulation therapies as add‑on to usual care exhibited variable patterns of benefit across COPD‑related endpoints. TEAS_UC showed favourable pooled estimates for pulmonary‑function indices, dyspnoea‑related outcomes, and inflammatory biomarkers including interleukin‑6 and tumour necrosis factor‑α. ACU_UC appeared promising for exercise tolerance, forced vital capacity, health‑related quality‑of‑life, and safety outcomes. Electroacupuncture combined with usual care (EA_UC) yielded suggestive benefits for overall respiratory‑symptom‑scale score. These findings originate primarily from indirect comparisons within star‑shaped networks, and are constrained by low‑to‑very‑low evidence certainty, unstable treatment rankings, incomplete safety reporting, and moderate‑to‑high risk of violations to the transitivity assumption. SUCRA‑derived relative rankings should be interpreted cautiously and cannot establish definitive clinical superiority for any individual intervention. Further high‑quality multicentre randomised controlled trials are needed to validate the present results.",
       "first_seen": "2026-11-28 02:00:59 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "만성폐쇄성폐질환에서 침, 전침, 경피 경혈 전기자극의 보조치료 효과 비교: 네트워크 메타분석",
       "publication_types": [
         "Journal Article",
@@ -677,7 +958,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43101531/",
       "abstract": "Refractory peripheral ophthalmoplegia (RPO) is defined as peripheral ophthalmoplegia persisting despite at least one month of conventional treatment and with a deviation exceeding ±5° in at least one cardinal position. Patients with RPO experience persistent diplopia and restricted eye movement, which severely impair quality of life and mental health. Although acupuncture has shown promise in improving ocular microcirculation and promoting neuromuscular recovery, no randomised controlled trial (RCT) has been published targeting RPO. Therefore, this pilot study evaluates the safety of acupuncture for RPO, and to provide essential parameters for sample size calculation in a larger-scale RCT. Efficacy outcomes are exploratory.\nThis is a single-center, randomized, controlled pilot study. Participants will be enrolled in an 8-week study comprising two phases: a 4-week treatment period followed by a 4-week follow-up period. A total of 60 eligible patients diagnosed with RPO will be randomly assigned to either an acupuncture group or a periocular injection group. The primary endpoint is safety and the proportion of patients achieving a maximum deviation not exceeding ±5 degrees in all nine cardinal directions of the synoptophore. Secondary endpoints include the synoptophore, pupil size, the Berke scale, the Diplopia Symptom Rating Scale, the Patient Health Questionnaire-9 items, the Generalized Anxiety Disorder-7, the Credibility Expectation Questionnaire, and adverse events.",
       "first_seen": "2026-11-28 02:00:59 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "난치성 말초성 안근마비에 대한 침 치료의 예비 유효성과 안전성: 단일기관 무작위 대조 임상시험 프로토콜",
       "publication_types": [
         "Journal Article"
@@ -720,7 +1001,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044303/",
       "abstract": "Colorectal cancer (CRC) remains a leading cause of cancer-related mortality worldwide, yet most patients are refractory to immunotherapy. Shenlingcao oral liquid (SOL), a traditional Chinese medicine formula with established chemosensitizing activity in non-small cell lung cancer (NSCLC), remains to be systematically evaluated in CRC. Building on our prior demonstration of SOL efficacy in orthotopic and metastatic NSCLC models, we report concordant tissue pharmacokinetic profiles of its major bioactive constituents across lung, intestine and spleen, providing a pharmacological rationale for evaluating its activity in CRC. Using two etiologically distinct CRC models-inflammation-driven and APC-mutant mouse models, integrated multi-omics profiling and functional validation, we demonstrate that SOL suppresses colorectal tumorigenesis and prolongs survival associated with two complementary mechanisms. Specifically, SOL remodels the gut microbiota and bile acid metabolism, activates of FXR-dependent protective programs, restores intestinal barrier integrity, and selectively suppresses aberrant Wnt signaling in inflammation-associated colorectal carcinogenesis, an effect further validated in DSS-induced colitis. Furthermore, SOL consistently promotes intratumoral CD8+ T-cell infiltration and upregulates the immunoglobulin complex (IG) gene expression across both models. Elevated IG gene signature status was associated with favorable prognosis and enhanced immune infiltration in patients with APC-mutant CRC. Accordingly, SOL potentiated PD-1 blockade in both microsatellite-stable and microsatellite instability-high CRC models, as well as in an orthotopic NSCLC model, supporting a conserved immunomodulatory mechanism. Together, our findings demonstrate that SOL suppresses colorectal tumorigenesis through coordinated inhibiting of pro-tumorigenic inflammation and reprogramming of the tumor immune microenvironment, providing a mechanistic rationale for developing SOL as a multitarget therapeutic strategy for CRC prevention and immunotherapy sensitization.",
       "first_seen": "2026-11-27 02:13:42 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "선링차오 경구액이 대장암의 면역 미세환경을 재프로그래밍하고 종양 촉진성 염증을 억제한다",
       "publication_types": [
         "Journal Article"
@@ -759,7 +1040,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025386/",
       "abstract": "The NOD-like receptor family pyrin domain-containing 3 (NLRP3) inflammasome is a cytosolic multiprotein signaling platform that coordinates caspase-1 activation, interleukin-1β (IL-1β) and IL-18 maturation, and pyroptosis following infection or tissue injury. Its dysregulation contributes to diverse inflammatory diseases. Natural products offer structurally diverse scaffolds for NLRP3 modulator discovery.\nThis review evaluates natural products that inhibit NLRP3 inflammasome activation, with emphasis on their chemical diversity, direct and indirect mechanisms, structure-activity relationships, and translational limitations.\nPubMed and Web of Science were searched from database inception through July, 2026 using combinations of \"NLRP3\" with \"natural compounds\", \"traditional Chinese medicine\", or \"Chinese herbal medicine\". Manual screening identified 46 structurally defined compounds with experimental evidence of NLRP3 regulation. Clinical trial registries were searched through July 2026 for NLRP3-targeting agents in clinical development.\nThe 46 natural compounds comprised alkaloids, terpenoids, flavonoids, and phenolic compounds. Their reported mechanisms included direct engagement of NLRP3, interference with NLRP3-NEK7-dependent inflammasome assembly, and indirect modulation of NF-κB-dependent priming, oxidative and mitochondrial stress, ion fluxes, autophagy, and mitophagy. Direct target engagement was supported for only a limited subset, whereas most compounds acted through upstream pathways. Clinical development was dominated by synthetic inhibitors, while clinical validation of natural-product-derived NLRP3 modulators remained limited.\nNatural products represent a promising source of NLRP3 inflammasome modulators and lead scaffolds for anti-inflammatory drug discovery. Further studies should establish target engagement and selectivity, characterize pharmacokinetic and safety profiles, and validate efficacy in clinically relevant models to support clinical translation.",
       "first_seen": "2026-11-27 02:13:42 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "NLRP3 인플라마좀의 조절인자로서 천연물: 작용기전, 화학적 다양성 및 치료적 잠재력",
       "publication_types": [
         "Journal Article",
@@ -881,7 +1162,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097059/",
       "abstract": "A dual-model collaborative framework for intelligent acupuncture prescription recommendation was proposed. Specifically, symptom-to-acupoint mapping was formulated as an end-to-end text generation task and an intelligent recommendation method based on dual-model collaboration with consistency calibration (DM3C) was proposed. By combining a domain-fine-tuned generator, retrieval-augmented LLM outputs, and a consistency-calibrated random forest filter, the proposed DM3C enhances the generalizability and recall of intelligent acupuncture prescription recommendations, these findings demonstrate its potential as an auxiliary acupoint recommendation tool.",
       "first_seen": "2026-11-27 02:13:42 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "일관성 보정이 포함된 이중 모델 협업 기반 지능형 침구 처방 추천",
       "publication_types": [
         "Journal Article"
@@ -962,7 +1243,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085631/",
       "abstract": "Brain clearance systems, particularly the glymphatic pathway and meningeal lymphatic drainage, are increasingly recognized as important regulators of central nervous system homeostasis. These systems support cerebrospinal fluid-interstitial fluid exchange and contribute to the removal of metabolic waste, misfolded proteins, and inflammatory mediators. Aquaporin-4 (AQP4) polarization at astrocytic endfeet is an important determinant of perivascular fluid transport, whereas meningeal lymphatic vessels provide an extracranial route for macromolecular and immune drainage. Acupuncture, especially electroacupuncture, has been reported to influence cerebral perfusion, neurovascular function, astrocyte activity, neuroinflammation, autonomic balance, and sleep-related physiology. These observations raise the possibility that acupuncture could influence physiological determinants of brain clearance; however, direct experimental evidence remains scarce and predominantly preclinical. In this critical narrative review, we evaluate the limited direct and near-direct evidence linking acupuncture to glymphatic transport and AQP4-related clearance, distinguish it from broader indirect mechanistic support, and identify meningeal-cervical lymphatic regulation as a largely untested hypothesis. We further propose a testable framework involving neurovascular modulation, astrocyte-AQP4 remodeling, inflammatory resolution, autonomic regulation, and sleep/arousal pathways. Particular emphasis is placed on methodological limitations, reverse causality, and the need for tracer-based imaging, spatial AQP4 analysis, lymphatic assessment, and pathway-specific interventions before brain-clearance regulation can be considered a causal mechanism of acupuncture-induced neuroprotection.",
       "first_seen": "2026-11-27 02:13:42 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "침과 뇌 청소 시스템: 글림프계 기능, AQP4 극성화, 수막 림프 배액에 대한 비판적 서술적 고찰",
       "publication_types": [
         "Journal Article",
@@ -1044,7 +1325,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43093440/",
       "abstract": "Background:Annona purpurea is traditionally employed in Mexico to treat type 2 diabetes mellitus (T2DM); however, its bioactive constituents remain uncharacterized. This study investigated the safety profile, antihyperglycemic efficacy and bioactive secondary metabolites of an ethanolic leaf extract (EEAp). Methods: Acute oral toxicity was tested following OECD Guideline 423. Antihyperglycemic activity was evaluated in healthy normoglycemic (HM) and high-fat diet/streptozotocin-induced diabetic (T2DM) BALB/c mice across acute (4 h) and subchronic (4 weeks) regimens. Bio-guided liquid-liquid fractionation and preparative chromatographic isolation were combined with NMR and EI-MS spectroscopic identification. Results: EEAp exhibited low oral acute toxicity (LD50 > 3000 mg/kg). In T2DM mice, acute administration of EEAp (200 mg/kg) and its chloroform fraction (CHCl3Fr, 100 mg/kg) significantly attenuated hyperglycemia. Chromatographic purification of CHCl3Fr afforded caryophyllene oxide, β-sitosterol, and farnesal as major constituents. Subchronically, while EEAp prevented progressive glycemic escalation without significantly lowering %HbA1c, purified farnesal (50 mg/kg) exerted the most prominent antidiabetic efficacy, matching the glycemic control and significant %HbA1c reductions of canagliflozin, while selectively reducing circulating triglycerides and visceral adiposity. Crucially, unlike canagliflozin, farnesal did not disrupt normoglycemic homeostasis or provoke hypoglycemic episodes in healthy mice. Conclusions: These findings authenticate the traditional use of A. purpurea and establish farnesal as a promising natural euglycemic agent for T2DM management.",
       "first_seen": "2026-11-27 02:13:42 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "당뇨병 치료를 위한 멕시코 전통의학의 중요한 자원인 Annona purpurea의 생물유도 기반 식물화학 연구",
       "publication_types": [
         "Journal Article"
@@ -1086,7 +1367,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43093367/",
       "abstract": "Background/Objectives: Anxiety and depression are leading causes of disability worldwide. Although current pharmaceuticals are effective, adverse effects reduce adherence, driving the search for alternatives in traditional plant-based medicine. This article analyzes ancient Mesoamerican codices and documents to identify candidate plants, establishing a baseline for pharmacological validation and potential treatment development. Methods: This narrative review analyzes and synthesizes data from specialized databases and physical libraries in Spanish and English. Results: Plants described in Mesoamerican codices demonstrate anxiolytic- and antidepressant-like effects in preclinical models, linked to phytochemicals such as sterols, flavonoids, alkaloids, and terpenes. Mechanisms appear to involve oxytocinergic cells; the GABAergic, serotonergic, noradrenergic, and dopaminergic systems; BDNF activation; and monoamine oxidase regulation. Although translation is complicated by uncertainties in historical interpretation, botanical identification, and reproducibility, these studies remain essential for identifying natural products to inform future drug discovery. Conclusions: Analyzing ancient Mesoamerican medical records helps identify plants with anxiolytic and antidepressant potential. However, characterizing their pharmacokinetic, toxicological, and neurochemical profiles is required before proposing clinical trials to ensure patient safety.",
       "first_seen": "2026-11-27 02:13:42 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "메소아메리카 코덱스: 항불안·항우울제 약물 발굴의 가능성",
       "publication_types": [
         "Journal Article",
@@ -1252,7 +1533,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43094719/",
       "abstract": "To characterize stage-specific symptom-cluster organization, identify heterogeneous longitudinal trajectories of fixed-core psychological-sleep and fatigue burden, and examine sociodemographic, clinical, psychosocial, and treatment-timing correlates of trajectory membership in patients with peripheral facial paralysis (PFP).\nIn this prospective longitudinal cohort, 283 adults with PFP were assessed during the acute phase and at 1, 3, and 6 months after onset. Principal component analysis described stage-specific symptom-cluster organization. To ensure longitudinal comparability, trajectory analyses used fixed-core symptom-burden composites measured identically at all four assessments: anxiety and disturbed sleep for psychological-sleep burden, and lack of energy, drowsiness, and difficulty concentrating for fatigue burden. Piecewise random-intercept growth-mixture models were estimated in 239 complete cases, with full-information maximum-likelihood (FIML) sensitivity analyses in all 283 participants. Baseline factors associated with the final two-class solutions were examined using multiplicity-aware screening and Firth penalized binary logistic regression.\nThe number of common symptoms decreased from 20 at baseline to 5 at 6 months, and time-specific PCA components were reorganized across recovery. Fixed-core psychological-sleep and fatigue burden both declined overall (Friedman χ 2 = 217.825 and 274.458, respectively; both p < 0.001). Two numerically admissible trajectories were retained for each domain. Psychological-sleep burden comprised an early-decreasing trajectory (n = 199, 83.3%) and a delayed-decreasing trajectory (n = 40, 16.7%); fatigue burden comprised a low-rapid-decreasing trajectory (n = 200, 83.7%) and a high-persistent trajectory (n = 39, 16.3%). FIML analyses in all 283 participants closely reproduced both two-class structures. No robust baseline predictor of psychological-sleep trajectory membership remained after multiplicity correction. For fatigue, autumn/winter onset (OR = 7.049, 95% CI 2.525-23.364), non-acute acupuncture initiation (OR = 11.281, 95% CI 4.625-30.030), and higher MCMQ avoidance scores (OR = 0.646 per point, 95% CI 0.482-0.810) were associated with membership in the high-persistent trajectory.\nSymptom organization changed across recovery, while fixed-core psychological-sleep and fatigue burden showed two heterogeneous longitudinal courses. The primary class structures were robust to FIML handling of missing repeated measures, although censored-normal sensitivity analyses indicated that latent-class allocation may be sensitive to floor effects, particularly for fatigue. Associations with baseline characteristics should be interpreted as exploratory and non-causal.",
       "first_seen": "2026-11-27 02:13:42 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "말초 안면마비 환자에서 증상군 궤적과 관련 요인: 전향적 코호트 연구",
       "publication_types": [
         "Journal Article"
@@ -1292,7 +1573,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43072944/",
       "abstract": "The molecular processes occurring at the interface between biocompatible solid-phase microextraction (SPME) coatings and biological tissue remain poorly understood. The routine post-extraction washing step provides an opportunity to recover and characterize molecules associated with this interface before analytes retained in the extraction phase are desorbed.\nIn this study, washing fractions generated after 30 min of extraction from bovine skeletal-muscle tissue slices using acupuncture-needle SPME probes coated with C18, self-wettable HLB (wHLB), weak anion-exchange (WAX), or phenylboronic acid (PBA) phases were analyzed by imaged capillary isoelectric focusing with UV and mass spectrometric detection (icIEF-UV/MS) for intact-protein profiling and by liquid chromatography-high-resolution mass spectrometry (LC-HRMS) for metabolomic and lipidomic profiling. Protein analysis revealed several putative skeletal-muscle protein matches in washing fractions obtained with both WAX and PBA coatings, despite their distinct extraction chemistries, demonstrating coating-dependent recovery of tissue-derived proteins during washing. Washing multiple needles in a fixed volume increased the number of detected intact protein masses, improving protein-profile coverage. Metabolomic and lipidomic profiling revealed coating-dependent differences in the distributions of molecular features between the washing and desorption fractions, demonstrating their distinct molecular compositions. In particular, for C18-coated probes, the washing fraction provided complementary information on relatively polar molecular features that were weakly represented or absent in the corresponding desorption fraction.\nThese findings establish the routinely discarded SPME washing fraction as an additional source of molecular information complementary to conventional desorption. Analysis of both fractions may therefore expand molecular coverage from a single sampling event without requiring additional tissue sampling.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "SPME 실험에서 간과된 분획인 세척 분획의 분자정보원으로서의 가치",
       "publication_types": [
         "Journal Article"
@@ -1331,7 +1612,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43079943/",
       "abstract": "Enhanced Recovery After Surgery (ERAS) protocols have significantly improved perioperative outcomes; however, challenges including opioid-related adverse effects, postoperative nausea and vomiting (PONV), delayed gastrointestinal recovery, and chronic post-surgical pain remain incompletely resolved. These limitations are closely linked to perioperative neuroimmune and autonomic dysregulation, which current pharmacologic strategies do not adequately address. This review examines acupuncture and acupoint-based stimulation modalities, including electroacupuncture and transcutaneous electrical acupoint stimulation, as adjunctive interventions within ERAS pathways. Current evidence suggests that these modalities may reduce postoperative pain and opioid consumption, decrease PONV incidence, and support gastrointestinal recovery in selected perioperative settings, with generally acceptable safety when delivered by trained practitioners. Mechanistic investigations suggest that these effects may involve modulation of spinal nociceptive processing, vagal anti-inflammatory pathways, and autonomic balance. Despite heterogeneity in study design and intervention protocols, the cumulative evidence supports the potential role of acupuncture as an adjunctive perioperative strategy, particularly for PONV and selected recovery outcomes. Acupuncture may serve as a mechanism-informed adjunct within ERAS pathways, with stronger conclusions requiring large, high-quality randomized controlled trials using standardized protocols and clinically meaningful endpoints.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "수술 후 회복 강화(ERAS)에서 침술 통합: 근거 기반 종합 고찰",
       "publication_types": [
         "Journal Article",
@@ -1416,7 +1697,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43082241/",
       "abstract": "Type 2 diabetes mellitus (T2DM) is one of the most common chronic diseases, affecting 537 million adults worldwide, a number projected to rise to 783 million by 2045. Single-target agents lower glucose but act weakly on the inflammatory, oxidative and microbial features driving residual complication risk. Chinese herbal medicine addresses this limitation. This review summarizes current evidence on Chinese herbal medicine in the prevention and treatment of T2DM, covering single herbs, active constituents and classic formulas. Herbal medicines and constituents act simultaneously on insulin signaling, inflammation, oxidative stress and the gut microbiota, a profile matching the multifactorial pathophysiology of T2DM and complementing current pharmacotherapy. Added to standard therapy, herbal interventions improve glycemia, insulin resistance and β-cell function, and slow progression from prediabetes to diabetes, with a low incidence of hypoglycemia. Single herbs (Coptis chinensis, Panax ginseng, Pueraria lobata), active constituents (berberine, puerarin, quercetin, baicalin, ginsenoside Rb1), and classic formulas (Ge-Gen-Qin-Lian Decoction, Liu-Wei-Di-Huang Pill) activate AMPK and PI3K/Akt-GLUT4 signaling, preserve β-cell identity and survival, and remodel the gut microbiota and bile acid pool. The gut is a recurrent upstream site of action, so that the low oral bioavailability of several constituents is part of the mechanism rather than a limitation. Mechanistic evidence remains predominantly preclinical, batch variability limits reproducibility, and no trial reviewed here reports cardiovascular or renal hard endpoints. Chinese herbal medicine represents a promising adjunct to standard type 2 diabetes care, offering a mechanistic breadth that addresses residual complication risks. To validate these broader metabolic benefits, future clinical trials must evaluate its efficacy against definitive clinical endpoints.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "제2형 당뇨병의 예방과 치료에서의 한약",
       "publication_types": [
         "Journal Article"
@@ -1496,7 +1777,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051701/",
       "abstract": "Data mining has become a widely used method in acupuncture literature research in recent years. This paper summarizes common problems in data mining research papers on acupuncture literature, including unreasonable research purposes, insufficient methodological rigor, uneven quality of original literature, and inadequate in-depth analysis of results. From the perspective of improving the practical value of such papers, suggestions are put forward for research topic selection and paper writing, such as clarifying practical clinical problems to be solved, standardizing the design, implementation and reporting of acupuncture clinical trials, improving the quality of original literature, and scientifically analyzing mining results. It is expected to enhance the application efficiency of data mining in acupuncture literature research and the practical value of such studies.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "침구 문헌 연구에서 데이터 마이닝 논문의 자주 묻는 질문",
       "publication_types": [
         "English Abstract",
@@ -1536,7 +1817,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051700/",
       "abstract": "Parkinson's disease (PD) is the second most common neurodegenerative disorder worldwide. Accumulating evidence from recent years indicates a strong association between PD pathogenesis and gut-brain axis dysfunction, with impairment of the intestinal barrier being recognized as a critical initiating factor. This review summarizes current research on the multi-target mechanisms through which acupuncture protects the intestinal barrier and thereby intervenes in PD progression. Evidence suggests that acupuncture can restore gut microbiota homeostasis by increasing short-chain fatty acids and reducing lipopolysaccharide levels; upregulate the expression of tight junction proteins (zonula occludens-1, occludin) and mucin (Muc 2), thereby directly reinforcing the intestinal physical barrier; effectively clear aberrant α-Syn aggregates in the colon and suppress the NOD-like receptor 3 and nuclear factor κB pathway to alleviate intestinal inflammation. These mechanisms act synergistically to maintain intestinal barrier integrity and block the transmission of pathological signals from the gut to the brain.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "침구가 장 장벽을 보호하여 파킨슨병에 개입하는 기전 연구 진전",
       "publication_types": [
         "Journal Article",
@@ -1577,7 +1858,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051699/",
       "abstract": "Acupuncture can effectively improve cognitive function and delay disease progression in patients with Alzheimer's disease (AD). Studies have shown that acupuncture treatment for AD is closely related to the effective regulation of the neuro-endocrine-immune (NEI) network. This article reviews the NEI mechanism of acupuncture in the treatment of AD mainly from the following aspects: benign regulation of the nervous system--regulating levels of central neurotransmitters (cholinergic, monoaminergic, amino acid, neuropeptide) and their receptors, brain-derived neurotrophic factor levels, and regulation of neuronal cell cycle re-entry; regulation of the endocrine system--ameliorating hypothalamic-pituitary-adrenal axis dysfunction, regulating levels of related hormones (estrogen, testosterone) and insulin-like growth factor-1; regulation of the immune system--modulating activation of central neuroimmune cells (microglia, astrocytes) and homeostasis of the peripheral immune system, and regulating related inflammatory signaling pathways (such as Toll-like receptor 4/nuclear factor-κB, Janus kinase 2/signal transducer and activator of transcription 3, phosphatidylinositol 3-kinase/protein kinase B, etc.). This article aims to provide a basis for further exploring the mechanism and clinical applications of acupuncture in the treatment of AD.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "알츠하이머병 치료에서 침의 신경-내분비-면역 조절 기전 연구 진전",
       "publication_types": [
         "Journal Article",
@@ -1618,7 +1899,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051698/",
       "abstract": "To explore the mechanism of acupuncture in improving ovarian function in rats with premature ovarian insufficiency (POI) by regulating the inflammatory response and apoptosis via the mitogen-activated protein kinase kinase (MEK)/extracellular signal-regulated kinase (ERK) pathway.\nSD rats were randomly divided into blank, POI and acupuncture groups, with 15 rats in each group. The POI model was established by intraperitoneal injection of cyclophosphamide for 15 consecutive days. Rats in the acupuncture group received acupuncture at \"Guanyuan\" (CV4) and bilateral \"Sanyinjiao\" (SP6) for 30 min, once daily for 3 weeks. The estrous cycle of rats was observed. Body weight and ovarian wet weight were measured, and the ovarian index was calculated. Ovarian histopathology was observed after HE staining, and follicles at different stages were counted. The serum contents of anti-Mullerian hormone (AMH), estradiol (E2), follicle-stimulating hormone (FSH), interleukin (IL)-1β, IL-10, and tumor necrosis factor-α (TNF-α), and the ovarian contents of IL-1β, IL-10, and TNF-α, were detected by ELISA. The apoptosis level of granulosa cells was assessed by flow cytometry. The mRNA expressions of MEK1/2, ERK1/2, Bcl-2 associated X protein (Bax), B-cell lymphoma-2 (Bcl-2), nuclear factor-κB p65 (NF-κB p65), and cyclooxygenase-2 (COX-2) in the ovary were detected by qPCR. The protein expressions of phosphorylated (p)- MEK1/2, MEK1/2, p-ERK1/2, ERK1/2, Bax, Bcl-2, NF-κB p65, and COX-2 were detected by Western blot. Immunofluorescence was used to detect the expression of p-ERK1/2 protein in ovarian tissue.\nCompared with the blank group, the POI group showed an increased disorder rate of the estrous cycle (P<0.01), and decreased body weight, ovarian wet weight, and ovarian index (P<0.01);disordered ovarian pathological structure, decreased numbers of primordial, primary, secondary, and mature follicles (P<0.01), and increased number of atretic follicles (P<0.01). Additionally, the contents of serum FSH, IL-1β, and TNF-α, as well as ovarian IL-1β and TNF-α were increased (P<0.01), whereas the contents of serum AMH, E2, IL-10, and ovarian IL-10 were decreased (P<0.01). The apoptosis level of granulosa cells was elevated (P<0.01). The mRNA expressions of MEK1/2, ERK1/2, Bax, NF-κB p65 and COX-2 in the ovary were increased (P<0.01), while Bcl-2 mRNA expression was decreased (P<0.01). The protein expressions of p-MEK1/2, p-ERK1/2, Bax, NF-κB p65 and COX-2 were increased (P<0.01), while Bcl-2 protein expression was decreased (P<0.01). The immunofluorescence intensity of p-ERK1/2 in the ovary was enhanced (P<0.01). Compared with the POI group, all the above indicators were significantly reversed in the acupuncture group (P<0.01, P<0.05).\nAcupuncture can improve ovarian function in POI rats. The mechanism may be related to regulating the MEK/ERK signaling pathway, thereby alleviating ovarian inflammatory response and inhibiting granulosa cell apoptosis.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "MEK/ERK 경로를 통해 염증 반응과 세포자멸사를 조절하여 조기난소부전 개선에 미치는 침 치료의 기전 연구",
       "publication_types": [
         "English Abstract",
@@ -1659,7 +1940,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051697/",
       "abstract": "To observe the effect of moxibustion at \"Guanyuan\" (CV4) on urodynamics and mitochondrial iron metabolism in spinal cord tissue of rats with urinary retention after spinal cord injury (SCI), investigate the mechanism of moxibustion in treating urinary retention after spinal cord injury.\nForty-four Wistar rats were randomly divided into a sham operation group (n=12) and a modeling group (n=32). The urinary retention model after SCI was established using Allen's weight-drop method in the modeling group. Twenty-four successfully modeled rats were then randomly divided into a model group (n=12) and a moxibustion group (n=12). Rats in the moxibustion group received moxibustion at CV4 for 15 min, once daily for 14 consecutive days. After the intervention, urodynamic parameters including bladder maximum capacity, bladder leak point pressure, and bladder compliance were measured. HE staining was used to observe the morphology of the injured spinal cord segment. The ultrastructure of spinal cord neuronal mitochondria was observed by transmission electron microscopy (TEM). Iron deposition in the injured spinal cord segment was observed by Prussian blue staining. The activity of mitochondrial respiratory complex I in spinal cord tissue was measured by colorimetric assay. Western blot was used to detect the relative protein expression levels of ferritin heavy chain 1 (FTH1), ferritin light chain (FTL), voltage-dependent anion channel 2 (VDAC2), mitochondrial ferritin (FTMT), CDGSH iron-sulfur domain-containing protein 1 (CISD1), and CDGSH iron-sulfur domain-containing protein 2 (CISD2) in mitochondria.\nCompared with the sham operation group, the model group exhibited significantly increased bladder maximum capacity and bladder compliance (P<0.01), and decreased leak point pressure (P<0.01). Histologically, the spinal cord tissue displayed extensive vacuolization, severe erythrocyte infiltration, and significant iron deposition. TEM revealed swollen mitochondria with vanished cristae and partial membrane rupture. Moreover, the activity of mitochondrial respiratory complex I was significantly reduced (P<0.01). Protein expressions of FTH1 and FTL, as well as mitochondrial FTMT, CISD1, and CISD2, were significantly down-regulated (P<0.01), whereas VDAC2 expression was significantly up-regulated (P<0.01). Compared with the model group, the moxibustion group showed decreased bladder maximum capacity and bladder compliance (P<0.05), and increased leak point pressure (P<0.05). The histopathological damage was notably alleviated, with reduced erythrocyte infiltration and iron deposition. Mitochondrial morphology was largely intact, with an increased number of normal mitochondria. The activity of mitochondrial respiratory complex I was significantly elevated (P<0.05). Furthermore, the protein expressions of FTH1, FTL, FTMT, CISD1, and CISD2 were significantly up-regulated (P<0.05, P<0.01), while VDAC2 was significantly down-regulated (P<0.05).\nMoxibustion at CV4 can improve bladder function in rats with urinary retention after SCI. The mechanism may be related to its function in regulating mitochondrial iron metabolism in spinal cord tissue, thereby repairing the injured spinal cord and promoting the micturition reflex.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "척수손상 후 요저류 랫드에서 관원(CV4) 뜸이 척수 조직의 미토콘드리아 철대사에 미치는 영향",
       "publication_types": [
         "English Abstract",
@@ -1700,7 +1981,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051696/",
       "abstract": "To observe the effect of electroacupuncture (EA) at \"Tianshu\" (ST25) and \"Shangjuxu\" (ST37) acupoints on the expressions of mitochondrial unfolded protein response (UPRmt) - related proteins in the colon tissue of functional constipation (FC) model mice, so as to explore its potential mechanisms underlying improvement of FC.\nEighteen male C57BL/6J mice were randomly divided into 3 groups:normal control (NC), FC model (M), and EA (n=6 per group). The FC model was established by gavage of loperamide suspension (1 mg/mL, 0.1 mL/10 g), twice daily for 14 d. The EA group received alternating unilateral EA stimulation of ST25 and ST37(3 Hz/15 Hz, an electric current intensity being able to induce slight tremor of the mouse's limbs) for 20 min, once daily, 5 d a week for 2 weeks. The mice in the NC and M groups underwent equivalent restraint. Gastrointestinal transit function was assessed by measuring the first blue stool discharge time, 6-hour fecal pellet count, stool character score, rate of water content, and intestinal propulsion rate. Histopathological changes of the colon tissue were examined by H.E. staining, and the mitochondrial ultrastructure of colonic smooth muscle cells (SMCs) was observed by using a transmission electron microscopy (TEM). Mitochondrial membrane potential (MMP) and the mitochondrial reactive oxygen species (mtROS) levels were assayed using flow cytometry, and the mitochondrial ATP content in the colon tissue was measured using colorimetric assay. The immunohistochemistry stain was employed to detect the expressions of key UPRmt markers heat shock protein-60 (HSP60) and LON protease 1 (LONP1) in the colon tissue.\nCompared with the NC group, the M group exhibited a significant increase in the first blue stool discharge time and average immunofluorescence intensity of mtROS (P<0.01), and a considerable reduction in the 6-hour fecal pellet count, stool character score, rate of water content, small intestine propulsion rate, MMP level, ATP content, and the expressions of HSP60 and LONP1 proteins in the colon tissue (P<0.01, P<0.05). Following EA intervention, compared to the M group, the EA group showed a marked decrease in the first blue stool discharge time and average immunofluorescence intensity of mtROS (P<0.01), and a notable increase in the 6-hour fecal pellet count, stool character score, rate of water content, small intestine propulsion rate, MMP, ATP content, and the expression of HSP60 and LONP1 proteins in the colon tissue (P<0.01, P<0.05). The results of ultrastructure showed that the mitochondria of SMCs in the colon tissue was significantly swollen, with membrane damage and severe cristae rupture in the M group, while in the EA group, the mitochondrial swelling was mild, with significant improvement in the membrane and cristae integrity of the SMCs.\nEA at ST25 and ST37 can effectively ameliorate gastrointestinal dysfunction and restore mitochondrial integrity in colonic SMCs of FC mice, which may be associated with its functions in up-regulating the expressions of HSP60 and LONP1 proteins to activate UPRmt.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "기능성 변비 생쥐의 결장 조직에서 미토콘드리아 unfolded protein response 관련 단백질에 대한 전침의 효과",
       "publication_types": [
         "English Abstract",
@@ -1740,7 +2021,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051695/",
       "abstract": "To study the mechanism of electroacupuncture (EA) of \"Shangjuxu\"(ST37) underlying improvement of colonic dysmotility in ulcerative colitis (UC) mice through regulating hyperpolarization-activated cyclic nucleotide-gated cation channel 2 (HCN2).\nMale C57BL/6J mice were randomized into control, model and EA groups, with 8 mice in each group. The UC model was established by giving 2.5% dextran sulfate sodium (DSS) to the mice. EA (2 Hz/100 Hz, 0.9 mA) was applied at bilateral ST37 for 20 min, once a day for 7 d. The body weight, stool appearance and bloody stool conditions were recorded and the disease activity index (DAI) score was determined. The morphological changes of the colonic tissue were observed after H.E. staining. The changes of colonic motility before and after EA intervention were assessed by using in vivo and in vitro electrophysiological methods. The colonic transit time (glass bead method) and intestinal propulsion rate (ink mark method) were calculated. The positive expression of colonic HCN2, 5-hydroxytryptamine (5-HT), tryptophan hydroxylase 1 (TPH1), and serotonin transporter (SERT) were detected by immunofluorescence staining. The expression levels of TPH1 and SERT mRNAs and proteins were detected using real-time quantitative PCR and Western blot separately. The Vil1MerCreMerHCN2fl/fl mice were randomly divided into a control group and an induction group, with 8 mice in each group. The Vil1MerCreMerHCN2fl/fl mice were specifically conditionally knocked out the HCN2 gene in the intestinal epithelium. The mice in the induction group were injected with 5 mg/mL tamoxifen. ELISA was used to detect the contents of 5-HT and cyclic adenosine monophosphate (cAMP) in the serum. The RIN-14B cells were divided into a normal group and a transfection group. The transfection group was knocked down the expression of HCN2 in the RIN-14B cells. ELISA was used to detect the contents of 5-HT and cAMP in the cell supernatants. Real-time quantitative PCR was used to detect the mRNA expressions of HCN2 and TPH1 in the RIN-14B cells.\nIn contrast to the control group, the model group showed a significant decrease in the body weight and a notable increase in the DAI score and histopathological score (all P<0.001). In vivo and in vitro electrophysiology showed that DSS mice had significant colonic motility dysfunction, decreased frequency, amplitude, and the area under the curve (AUC) of colonic pressure curves (all P<0.001). Colonic transit time was strikingly prolonged while propulsion rate was significantly lower in DSS mice (all P<0.001). Expression of colonic HCN2, co-localized with 5-HT, were markedly increased (P<0.001), along with elevated expression of 5-HT, TPH1 and SERT (all P<0.001). All the increase and decrease of the indexes mentioned above were reversed by EA ( P<0.001, P<0.01, P<0.05). Conditional deletion of HCN2 in the intestinal epithelium markedly reduced the serum contents of 5-HT and cAMP ( P<0.001). Knockdown of HCN2 in RIN-14B cells reduced the expression levels of HCN2and TPH1 mRNAs (P<0.001), along with a significant decrease of the contents of 5-HT and cAMP in the cell supernatant (P<0.001).\nEA at ST37 can improve colonic dysmotility in UC mice by modulating the expression of HCN2 in enterochromaffin cells and regulating the release of 5-HT.",
       "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
+      "last_seen": "2026-11-30 01:22:58 UTC",
       "title_ko": "사전쑥(ST37) 전침이 사이클릭 뉴클레오타이드 개폐 양이온 채널을 통해 궤양성 대장염 생쥐의 대장 운동이상을 개선하는 기전 연구",
       "publication_types": [
         "English Abstract",
@@ -1767,294 +2048,6 @@
       },
       "categories": [
         "대사/비만",
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43051694",
-      "pmid": "43051694",
-      "doi": "10.13702/j.1000-0607.20251087",
-      "title": "[Effects of electroacupuncture on apoptosis and inflammation in rats with chronic obstructive pulmonary disease based on integrated stress responses].",
-      "journal": "Zhen ci yan jiu = Acupuncture research",
-      "pub_date": "2026-11-25",
-      "authors": "Huang L, Duan L, Chen L, Xue T, Yang S, He Q et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051694/",
-      "abstract": "To observe the effect of electroacupuncture on rats with chronic obstructive pulmonary disease (COPD), so as to explore its potential mechanisms.\nThirty SD rats were randomly divided into a control group, a model group, and an electroacupuncture group, with 10 rats in each group. The COPD model was established by combining lipopolysaccharide instillation with smoke exposure. Following successful modeling, the electroacupuncture group received bilateral electroacupuncture at the \"Feishu\"(BL23) and \"Zusanli\"(ST36) points (dense-disperse wave, 4 Hz/20 Hz, 1-3 mA), once daily, 20 min/session, for 2 consecutive weeks. General conditions of rats in each group were compared before and after intervention. Post-intervention, histopathological changes in lung tissue were observed via HE staining. Serum levels of interleukin (IL)-6, IL-10, tumor necrosis factor-α (TNF-α), and IL-1β were measured by ELISA. TUNEL staining was used to detect apoptosis in lung tissue, and the apoptosis index was calculated. The protein and mRNA expressions of protein kinase R-like endoplasmic reticulum kinase (PERK), eukaryotic initiation factor 2α (eIF2α), activating transcription factor 4 (ATF4), C/EBP homologous protein (CHOP), B-cell lymphoma-2 (Bcl-2), and Bcl-2-associated X protein (Bax) in lung tissue were detected by Western blot and real-time quantative PCR respectively.\nCompared with the control group, rats in the model group exhibited poorer general condition after intervention, with significant pathological damage in lung tissue;serum IL-6, TNF-α and IL-1β levels and the apoptosis index in lung tissue were significantly increased (P<0.01), and serum IL-10 level was decreased (P<0.01). The protein and mRNA expressions of PERK, eIF2α, ATF4, CHOP and Bax in lung tissue were increased (P<0.01, P<0.05), while Bcl-2 protein and mRNA expressions were decreased (P<0.01). Compared with the model group, rats in the electroacupuncture group showed improved general condition and reduced pathological damage in lung tissue;serum IL-6, TNF-α and IL-1β levels and apoptosis index were decreased (P<0.05, P<0.01), and serum IL-10 level was increased (P<0.01). The protein and mRNA expressions of PERK, eIF2α, ATF4, CHOP and Bax in lung tissue were decreased (P<0.05), and Bcl-2 protein and mRNA expressions were increased (P<0.05).\nElectroacupuncture ameliorates lung injury in COPD rats, potentially by inhibiting the PERK/eIF2α/ATF4/CHOP cascade of the integrated stress response pathway, thereby reducing apoptosis and inflammation.",
-      "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
-      "title_ko": "통합 스트레스 반응을 바탕으로 본 만성폐쇄성폐질환 랫드에서 전침의 세포사멸과 염증에 대한 영향",
-      "publication_types": [
-        "English Abstract",
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "전침이 COPD 랫드의 폐손상, 세포사멸, 염증 및 통합 스트레스 반응 경로에 어떤 영향을 주는지 평가하였다.",
-        "methods": "LPS와 흡연으로 COPD를 유도한 SD 랫드에 백수(BL23)와 족삼리(ST36) 전침을 2주간 시행한 뒤 폐조직 병리, 혈청 염증지표, 세포사멸 및 관련 단백·mRNA 발현을 비교한 동물실험이다.",
-        "results": "전침군은 모델군보다 폐조직 손상, 염증성 사이토카인, 세포사멸지수와 PERK/eIF2α/ATF4/CHOP 및 Bax 발현이 감소하고 Bcl-2 발현이 증가하였다.",
-        "clinical_takeaway": "이 연구는 전침이 COPD의 폐염증과 세포사멸 관련 경로를 조절할 가능성을 시사하지만, 동물실험 결과이므로 임상 적용은 신중히 해석해야 한다.",
-        "limitations": "랫드 동물모델과 단기간 중재 결과이므로 사람 COPD 환자에 대한 효과를 직접 추정하기 어렵다.",
-        "pico": {
-          "p": "LPS와 흡연으로 COPD를 유도한 SD 랫드",
-          "i": "백수(BL23)와 족삼리(ST36) 전침",
-          "c": "대조군 또는 모델군",
-          "o": "폐손상, 염증, 세포사멸지수, PERK/eIF2α/ATF4/CHOP 및 Bcl-2/Bax 발현"
-        }
-      },
-      "categories": [
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43051693",
-      "pmid": "43051693",
-      "doi": "10.13702/j.1000-0607.20251213",
-      "title": "[Mechanism of electroacupuncture at \"Yingxiang-Hegu\" (LI20-LI4) acupoints ameliorating allergic rhinitis in rats via modulating ILC2s through the IL-33/ST2 pathway].",
-      "journal": "Zhen ci yan jiu = Acupuncture research",
-      "pub_date": "2026-11-25",
-      "authors": "Wu H, Lü H, Zhang H, Hu Z, Li L, Zhai C et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051693/",
-      "abstract": "To investigate the regulatory effects of electroacupuncture at \"Yingxiang-Hegu\" (LI20-LI4) acupoints on the interleukin (IL)-33/growth stimulation expressed gene 2 (ST2) signaling pathway and type 2 innate lymphoid cells (ILC2s) in the nasal mucosa of allergic rhinitis (AR) rats, and to explore its therapeutic mechanism for AR.\nForty-eight SD rats were randomly divided into a control group (n=12) and a modeling group (n=36). Ovalbumin (OVA)-induced AR model was established. Thirty-six successfully modeled rats were further randomized into a model group (n=12), a western medicine group (n=12), and an electroacupuncture group (n=12). The electroacupuncture group received acupuncture at the paired points \"Yingxiang-Hegu\"(LI20-LI4) with the ipsilateral LI20 and LI4 points connected to an electroacupuncture device. Stimulation parameters were set as follows:sparse-dense wave, frequency 2 Hz /100 Hz, current intensity 1-2 mA, needle retention for 20 min. The western medicine group received oral administration of loratadine(0.1 mg/100 g). Interventions were administered once daily for 14 consecutive days in all groups. Nasal allergy symptoms (nose scratching, sneezing and nasal discharge) were observed and scored before and after modeling, as well as after intervention. After intervention, histopathological change in the nasal mucosal tissue was examined via hematoxylin and eosin (HE) staining. ELISA was used to detect serum ovalbumin-specific immunoglobulin E (OVA-sIgE), IL-9, and IL-13 levels. Immunofluorescence double staining was used to assess ST2 and thymic cell antigen 1 (Thy1, also known as CD90) positive expression and ILC2s numbers in nasal mucosal tissue. Real-time quantitative PCR was used to detect the mRNA expression levels of GATA binding protein 3(GATA3), retinoic acid-related orphan receptor alpha (ROR-α), IL-33, ST2, IL-1 receptor accessory protein (IL-1RAcP), myeloid differentiation primary-response protein 88 (MyD88), i IL-1 receptor-associated kinase 4 (IRAK4), and nuclear factor κB p65 subunit (NF-κB p65) in nasal mucosal tissue. Western blot was used to measure the protein expression levels of IL-33, ST2 and MyD88 in nasal mucosal tissue.\nFollowing OVA sensitization, nasal allergy symptom scores in the model group were significantly elevated compared to the control group (all>5 points, P<0.001), indicating successful modeling. After intervention, the nasal allergy symptom scores in the model group remained persistently high compared to the control group (P<0.001). HE staining revealed disrupted nasal mucosal barrier and marked inflammatory response. Serum OVA-sIgE, IL-9 and IL-13 levels were significantly elevated (P<0.001);the number of ILC2s in the nasal mucosa significantly increased (P<0.001), with enhanced fluorescence intensities of ST2 and Thy1 (P<0.001). GATA3, ROR-α, IL-33, ST2, IL-1RAcP, MyD88, IRAK4 and NF-κB p65 mRNA expression levels were elevated (P<0.001, P<0.01), while IL-33, ST2 and MyD88 protein expression levels were increased (P<0.001). Compared with the model group, both the electroacupuncture and western medicine groups showed a reversal of all the above indicators (P<0.001, P<0.01, P<0.05);HE staining revealed reduced inflammatory infiltration in the nasal mucosa and improved tissue structural integrity. No statistically significant differences were observed between the electroacupuncture group and the western medicine group for any of the measured indicators.\nElectroacupuncture at \"Yingxiang-Hegu\"(LI20-LI4) acupoints ameliorates OVA-induced nasal mucosal inflammatory changes in AR rats. This effect may be mediated by inhibiting the IL-33/ST2 signaling pathway and down-regulating ILC2s expression, thereby improving allergic rhinitis in rats.",
-      "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
-      "title_ko": "전침이 비향-합곡(LI20-LI4) 혈위에서 알레르기 비염 쥐의 IL-33/ST2 경로와 ILC2 조절을 통해 증상을 완화하는 기전",
-      "publication_types": [
-        "English Abstract",
-        "Journal Article"
-      ],
-      "evidence_type": "RCT",
-      "evidence_level": "높음",
-      "clinical_applicability": "높음",
-      "priority": "필독",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "전침이 OVA 유발 알레르기 비염 쥐에서 IL-33/ST2 신호와 ILC2를 조절하는지 확인하고자 했다.",
-        "methods": "OVA로 알레르기 비염을 유도한 흰쥐를 대조군, 모델군, 로라타딘군, 전침군으로 나누어 14일간 중재 후 증상, 조직병리, 혈청 지표, ILC2 및 관련 분자 발현을 비교했다.",
-        "results": "전침은 모델군에 비해 비강 점막 염증과 OVA-sIgE, IL-9, IL-13, ILC2 및 IL-33/ST2 관련 발현을 유의하게 낮췄고, 로라타딘군과 유사한 결과를 보였다.",
-        "clinical_takeaway": "이 동물실험은 LI20-LI4 전침이 알레르기 비염의 염증성 반응과 관련 경로를 조절할 가능성을 시사하지만, 임상 적용은 사람 대상 근거로 추가 확인이 필요하다.",
-        "limitations": "쥐 모델 연구이므로 사람 알레르기 비염에 대한 직접적 효과를 바로 일반화하기 어렵다.",
-        "pico": {
-          "p": "OVA 유발 알레르기 비염 쥐",
-          "i": "Yingxiang-Hegu(LI20-LI4) 전침",
-          "c": "모델군과 로라타딘군",
-          "o": "비강 증상, 조직염증, OVA-sIgE, IL-9/IL-13, ILC2 및 IL-33/ST2 관련 발현"
-        }
-      },
-      "categories": [
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43051692",
-      "pmid": "43051692",
-      "doi": "10.13702/j.1000-0607.20251280",
-      "title": "[Mechanism of acupotomy in regulating oxidative stress injury of cartilage in rabbits with knee osteoarthritis via the Sirt1/Nrf2/NQO1 signaling pathway].",
-      "journal": "Zhen ci yan jiu = Acupuncture research",
-      "pub_date": "2026-11-25",
-      "authors": "Wang M, Zhang Z, Cao Y, Li K, Zhang Z, An K et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051692/",
-      "abstract": "To observe the effect of acupotomy on the sirtuin 1 (Sirt1)/ nuclear factor erythroid 2-related factor 2 (Nrf2)/ NAD(P)H:quinone oxidoreductase 1(NQO1) signaling pathway of oxidative stress in the cartilage tissue of rabbits with knee osteoarthritis (KOA), so as to explore its underlying mechanism in ameliorating cartilage injury.\nTwenty-four male New Zealand rabbits were randomly divided into normal control, model, acupotomy, and acupotomy+inhibitor (EX-527, an inhibitor of Sirt1) groups, with 6 rabbits in each group. The KOA model was established by using the modified Videman method. After successful modeling, the acupotomy group received acupotomy releasing at the medial collateral ligament, lateral collateral ligament, medial patellar retinaculum, lateral patellar retinaculum, patellar ligament, and cord-like nodular points of the left lower limb, once weekly for 4 weeks. The acupotomy + inhibitor group received intraperitoneal injection of the Sirt1 inhibitor EX-527 30 min before every session of acupotomy intervention, once weekly for 4 weeks. Before intervention and one week after the final intervention, the Lequesne MG disability index score (Lequesne MG score) assessment and passive range of motion (PROM) measurement were performed. The cartilage tissue was collected for observing histopathological changes after H.E. and Safranin O-Fast Green staining, detecting the level of reactive oxygen species (ROS) with immunofluorescence stain, detecting the activity of superoxide dismutase (SOD) and glutathione peroxidase (GSH-Px) with colorimetric assay and enzymatic reaction combined with DTNB colorimetric method respectively, and for measuring the contents of total antioxidant capacity (T-AOC) with ABTS method, and MDA with TBA method. The contents of IL-1β and TNF-α in the synovial fluid were measured using ELISA. The expression levels of Sirt1, Nrf2, NQO1, recombinant A disintegrin and metalloproteinase with thrombospondin 5 (ADAMTS5) and matrix metalloproteinase-3 (MMP-3) proteins, and Sirt1, Nrf2 and NQO1 mRNAs in the cartilage tissue were detected using Western blot and real-time fluorescence quantitative PCR, separately.\nCompared with the normal control group, the model group showed a significant increase in the Lequesne MG score, contents of IL-1β, TNF-α and MDA, immunofluorescence intensity of ROS, and expression levels of Nrf2, MMP3 and ADAMTS5 proteins, and Nrf2 mRNA (P<0.01, P<0.05), and a significant decease in the PROM, contents of SOD, GSH-Px and T-AOC, and expression levels of Sirt1 protein and mRNA (P<0.01). In contrast to those of the model group, both the increase and decrease of the indexes mentioned above in the acupotomy group were all reversed (P<0.01). Compared with the model group, the Lequesne MG score, contents of TNF-α, MDA, and immunofluorescence intensity of ROS were obviously decreased (P<0.01, P<0.05), while the PROM, expression levels of Nrf2, Sirt1 and NQO1 mRNAs strikingly increased in the acupotomy+inhibitor group (P<0.01). The effects of acupotomy were significantly superior to those of acupotomy+inhibitor in lowering the Lequesne score, contents of TNF-α, IL-1β, MDA, ROS immunofluorescence intensity, expression levels of MMP3 and ADAMTS-5 proteins (P<0.01, P<0.05), and in increasing the PROM, contents of SOD, GSH-Px and T-AOC, expressions of Sirt1, Nrf2 and NQO1 proteins and mRNAs (P<0.01, P<0.05), suggesting a strikingly weakened efficacy of acupotomy after administration of inhibitor EX-527 and an involvement of Sirt1 in acupotomy effect. Morphological observation revealed that in the model group, the cartilage surface of the knee joint became thinner, and the number of chondrocytes was decreased, with disordered arrangement, and Safranin and Fast Green staining showed that the protein polysaccharides were lost. Compared with the model group, the number of chondrocytes was increased, with regular arrangement, clear nuclear and cytoplasmic structures, and the protein polysaccharides was increased in the acupotomy group;but in the acupotomy+inhibitor group, the damage of the cartilage surface was more severe compared to the acupotomy group.\nAcupotomy therapy can ameliorate joint function and cartilage pathological damage in KOA rabbits, which may be related to its functions in mitigating oxidative stress and inflammatory responses by activating the Sirt1/Nrf2/NQO1 signaling pathway.",
-      "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
-      "title_ko": "Sirt1/Nrf2/NQO1 신호경로를 통한 토끼 슬관절 골관절염의 연골 산화스트레스 손상 조절 기전에서의 아큐토미 효과",
-      "publication_types": [
-        "English Abstract",
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "아큐토미가 슬관절 골관절염 토끼의 연골 산화스트레스 손상과 관절 기능을 Sirt1/Nrf2/NQO1 신호경로를 통해 개선하는지 확인하고자 했다.",
-        "methods": "토끼 KOA 모델에서 아큐토미 단독군과 Sirt1 억제제(EX-527) 병용군을 비교하며, 기능평가·조직학·산화스트레스·염증지표와 관련 단백질 및 mRNA 발현을 관찰한 실험연구이다.",
-        "results": "아큐토미는 관절 기능과 연골 병리손상을 개선하고 산화스트레스·염증을 낮추었으며, EX-527로 그 효과가 약화되어 Sirt1/Nrf2/NQO1 경로 관여가 시사되었다.",
-        "clinical_takeaway": "이 전임상 결과는 아큐토미의 잠재적 기전을 시사하지만, 사람 KOA에 대한 임상적 유효성과 안전성은 추가 연구가 필요하다.",
-        "limitations": "토끼를 대상으로 한 소규모 동물실험이어서 인간 임상으로 직접 일반화하기 어렵다.",
-        "pico": {
-          "p": "슬관절 골관절염을 유도한 토끼",
-          "i": "아큐토미",
-          "c": "정상대조군, 모델군, 아큐토미+Sirt1 억제제(EX-527)",
-          "o": "관절 기능, 연골 조직학, 산화스트레스, 염증 및 Sirt1/Nrf2/NQO1 관련 발현"
-        }
-      },
-      "categories": [
-        "근골격",
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43051691",
-      "pmid": "43051691",
-      "doi": "10.13702/j.1000-0607.20251130",
-      "title": "[Electroacupuncture inhibits astrocyte activation and alleviates neuroinflammation in rats with ischemic stroke based on JAK2/STAT3 signaling pathway].",
-      "journal": "Zhen ci yan jiu = Acupuncture research",
-      "pub_date": "2026-11-25",
-      "authors": "Hua W, Zhou Z, Li S, Lan W, Jiang Y, Qiao F et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051691/",
-      "abstract": "To investigate the effect of electroacupuncture (EA) intervention on neuroinflammatory response in rats with ischemic stroke by modulating astrocyte activation, based on the Janus kinase 2(JAK2)/signal transducer and activator of transcription 3(STAT3) signaling pathway.\nForty-five male SD rats were randomly selected as the sham operation group. The ischemic stroke model was established by occlusion of the middle cerebral artery by referring to the modified Zea Longa's suture-occlusion method. Ninety successfully modeled rats were randomly assigned to model group and EA group which were further divided into subgroups based on the intervention time points (1, 3 and 7 d). For rats of the EA group, EA (2 Hz/10 Hz, 1.5 mA) was applied to \"Baihui\" (GV20) and \"Dazhui\" (GV14) for 20 min (starting from 2 h post-modeling), once daily for 1, 3 or 7 d. The modified neurological severity score (mNSS) was used to assess neurological deficits, and 2, 3, 5-Triphenyltetrazolium chloride (TTC) staining was employed to measure the cerebral infarction volume. Hematoxylin and Eosin (H&E) staining was used to observe histopathological changes in the ischemic cortex. The protein expression levels of glial fibrillary acidic protein (GFAP), JAK2, STAT3, phosphorylated-JAK2 (p-JAK2), p-STAT3, complement component 3 (C3), and S100 calcium-binding protein A10 (S100A10) in the ischemic brain tissue were detected using Western blot. The contents of tumor necrosis factor-α (TNF-α), interleukin-1β (IL-1β), and IL-6 in the ischemic brain tissue were determined using enzyme-linked immunosorbent assay (ELISA). The mRNA expression levels of GFAP, JAK2, and STAT3 in the ischemic brain tissue were detected by using quantitative real-time PCR. The double-staining immunofluorescence intensity of GFAP and STAT3 of the ischemic brain tissue was determined using immunofluorescence staining.\nCompared with the sham operation group, the model group showed a significant increase in cerebral infarction volume (P<0.01), and mNSS, protein expression levels of GFAP, JAK2, STAT3, p-JAK2, p-STAT3, and C3, contents of TNF-α, IL-1β, and IL-6 and mRNA expression levels of GFAP, JAK2 and STAT3 at the 1st, 3rd and 7th day (P<0.01), and the immunofluorescence intensity of GFAP and STAT3 co-staining (P<0.01), and a significant reduction in the expression of S100A10 at the 1st, 3rd and 7th day (P<0.01). The ischemic cortex exhibited severe neuronal structural damage, characterized by obvious nuclear pyknosis, cellular swelling and rupture, disordered axonal arrangement and vacuolar changes. After EA intervention, all the increased and decreased levels of the indexes mentioned above were reversed (P<0.05, P<0.01), including obvious improvement of morphology of neurons in the ischemic cortex, characterized by more regular cell arrangement and clearer cellular nucleus. Compared with the group receiving EA for 1 d, the group with 7 d of EA treatment exhibited lower protein expression levels of GFAP, C3 and S100A10 as well as decreased contents of TNF-α, IL-1β and IL-6 (P<0.01), while the group receiving EA for 3 d showed up-regulated S100A10 protein expression (P<0.05).\nEA can improve neurological deficits and reduce cerebral ischemic volume in ischemic stroke rats, which may be related to its functions in inhibiting the activation of the JAK2/STAT3 signaling pathway, mitigating neuroinflammation response mediated by excessive astrocyte activation, and the effects are time-dependent.",
-      "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
-      "title_ko": "JAK2/STAT3 신호경로를 바탕으로 전침이 허혈성 뇌졸중 랫드에서 성상교세포 활성화와 신경염증을 억제하는 효과",
-      "publication_types": [
-        "English Abstract",
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "전침이 허혈성 뇌졸중 랫드의 신경염증과 성상교세포 활성화에 어떤 영향을 주는지 평가했다.",
-        "methods": "중대뇌동맥 폐색으로 유도한 랫드 허혈성 뇌졸중 모델에 백회(GV20)와 대추(GV14) 전침을 1, 3, 7일간 시행하고 신경학적 점수, 경색체적, 조직병리, 단백질·mRNA 발현과 염증성 사이토카인을 분석했다.",
-        "results": "전침은 신경학적 결손과 뇌경색 크기를 줄였고 GFAP, JAK2/STAT3 활성, C3와 염증성 사이토카인을 감소시키며 S100A10을 회복시켰고, 이러한 효과는 시간 의존적으로 나타났다.",
-        "clinical_takeaway": "이 연구는 전침이 허혈성 뇌손상에서 과도한 성상교세포 활성과 신경염증을 완화할 가능성을 시사하지만, 동물실험 결과이므로 임상 적용은 신중히 해석해야 한다.",
-        "limitations": "랫드 동물모델 연구라 사람 환자에 대한 직접적 일반화가 어렵고, 임상적 유효성과 안전성은 추가 검증이 필요하다.",
-        "pico": {
-          "p": "허혈성 뇌졸중 랫드",
-          "i": "백회(GV20)·대추(GV14) 전침",
-          "c": "가짜수술군 또는 모델군",
-          "o": "신경학적 결손, 뇌경색체적, 신경염증 및 성상교세포 활성 관련 지표"
-        }
-      },
-      "categories": [
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43051690",
-      "pmid": "43051690",
-      "doi": "10.13702/j.1000-0607.20251216",
-      "title": "[Mechanism of acupuncture improving thrombolysis safety in ischemic stroke based on necroptosis mediated by RIPK1/RIPK3/MLKL signaling pathway].",
-      "journal": "Zhen ci yan jiu = Acupuncture research",
-      "pub_date": "2026-11-25",
-      "authors": "Song Y, Li S, Zhao Y, Huang Z, Chang S, Dong H et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051690/",
-      "abstract": "To observe the effect of acupuncture on inhibiting necroptosis mediated by the receptor-interacting protein kinase 1 (RIPK1)/receptor-interacting protein kinase 3 (RIPK3)/mixed lineage kinase domain-like protein (MLKL) signaling pathway in rat model of ischemic stroke, so as to reveal the mechanism underlying the improvement of ultra-time-window thrombolysis safety by acupuncture.\nNinety-nine male successful modeling SD rats were randomly divided into the model, 6 h thrombolysis, and acupuncture+6 h thrombolysis groups, with 33 rats in each group. In addition, 33 SD rats were randomly selected as the sham-operation group. Except for the sham-operation group, rats in the other groups were subjected to the autologous thromboembolism method to establish the ischemic stroke model. Rats in the 6 h thrombolysis group were treated with intravenous thrombolysis using recombinant tissue plasminogen activator (rt-PA) at 6 h after the successful modeling. Rats in the acupuncture+6 h thrombolysis group were additionally treated with acupuncture at bilateral \"Neiguan\" (PC6) and \"Shuigou\" (GV26) for 20 min after the thrombolysis. Neurological function was evaluated by Bederson score. The cerebral infarction volume was measured by 2, 3, 5-triphenyltetrazolium chloride staining. Blood-brain barrier (BBB) permeability was detected by Evans blue permeability assay. Brain water content was measured by the volume specific gravity method. Hemoglobin concentration was detected by spectrophotometry. The protein expressions of RIPK1, RIPK3, and p-MLKL were detected by Western blot. The mRNA expressions of RIPK1, RIPK3, and MLKL were detected by real-time PCR. The co-localization of p-MLKL and endothelial cells was detected by double immunofluorescence staining.\nAfter modeling, the cerebral blood flow of rats significantly decreased, and the neurobehavioral scores increased (P<0.01). At 24 h after successful modeling, compared with the sham-operation group, the model group had a significant increase in neurobehavioral scores, percentage of infarct volume, and BBB permeability (P<0.01), as well as an elevation in the protein expression level of RIPK1 (P<0.05) , the mRNA expression levels of RIPK1, RIPK3, and MLKL in the ischemic penumbra (IP, P<0.01, P<0.05), and increased percentage of co-localization of p-MLKL and endothelial cells in the IP(P<0.01). Following intervention and compared with the model group, the 6 h thrombolysis group had a further increase in BBB permeability, brain water content, and cerebral hemoglobin concentration (P<0.01, P<0.05);elevated protein expression levels of RIPK3 and p-MLKL in the IP (P<0.05);increased mRNA expression levels of RIPK3 and MLKL in the IP (P<0.05);and an increased percentage of co-localization of p-MLKL and endothelial cells in the IP (P<0.01). Compared with the model group, the acupuncture+6 h thrombolysis group showed decreased neurobehavioral scores, percentage of infarct volume, BBB permeability, and brain water content (P<0.01, P<0.05);decreased protein and mRNA expression levels of RIPK1 in the IP (P<0.05);and a reduced percentage of co-localization of p-MLKL and endothelial cells in the IP (P<0.05). Compared with the 6 h thrombolysis group, the acupuncture+6 h thrombolysis group demonstrated a significant decrease in all the aforementioned indicators (P<0.01, P<0.05).\nTimely intervention with acupuncture can improve neurological function, reduce cerebral infarct volume, lower BBB permeability, and decrease the incidence of thrombolytic complications in rats with ischemic stroke after thrombolysis, thereby improving the safety of thrombolysis. Its mechanism may be related to the inhibition of endothelial cell necroptosis mediated by the RIPK1/RIPK3/MLKL signaling pathway.",
-      "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
-      "title_ko": "허혈성 뇌졸중에서 아쿠포인트 자침이 RIPK1/RIPK3/MLKL 신호경로 매개 괴사성 세포사멸을 억제해 혈전용해 안전성을 높이는 기전",
-      "publication_types": [
-        "English Abstract",
-        "Journal Article"
-      ],
-      "evidence_type": "Safety",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [
-        "safety"
-      ],
-      "summary_status": "complete",
-      "summary": {
-        "question": "아쿠포인트 자침이 허혈성 뇌졸중에서 지연 혈전용해의 안전성을 개선하는지와 그 기전을 확인하고자 했다.",
-        "methods": "허혈성 뇌졸중 랫트 모델에서 6시간 rt-PA 혈전용해 전후 자침을 시행하고 신경학적 점수, 경색용적, BBB 투과성, 뇌수분, 출혈 지표와 RIPK1/RIPK3/MLKL 발현을 비교한 실험연구이다.",
-        "results": "자침 병행군은 6시간 혈전용해군보다 신경기능, 경색용적, BBB 손상, 뇌부종 및 출혈 관련 지표가 더 호전되었고 RIPK1/RIPK3/MLKL 관련 발현과 내피세포 괴사성 세포사멸이 감소했다.",
-        "clinical_takeaway": "동물실험 수준에서 자침이 지연 혈전용해 후 출혈성 합병증과 BBB 손상을 줄일 가능성을 시사하지만, 임상 적용은 추가 근거가 필요하다.",
-        "limitations": "랫트 실험 결과로 사람 환자에게 바로 일반화할 수 없고 안전성의 임상적 유효성은 확인되지 않았다.",
-        "pico": {
-          "p": "허혈성 뇌졸중 랫트 모델",
-          "i": "혈전용해 전후 백회(PC6, GV26) 자침",
-          "c": "모델군 및 6시간 혈전용해군",
-          "o": "신경기능, 경색용적, BBB 투과성, 뇌부종, 출혈 관련 지표와 RIPK1/RIPK3/MLKL 발현"
-        }
-      },
-      "categories": [
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43051689",
-      "pmid": "43051689",
-      "doi": "10.13702/j.1000-0607.20260303",
-      "title": "[Effects of acupoint catgut embedding regulating AMPK/SIRT1/PGC-1α pathway on intestinal microbiota and inflammatory response in simple obese rats].",
-      "journal": "Zhen ci yan jiu = Acupuncture research",
-      "pub_date": "2026-11-25",
-      "authors": "Li Y, Ruan C, Wang W, Li P, Liang F",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051689/",
-      "abstract": "To explore the effects of acupoint catgut embedding on intestinal microbiota and inflammatory response in simple obese rats and its underlying mechanism.\nSD rats were fed with high-fat diet to establish simple obesity models, and the model rats were randomly divided into model group, orlistat group, catgut embedding group, AMP-activated protein kinase (AMPK) activator (AICAR) group, and catgut embedding + AMPK inhibitor (Compound C) group, with 8 rats in each group. Another 8 SD rats were set as the control group. In the catgut embedding group, catgut embedding was performed at acupoints \"Zhongwan\" (CV12), \"Guanyuan\" (CV4), \"Zusanli\" (ST36), and \"Fenglong\" (ST40), once a week for 4 consecutive weeks. Rats in the orlistat group received intragastric administration of orlistat at 0.048 g/kg once daily for 4 weeks. Rats in the AICAR group were given tail-vein injection of AICAR at 50 mg/kg once daily for 4 weeks. Rats in the catgut embedding + Compound C group received catgut embedding combined with tail-vein injection of Compound C at 250 μg/kg. Body weight and body length were measured and Lee's index was calculated. Fasting plasma glucose (FPG) and fasting insulin (FINS) were detected and the insulin resistance index was calculated. Serum levels of total cholesterol (TC), triglyceride (TG), low-density lipoprotein-cholesterol (LDL-C), and high-density lipoprotein-cholesterol (HDL-C) were determined by biochemical analyzer. Serum contents of tumor necrosis factor-α (TNF-α), interleukin-6 (IL-6), lipopolysaccharide (LPS), and interleukin-10 (IL-10) were measured by ELISA. Pathological changes of colon tissues were observed by HE staining. Immunofluorescence was used to detect the positive expression of Occludin and Claudin-1 in colon tissue. The abundance of intestinal bacterial genera was determined by PCR. Western blot was applied to detect the protein expression of AMPK/sirtuin-1 (SIRT1)/peroxisome proliferator-activated receptor-γ coactivator-1α (PGC-1α) pathway in colon and adipose tissues.\nCompared with the control group, the model group showed significantly increased body weight, Lee's index, serum TC, TG, LDL-C, TNF-α, IL-6, LPS, FPG, FINS, insulin resistance index, as well as the abundances of Enterococcus and Desulfovibrio (P<0.05);while serum IL-10 and HDL-C levels, the abundances of Bifidobacterium, Lactobacillus, and Akkermansia, the fluorescence intensity of Occludin and Claudin-1 in colon tissues, the p-AMPK/AMPK ratio, and the protein levels of SIRT1 and PGC-1α in colon and adipose tissues were decreased (P<0.05). Compared with the model group, the orlistat group, catgut embedding group and AICAR group exhibited significantly decreased body weight, Lee's index, serum TC, TG, LDL-C, TNF-α, IL-6, LPS, FPG, FINS, insulin resistance index, and the abundances of Enterococcus and Desulfovibrio (P<0.05);whereas serum IL-10 and HDL-C levels, the abundances of Bifidobacterium, Lactobacillus, Akkermansia, the fluorescence intensity of Occludin and Claudin-1 in colon tissues, the p-AMPK/AMPK ratio, and the protein levels of SIRT1 and PGC-1α in colon and adipose tissues were elevated (P<0.05). Compared with the catgut embedding group, the catgut embedding + Compound C group had significantly higher body weight, Lee's index, serum TC, TG, LDL-C, TNF-α, IL-6, LPS, FPG, FINS, insulin resistance index, and abundances of Enterococcus and Desulfovibrio (P<0.05);while serum IL-10 and HDL-C levels, the abundances of Bifidobacterium, Lactobacillus, Akkermansia, colon Occludin and Claudin-1 fluorescence intensity, p-AMPK/AMPK ratio, and SIRT1 and PGC-1α protein expression in colon and adipose tissues were reduced (P<0.05).\nAcupoint catgut embedding can alleviate systemic low-grade inflammatory response, regulate blood lipid metabolism, modulate the abundance of beneficial intestinal bacteria, and repair intestinal barrier function in simple obese rats. Its mechanism may be related to the AMPK/SIRT1/PGC-1α signaling pathway.",
-      "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
-      "title_ko": "비만 랫드에서 AMPK/SIRT1/PGC-1α 경로를 조절하는 혈위 매선이 장내 미생물군과 염증반응에 미치는 영향",
-      "publication_types": [
-        "English Abstract",
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "혈위 매선이 단순 비만 랫드의 장내 미생물군, 염증반응, 대사 지표를 개선하는지와 그 기전을 확인하는 연구이다.",
-        "methods": "고지방식이로 유도한 비만 랫드를 대조군, 모델군, 오르리스타트군, 매선군, AICAR군, 매선+Compound C군으로 나누어 4주간 처치하고 혈액·장조직·대변 지표와 AMPK/SIRT1/PGC-1α 신호를 비교한 동물실험이다.",
-        "results": "매선은 체중, 지질대사, 염증지표, 인슐린저항성, 장내 유해균은 낮추고 유익균, 장벽단백, AMPK/SIRT1/PGC-1α 활성은 높였으며, AMPK 억제제 병용 시 이러한 효과가 감소했다.",
-        "clinical_takeaway": "이 결과는 혈위 매선이 비만 관련 염증과 장장벽 이상을 조절할 가능성을 시사하지만, 사람에게 바로 일반화하기에는 동물실험 근거라는 점을 유의해야 한다.",
-        "limitations": "랫드 동물실험으로 임상 적용성에 한계가 있고, 기전은 연관성 수준이라 인과를 단정하기 어렵다.",
-        "pico": {
-          "p": "고지방식이로 유도한 단순 비만 랫드",
-          "i": "혈위 매선",
-          "c": "모델군, 오르리스타트, AICAR, 매선+Compound C",
-          "o": "체중, 지질대사, 염증반응, 장내 미생물군, 장벽기능 및 AMPK/SIRT1/PGC-1α 변화"
-        }
-      },
-      "categories": [
-        "대사/비만",
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43051688",
-      "pmid": "43051688",
-      "doi": "10.13702/j.1000-0607.20260256",
-      "title": "[Research progress on brain-body interaction mechanisms of acupuncture in treating primary dysmenorrhea].",
-      "journal": "Zhen ci yan jiu = Acupuncture research",
-      "pub_date": "2026-11-25",
-      "authors": "Zeng Y, Chen X, Yu Z, Yu S, Yang S",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051688/",
-      "abstract": "Primary dysmenorrhea (PD) is a common gynecological disorder affecting women of reproductive age worldwide, characterized by high prevalence, recurrent attacks and impaired quality of life. Acupuncture has definite therapeutic effects on PD, and related studies on its mechanism are increasingly deepening. The core pathogenesis of PD is the disordered brain-body bidirectional interaction. From the perspective of brain-body interaction, this paper systematically summarizes the mechanisms of acupuncture in treating PD, including synchronously regulating central networks such as default mode network, sensorimotor network, and descending pain modulatory system, modulating hypothalamic-pituitary-ovarian axis and hypothalamic-pituitary-adrenal axis, and modulating signaling pathways including Toll-like receptor 4/nuclear factor-κB, and phosphatidylinositol 3-kinase/protein kinase B/mammalian target of rapamycin, as well as improving uterine local pathological status, optimizing uterine blood flow, correcting prostaglandin imbalance, and relieving smooth muscle spasm. These effects synergistically block the brain-body vicious cycle of PD and achieve multi-system, multi-level holistic regulation and long-lasting analgesia.",
-      "first_seen": "2026-11-26 02:14:09 UTC",
-      "last_seen": "2026-11-29 00:40:46 UTC",
-      "title_ko": "원발성 월경통 치료에서 침의 뇌-신체 상호작용 기전 연구 진전",
-      "publication_types": [
-        "Journal Article",
-        "Review",
-        "English Abstract"
-      ],
-      "evidence_type": "Safety",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [
-        "interaction"
-      ],
-      "summary_status": "complete",
-      "summary": {
-        "question": "침이 원발성 월경통에서 어떤 뇌-신체 상호작용 기전을 통해 작용하는지 정리한 논문이다.",
-        "methods": "원발성 월경통에 대한 침의 기전을 뇌-신체 상호작용 관점에서 종설로 체계적으로 요약했다.",
-        "results": "침은 중추 네트워크와 내분비 축, 염증 및 세포신호 경로와 자궁 국소 상태를 함께 조절해 통증 완화에 기여하는 것으로 정리되었다.",
-        "clinical_takeaway": "원발성 월경통에서 침의 작용은 통증 조절을 넘어 중추-말초의 다중 기전 조절로 이해할 수 있으나, 이는 기전 중심 종설이므로 임상 효과 해석은 신중해야 한다.",
-        "limitations": "실험 및 기전 연구를 종합한 서술적 종설로, 임상적 유효성이나 안전성을 직접 검증한 연구는 아니다.",
-        "pico": {
-          "p": "원발성 월경통 여성",
-          "i": "침 치료",
-          "c": "명확한 정보 없음",
-          "o": "통증 완화 및 뇌-신체 상호작용 기전 변화"
-        }
-      },
-      "categories": [
-        "여성질환",
         "침구/전침"
       ]
     }
