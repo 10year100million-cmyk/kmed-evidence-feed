@@ -1,9 +1,374 @@
 {
-  "updated": "2026-12-07 01:13:49 UTC",
+  "updated": "2026-12-08 06:26:51 UTC",
   "year": "2027",
-  "total": 65,
+  "total": 84,
   "source": "PubMed (NCBI E-utilities)",
   "papers": [
+    {
+      "id": "pmid-43085601",
+      "pmid": "43085601",
+      "doi": "10.1016/j.jep.2026.122684",
+      "title": "High-fat diet aggravates dampness-heat ulcerative colitis via palmitic acid-mediated trained immunity and the regulatory effect of Shaoyao Decoction.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Chen H, Liang J, Zhao Y, Ye H, Ke X, Xu R et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085601/",
+      "abstract": "Shaoyao Decoction (SYD) is a classical traditional Chinese medicine formula used clinically for intestinal disorders characterized by dampness-heat syndrome. Although SYD has been reported to improve ulcerative colitis (UC), the immunometabolic mechanism underlying its effects, particularly its potential regulation of trained immunity (TI), remains unclear.\nThis study aimed to determine whether high-fat diet (HFD)-induced macrophage TI aggravates dampness heat UC, identify the key lipid metabolite involved in this process, and elucidate the mechanism by which SYD attenuates HFD-aggravated colitis.\nA murine model of dampness-heat UC was established by combining HFD feeding with repeated cycles of dextran sulfate sodium (DSS) administration. Disease severity and colonic injury were evaluated by pathological examination and molecular biological analyses.Macrophage activation and TI were assessed using immunological and functional assays.Untargeted lipid metabolomics was performed to identify HFD-associated differential metabolites. The contribution of the candidate metabolite to macrophage TI and colitis aggravation was further examined using dietary intervention, macrophage adoptive-transfer experiments, and in vitro training-restimulation assays with bone marrow-derived macrophages. The effects of different doses of SYD were subsequently evaluated in vivo.\nCompared with DSS administration alone, HFD combined with repeated DSS exposure produced more severe colonic injury and inflammatory responses, indicating that HFD aggravated the dampness-heat UC phenotype. This aggravated phenotype was accompanied by abnormal macrophage TI, characterized by enhanced inflammatory responsiveness after restimulation, metabolic reprogramming toward glycolysis, and epigenetic remodeling involving increased histone H3 lysine 27 acetylation (H3K27ac). Untargeted lipid metabolomics identified palmitic acid (PA) as a major differential lipid metabolite associated with HFD-induced TI. In vitro, PA enhanced macrophage glycolytic activity and inflammatory responses, while promoting H3K27ac-associated epigenetic activation. These effects persisted after removal of the initial PA stimulus and were reproduced in subsequent restimulation experiments, supporting the establishment of a trained inflammatory phenotype. Dietary intervention and macrophage adoptive-transfer experiments further demonstrated that PA-trained macrophages contributed to the exacerbation of colonic inflammation and tissue injury. SYD treatment reduced HFD-aggravated colonic pathological damage and inflammatory activation, while suppressing PA-associated macrophage TI, glycolytic reprogramming, and H3K27ac remodeling. Among the tested doses, medium-dose SYD (8 g/kg) showed the most pronounced overall protective effect.\nHFD aggravates dampness-heat UC by inducing PA-mediated macrophage TI, which is associated with coordinated glycolytic and H3K27ac-related epigenetic reprogramming. PA functions as a critical metabolic mediator linking HFD exposure to persistent macrophage inflammatory memory and colonic injury. SYD, particularly at 8 g/kg in this experimental model, alleviates HFD-aggravated UC by suppressing PA-associated metabolic and epigenetic remodeling in macrophages. These findings provide mechanistic support for the traditional application of SYD in intestinal inflammatory disorders and identify PA-mediated macrophage TI as a potential therapeutic target in metabolically aggravated UC.",
+      "first_seen": "2026-12-08 06:26:51 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "고지방식이가 팔미트산 매개 훈련면역과 사우약탕의 조절 효과를 통해 습열성 궤양성 대장염을 악화시킨다",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "고지방식이가 습열성 궤양성 대장염을 악화시키는지와 사우약탕이 이를 어떤 기전으로 완화하는지를 확인하고자 했다.",
+        "methods": "마우스 DSS-고지방식이 모델과 대식세포 기능·대사·후성유전 분석, 지질대사체학, 식이 중재 및 대식세포 이식 실험으로 평가한 전임상 연구이다.",
+        "results": "고지방식이는 팔미트산 관련 대식세포 훈련면역과 해당계 재프로그래밍, H3K27ac 증가를 통해 대장 염증과 조직 손상을 악화시켰고, 사우약탕은 이러한 변화를 억제하며 병변을 완화했다.",
+        "clinical_takeaway": "이 연구는 습열성 장염에서 대사성 염증 기억이 중요할 수 있으며, 사우약탕의 전임상 효과는 팔미트산-대식세포 훈련면역 축을 통해 설명될 가능성을 시사한다.",
+        "limitations": "사람 대상 임상 근거가 아니라 마우스와 세포 수준의 전임상 결과이므로 임상 적용은 신중해야 한다.",
+        "pico": {
+          "p": "고지방식이와 DSS로 유도한 습열성 궤양성 대장염 마우스 및 대식세포",
+          "i": "사우약탕(Shaoyao Decoction)",
+          "c": "DSS 단독 또는 무처치/비교 조건",
+          "o": "대장 염증, 조직 손상, 대식세포 훈련면역 및 관련 대사·후성유전 변화"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43078368",
+      "pmid": "43078368",
+      "doi": "10.1016/j.jep.2026.122676",
+      "title": "Acorus tatarinowii and its bioactive constituents: Ethnopharmacology, chemical variability, preclinical pharmacology, safety, and translational challenges.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Zhang Q, Wei M, Zhao Z, Wu L, Tan R",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078368/",
+      "abstract": "Acorus tatarinowii Schott. has long been used in traditional Chinese medicine for disorders associated with impaired consciousness, cognitive dysfunction, epilepsy, and gastrointestinal disturbance. Modern studies have explored related pharmacological activities, but marked preparation-dependent chemical variability and safety concerns surrounding α-asarone and β-asarone complicate interpretation and translation.\nThis narrative review critically integrates the ethnopharmacological uses, phytochemistry, preclinical pharmacology, pharmacokinetics, toxicology, and regulatory evidence of Acorus tatarinowii and its bioactive constituents.\nPubMed and Web of Science Core Collection were searched for relevant literature published from January 1, 2010 to May 1, 2026. Earlier foundational studies and regulatory documents were additionally considered when relevant to traditional use, pharmacokinetics, toxicology, carcinogenicity, or regulatory assessment.\nMore than 160 constituents have been identified, with α-asarone and β-asarone being the most extensively studied. Volatile oils, aqueous and alcoholic extracts, purified fractions, and isolated compounds differ substantially in composition and should not be regarded as interchangeable. Preclinical studies report neurological, cardiovascular, gastrointestinal, anti-inflammatory, and other activities associated with neuronal excitability, oxidative stress, inflammation, autophagy, mitochondrial function, and barrier integrity. However, most mechanistic evidence remains associative, direct causal validation is limited, and constituent interactions are poorly defined. Pharmacokinetic studies indicate rapid absorption and brain distribution of asarone isomers, whereas toxicological evidence raises concerns regarding dose-dependent central effects, genotoxicity, carcinogenicity, and reproductive and developmental toxicity.\nAcorus tatarinowii exhibits diverse preclinical pharmacological activities, but clinical efficacy, a validated therapeutic window, and long-term safety remain unestablished. Future translation requires authenticated and chemically standardized preparations, quantitative control of asarone isomers, integrated exposure-response assessment, direct mechanistic validation, and rigorous long-term safety evaluation.",
+      "first_seen": "2026-12-08 06:26:51 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "창포(Acorus tatarinowii)와 생리활성 성분: 민족약리, 화학적 변이, 전임상 약리, 안전성, 그리고 임상 번역 과제",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Safety",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "safety",
+        "toxicity",
+        "interaction"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "창포와 그 생리활성 성분의 전임상 효과와 안전성, 그리고 임상 적용 가능성은 무엇인지 평가한 문헌고찰이다.",
+        "methods": "2010년부터 2026년까지의 PubMed와 Web of Science 문헌 및 관련 규제 문서를 통합한 서술적 고찰이다.",
+        "results": "창포는 다양한 전임상 약리활성을 보였지만, 성분 조성의 변이가 크고 아사론 이성질체의 독성 우려로 인해 임상 효능과 장기 안전성은 확립되지 않았다.",
+        "clinical_takeaway": "한약재로서의 잠재성은 있으나, 조성 표준화와 아사론 정량 관리, 장기 안전성 근거가 부족하다는 점을 함께 고려해야 한다.",
+        "limitations": "서술적 고찰로서 임상 근거가 부족하고, 대부분의 기전·효과 증거가 전임상 및 연관성 수준에 머문다.",
+        "pico": {
+          "p": "창포(Acorus tatarinowii) 및 관련 생리활성 성분",
+          "i": "다양한 추출물, 분획, 정제 성분",
+          "c": "명확한 정보 없음",
+          "o": "전임상 약리활성, 약동학, 독성 및 규제상 안전성"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43072459",
+      "pmid": "43072459",
+      "doi": "10.1016/j.jep.2026.122689",
+      "title": "Aurantii Fructus produces rapid antidepressant effects by suppressing the hippocampal non-canonical Caspase-4/NLRP3 inflammasome.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Lu C, Wang Y, Zhu Y, Jiang Y, Sun Y, Zhang H et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43072459/",
+      "abstract": "Aurantii Fructus (AF), the dried immature fruit of Citrus aurantium L. (Rutaceae), is a classical qi-regulating traditional Chinese medicine and a key constituent of prescriptions traditionally used for liver qi stagnation with depressive mood. This documented traditional use provides the rationale for investigating its antidepressant potential.\nThis study evaluated the rapid antidepressant potential of AF and elucidated its hippocampal mechanism.\nHPLC fingerprinting ensured chemical consistency across batches. C57BL/6J mice subjected to chronic unpredictable mild stress (CUMS) received a single dose of AF (2 or 4 g/kg) or ketamine, followed by behavioral testing. Hippocampal transcriptomic profiling was performed in CUMS mice to identify molecular targets, and causal involvement of Caspase-4 (mouse caspase-11, orthologous to human caspase-4) was validated by adeno-associated virus-mediated hippocampal overexpression in naive mice.\nHPLC confirmed batch reproducibility (RSD < 5%), with narirutin, hesperidin, neohesperidin, and nobiletin as the principal flavonoids. AF at 4 g/kg ameliorated CUMS-induced despair in the 2-h tail suspension and 12-h forced swimming tests and restored sucrose preference at 24 h without altering locomotor activity. Transcriptomic profiling identified hippocampal Caspase-4/NLRP3 inflammasome signaling as a core stress signature that AF markedly attenuated. Caspase-4 overexpression blocked the despair-relieving effects of AF in naive mice, and blocked AF's effects on decreasing NLRP3, NF-κB p65, GBP1, and IBA-1 expression, and increasing CaMKII, PSD95, and synapsin 1.\nAF produces rapid antidepressant-like effects by suppressing the hippocampal non-canonical Caspase-4 (Casp4/caspase-11)/NLRP3 inflammasome axis, supporting its ethnopharmacological application in depression.",
+      "first_seen": "2026-12-08 06:26:51 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "감귤류 미숙과(Aurantii Fructus)가 해마의 비정형 Caspase-4/NLRP3 인플라마좀 억제를 통해 신속한 항우울 효과를 나타낸다",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "감귤류 미숙과가 우울 유사 행동을 빠르게 완화하며 그 해마 기전이 Caspase-4/NLRP3 인플라마좀 억제와 관련되는지 평가했다.",
+        "methods": "만성 예측불가능 경미 스트레스(CUMS) 마우스와 해마 전사체 분석, 그리고 Caspase-4 과발현 검증을 이용해 AF의 급성 항우울 유사 효과와 기전을 평가한 전임상 연구다.",
+        "results": "AF 4 g/kg는 행동검사에서 절망 행동을 줄이고 쾌감 반응을 회복시켰으며, 해마의 Caspase-4/NLRP3 인플라마좀 신호를 억제했고 Caspase-4 과발현은 이러한 효과를 차단했다.",
+        "clinical_takeaway": "본 연구는 AF의 항우울 가능성을 시사하지만, 근거는 전임상 동물실험이므로 임상 적용은 추가 연구가 필요하다.",
+        "limitations": "마우스 전임상 연구로서 사람 대상의 유효성과 안전성, 용량의 임상적 타당성은 명확하지 않다.",
+        "pico": {
+          "p": "만성 예측불가능 경미 스트레스를 유도한 C57BL/6J 마우스",
+          "i": "Aurantii Fructus 단회 투여",
+          "c": "무처치 또는 ketamine",
+          "o": "우울 유사 행동, 쾌감 반응, 해마 염증 신호 변화"
+        }
+      },
+      "categories": [
+        "수면/정신",
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43067534",
+      "pmid": "43067534",
+      "doi": "10.1016/j.jep.2026.122688",
+      "title": "Multi-omics analysis links Lycium barbarum glycopeptide-mediated retinal protection to glycolytic remodeling and protein lactylation in retinitis pigmentosa models.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Guo T, Zhou Z, Tang J, So KF, Mi X, Xu Y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43067534/",
+      "abstract": "Lycium barbarum L. (goji, wolfberry) is a traditional Chinese medicinal and food plant long associated with nourishment and ocular health. Lycium barbarum glycopeptide (LbGP), a purified glycopeptide fraction derived from Lycium barbarum polysaccharides, has shown retinal and neuroprotective potential, but its metabolic mechanism in inherited retinal degeneration remains unclear.\nTo determine whether LbGP treatment is associated with glycolytic remodeling, lactate metabolism, and protein lactylation in experimental models of retinitis pigmentosa (RP).\nPublic single-cell RNA sequencing data from PRPF31-mutant and control human retinal organoids were integrated with retinal proteomic, lactylomic, and metabolomic datasets from wild-type, vehicle-treated rd10, and LbGP-treated rd10 mice. Findings were examined using lactate measurement, ATP detection, pan-lysine lactylation immunofluorescence, cell viability assays, Western blotting, retinal structural assessment, and dark-adapted electroretinography.\nPRPF31-mutant photoreceptors showed increased glycolysis- and hypoxia-related transcription with reduced phototransduction and oxidative phosphorylation. In rd10 retinas, LbGP treatment was associated with changes in glycolysis-related enzymes, disease-associated lysine lactylation, and energy-related metabolites. Integrated multi-omics analysis nominated a glycolysis-lactate-lactylation axis involving selected glycolytic enzymes and Kla sites. LbGP increased the viability of serum-deprived 661W cells and preserved retinal structure and function in rd10 mice. It also increased the lactate production in both 661W cells and rd10 retinas. The ATP levels, pan-lysine lactylation, and the expression of PFKP and LDHA were increased by LbGP treatment in serum-deprived 661W cells, with the effect partially blocked by the glycolysis inhibitor 2-DG.\nGlycolytic remodeling and protein lactylation may represent candidate mechanisms associated with LbGP-mediated retinal protection in RP models, supporting further pharmacological validation of LbGP as a Lycium barbarum-derived intervention for retinal degeneration.",
+      "first_seen": "2026-12-08 06:26:51 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "구기자 유래 글리코펩타이드의 망막보호와 해당계 재편성 및 단백질 락틸화의 연관성",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "구기자 유래 글리코펩타이드(LbGP)가 망막색소변성(RP) 모델에서 해당계 재편성과 젖산 대사, 단백질 락틸화와 연관된 망막보호를 보이는지 평가하였다.",
+        "methods": "PRPF31 변이 인간 망막 오가노이드와 rd10 마우스, 661W 세포에서 전사체·단백체·락틸롬·대사체를 통합 분석하고, 젖산·ATP·면역형광·세포생존·웨스턴블롯·망막구조·ERG로 검증한 전임상 연구이다.",
+        "results": "LbGP는 rd10 마우스와 661W 세포에서 젖산 생성, ATP, PFKP와 LDHA 발현, pan-lysine lactylation을 증가시키며 망막 구조와 기능 및 세포 생존을 개선하는 양상과 연관되었다.",
+        "clinical_takeaway": "한약 유래 성분인 LbGP는 RP의 후보 기전으로 해당계-젖산-락틸화 축을 시사하지만, 임상 적용 전 추가 약리학적 검증이 필요하다.",
+        "limitations": "동물·세포 기반 전임상 결과로, 인간 환자에서의 유효성과 안전성은 확인되지 않았다.",
+        "pico": {
+          "p": "PRPF31 변이 인간 망막 오가노이드, rd10 마우스, 661W 세포",
+          "i": "Lycium barbarum glycopeptide(LbGP)",
+          "c": "대조군 또는 vehicle, 비처리군",
+          "o": "망막 구조와 기능, 세포 생존, 젖산/ATP, 단백질 락틸화"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43057495",
+      "pmid": "43057495",
+      "doi": "10.1016/j.jep.2026.122677",
+      "title": "Danggui Buxue decoction is associated with reduced diabetic kidney injury and tubulointerstitial fibrosis alongside modulation of GSK--3β/CCND1 signaling.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Huo J, Wang X, Fang C, Ding C, Li Z, Wang T et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057495/",
+      "abstract": "Danggui Buxue Decoction (DBD) is a classical traditional Chinese medicine formula traditionally used to tonify Qi and nourish blood, and has shown therapeutic potential in diabetic kidney disease (DKD). However, its protective effects against tubulointerstitial fibrosis and the underlying mechanisms remain unclear.\nTo determine the effects of DBD on diabetic kidney injury and fibrosis and assess the potential involvement of glycogen synthase kinase-3β (GSK-3β)/cyclin D1 (CCND1) signaling.\nNetwork pharmacology, molecular docking and HPLC-DAD fingerprinting were combined with a high-fat/high-sugar diet plus low-dose streptozotocin-induced DKD rat model and high-glucose-treated HK-2 cells. Renal function, tubular injury, oxidative stress, inflammation, fibrosis-associated markers, epithelial-mesenchymal transition (EMT)-like changes, excessive extracellular matrix (ECM)-related markers, and GSK-3β/CCND1 signaling were evaluated by biochemical, histopathological, immunohistochemical, immunofluorescence, RT-qPCR and Western blot analyses. Additional HK-2 pharmacological comparisons included LiCl, flavopiridol, and combined LY294002/IGF-1 treatments.\nNetwork pharmacology identified 149 overlapping targets of DBD and DKD, with GSK-3β and CCND1 as core nodes; molecular docking predicted compound-target interactions. DBD-treated rats had lower blood glucose, HbA1c, serum creatinine and blood urea nitrogen levels, together with lower injury-marker measurements and collagen deposition than model rats. In rat kidneys and HK-2 cells, treatment was accompanied by higher GSK-3β Ser9 phosphorylation and CCND1 expression and changes in epithelial, mesenchymal and matrix-associated markers. In additional HK-2 comparisons, LiCl and DBD showed similar directional changes in GSK-3β phosphorylation and marker expression, while flavopiridol and LY294002/IGF-1 co-treatment produced differing responses during DBD exposure.\nDBD attenuated DKD-associated renal injury and tubulointerstitial fibrosis, accompanied by modulation of GSK-3β/CCND1 signaling, changes in EMT-associated markers, and reduced extracellular matrix (ECM) accumulation. These findings suggest that modulation of GSK-3β/CCND1-related signaling may contribute to the renoprotective effects of DBD in DKD.",
+      "first_seen": "2026-12-08 06:26:51 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "당귀보혈탕이 GSK-3β/CCND1 신호 조절을 통해 당뇨병성 신장 손상과 세뇨관간질 섬유화를 감소시킬 수 있음",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Safety",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "interaction"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "당귀보혈탕이 당뇨병성 신장질환의 신손상과 섬유화를 완화하는지, 그리고 GSK-3β/CCND1 신호가 관여하는지 평가했다.",
+        "methods": "당뇨병성 신장질환 랫드 모델과 고포도당 처리 HK-2 세포를 이용해 네트워크 약리, 분자도킹, HPLC-DAD 지문분석과 생화학·조직학·분자생물학 분석을 수행했다.",
+        "results": "당귀보혈탕은 신기능 지표와 조직 손상, 콜라겐 침착을 낮추고 GSK-3β 인산화 및 CCND1 발현과 관련된 EMT 및 ECM 표지 변화를 동반했다.",
+        "clinical_takeaway": "이 연구는 당귀보혈탕의 신보호 가능성을 시사하지만, 전임상 결과이므로 임상 적용 가능성은 추가 검증이 필요하다.",
+        "limitations": "동물과 세포 수준의 기전 연구로서 임상적 유효성과 안전성을 직접 판단할 수 없다.",
+        "pico": {
+          "p": "고지방·고당식이와 저용량 스트렙토조토신으로 유도한 당뇨병성 신장질환 랫드와 고포도당 처리 HK-2 세포",
+          "i": "당귀보혈탕(DBD)",
+          "c": "모델군 및 일부 비교 약물 처리군",
+          "o": "신기능, 세뇨관간질 섬유화, EMT/ECM 표지, GSK-3β/CCND1 신호"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43057494",
+      "pmid": "43057494",
+      "doi": "10.1016/j.jep.2026.122611",
+      "title": "Total flavonoids from Gleditsiae Spina inhibit JAK2/STAT3-mediated PD-L1 to suppress liver cancer immune escape.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Yu Y, Tang Y, Jiang X, Wang H, Sun Z, Yang X et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057494/",
+      "abstract": "Gleditsiae Spina, the dried thorn of Gleditsia sinensis Lam. (Fabaceae), is commonly used in traditional Chinese medicine for surgical disorders. It is traditionally prescribed to reduce toxic swelling and promote pus discharge, particularly for sores and carbuncles at an early stage or when pus has formed but has not been discharged. Its traditional application to toxic swelling and inflammation-associated lesions provides an ethnopharmacological rationale for investigating its modern pharmacological effects on inflammatory responses and host defense. Total flavonoids from Gleditsiae Spina (TFGS) constitute a flavonoid-enriched bioactive fraction; however, their activity against hepatocellular carcinoma (HCC) and relationship with immune-checkpoint regulation remain unclear.\nThis study aimed to systematically evaluate the anti-HCC effects of TFGS and to investigate whether its effects on tumor-cell apoptosis, migration, invasion, and PD-L1 expression were associated with modulation of the JAK2/STAT3 signaling pathway.\nNetwork pharmacology and molecular docking were used to identify candidate bioactive compounds, potential targets, and signaling pathways associated with the anti-HCC effects of TFGS. An H22 tumor-bearing mouse model and HepG2 cells treated with 20% TFGS-containing rat serum were used to evaluate the effects of TFGS on tumor growth, inflammatory factors, the proportion of CD8+ T cells, and cellular proliferation, apoptosis, migration, and invasion. Western blotting, immunohistochemistry, and quantitative reverse-transcription PCR (qRT-PCR) were performed to assess JAK2/STAT3 signaling and PD-L1-related molecular expression. An IL-6-induced JAK2/STAT3 pathway-activation assay was further conducted to evaluate the regulatory effects of TFGS on this pathway and PD-L1 expression.\nNetwork pharmacology identified six candidate flavonoids and 98 common targets. KEGG enrichment analysis indicated that these targets were predominantly associated with the JAK-STAT signaling pathway and the PD-L1/PD-1 immune-checkpoint pathway. Molecular docking showed that the binding energies of the tested ligand-target pairs were below -5.0 kcal/mol, suggesting favorable predicted binding affinities of the candidate compounds for core targets, including JAK2, STAT3, and PD-L1. In vivo, the medium- and high-dose TFGS groups achieved tumor inhibition rates of 27.89% (P < 0.05) and 53.74% (P < 0.01), respectively. TFGS also decreased serum TNF-α and IL-6 levels and increased the proportion of CD8+ T cells. In vitro, 20% TFGS-containing sera derived from the low-, medium-, and high-dose groups produced HepG2 cell-proliferation inhibition rates of 6.24%, 15.69%, and 22.64%, respectively, with statistically significant inhibition observed in the medium- and high-dose groups. High-dose TFGS-containing serum increased the total apoptotic rate from 9.79% in the control group to 21.23% (P < 0.01) and reduced the wound-closure rate from 62.59% to 27.72% (P < 0.01). The numbers of invading cells were reduced by 46.2% and 67.1% in the medium- and high-dose groups, respectively (P < 0.01). Mechanistically, TFGS reduced the phosphorylation levels of JAK2 and STAT3, increased the Bax/Bcl-2 ratio, and downregulated PD-L1, MMP-2, and MMP-9 expression. In addition, TFGS-containing serum attenuated IL-6-induced upregulation of PD-L1 and SOCS3.\nTFGS inhibited HCC progression, promoted tumor-cell apoptosis, suppressed migration and invasion, and downregulated PD-L1 expression. These effects were accompanied by reduced phosphorylation of JAK2 and STAT3, suggesting that the anti-HCC activity of TFGS may be partly related to JAK2/STAT3-associated regulation of PD-L1 expression. Interpretation is limited by the medicated-serum approach, the use of a single HCC cell line, and the lack of direct functional validation of PD-L1 regulation. This study provides new pharmacological evidence for the ethnopharmacological value of Gleditsiae Spina and supports further investigation of TFGS as a multi-target natural-product candidate for HCC intervention.",
+      "first_seen": "2026-12-08 06:26:51 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "조협자 총플라보노이드가 JAK2/STAT3 매개 PD-L1을 억제하여 간암의 면역회피를 억제한다",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "조협자 총플라보노이드가 간세포암의 진행과 PD-L1 관련 면역회피를 억제하는지 평가하였다.",
+        "methods": "네트워크 약리와 분자도킹을 수행하고, H22 종양 이식 마우스와 HepG2 세포에 약물함유 혈청을 적용해 종양성장과 JAK2/STAT3-PD-L1 신호를 분석한 실험연구이다.",
+        "results": "TFGS는 종양성장, 세포 증식, 이동·침윤을 억제하고 세포자멸사를 증가시켰으며, JAK2/STAT3 인산화와 PD-L1 발현을 낮추었다.",
+        "clinical_takeaway": "조협자 유래 플라보노이드가 간암 관련 염증과 면역회피 경로를 함께 조절할 가능성을 시사하지만, 임상 적용 가능성은 추가 검증이 필요하다.",
+        "limitations": "약물함유 혈청 사용, 단일 간암 세포주, PD-L1 조절의 직접적 기능 검증 부족이 한계이다.",
+        "pico": {
+          "p": "간세포암 H22 마우스와 HepG2 세포",
+          "i": "조협자 총플라보노이드(TFGS)",
+          "c": "대조군 또는 용량별 비처치 비교",
+          "o": "종양성장, 세포자멸사, 이동·침윤, JAK2/STAT3 활성, PD-L1 발현"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43045021",
+      "pmid": "43045021",
+      "doi": "10.1016/j.jep.2026.122672",
+      "title": "Longan polysaccharides protect against DSS-induced colitis and suppress NLRP12-associated PANoptosis-related signaling.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Zhuo XQ, Lin SY, Huang YX, Cheng YZ, Shi Q, Cheng Y et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43045021/",
+      "abstract": "The dried aril of longan (Dimocarpus longan Lour.) is used in traditional Chinese medicine to nourish blood and tonify the heart and spleen. Longan polysaccharides (LP) have reported immunomodulatory and anti-inflammatory activities, but the evidence for their effects on inflammatory cell-death pathways in colitis remain limited.\nThis study was designed to evaluate the protective effects of LP in a chronic relapsing dextran sulfate sodium (DSS)-induced colitis and explore associated changes in NLRP12 expression and selected inflammatory cell-death markers.\nMale ICR mice received LP (100, 200, or 400 mg/kg) before and during three DSS exposure/recovery cycles. Disease activity, histopathology, junctional-protein expression, exploratory transcriptomics, immunofluorescence, Western blotting, and transmission electron microscopy (TEM) were assessed.\nLP dose-dependently reduced DAI, colon shortening, histological injury, and goblet-cell loss, while increasing the tissue expression of junctional proteins. Transcriptomic candidates were confirmed at protein level, with lower NLRP12, CLEC7A and IL-1A after LP-H. LP-H reduced GSDMD-N, cleaved caspase-1, IL-18, the mature IL-1beta species, and cleaved caspase-3 by Western blotting. Besides, LP-H significantly reduced p-MLKL/MLKL. TEM showed attenuation of epithelial and mitochondrial ultrastructural injury. These findings identify suppression of NLRP12-associated pyroptotic, apoptotic and necroptotic signaling as a feature of LP-mediated protection.\nUnder a preventive dosing regimen, LP attenuated chronic relapsing DSS colitis and suppressed NLRP12-associated PANoptosis-related signaling, with coordinate down-regulation of markers of pyroptosis, apoptosis and necroptosis.",
+      "first_seen": "2026-12-08 06:26:51 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "롱안 다당류의 DSS 유도 대장염 보호효과와 NLRP12 관련 PANoptosis 신호 억제",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "롱안 다당류가 만성 재발성 DSS 유도 대장염에서 NLRP12 관련 염증성 세포사멸 신호를 억제하는지 평가하였다.",
+        "methods": "ICR 수컷 마우스에서 DSS 노출 전후로 롱안 다당류를 투여하고 질병활동도, 조직병리, 장벽 단백질, 전사체, 면역형광, Western blot, TEM을 평가한 전임상 연구이다.",
+        "results": "롱안 다당류는 대장염 지표와 조직손상을 용량 의존적으로 줄였고, NLRP12 및 pyroptosis·apoptosis·necroptosis 관련 표지자 발현을 낮췄다.",
+        "clinical_takeaway": "본 연구는 롱안 다당류의 항염증 가능성을 시사하지만, 임상 적용은 동물모델 근거에 한정되어 신중한 해석이 필요하다.",
+        "limitations": "마우스 전임상 예방투여 연구이므로 사람 대상 유효성과 안전성을 직접 판단할 수 없다.",
+        "pico": {
+          "p": "만성 재발성 DSS 유도 대장염 마우스",
+          "i": "롱안 다당류 예방적 투여",
+          "c": "DSS만 투여한 대조군",
+          "o": "질병활동도, 조직손상, 장벽 단백질, NLRP12 및 PANoptosis 관련 표지자"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43045020",
+      "pmid": "43045020",
+      "doi": "10.1016/j.jep.2026.122626",
+      "title": "Yupingfeng San ameliorates lipopolysaccharide-induced acute intestinal inflammation via modulation of the MAPK/apoptosis signaling pathway.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Tang Y, Wang C, Feng S, Qi L, Liang W, Jiang W et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43045020/",
+      "abstract": "Yupingfeng San (YPFS) is a traditional Chinese medicine formulation used to tonify Wei Qi and consolidate the exterior. Its anti-inflammatory and immunomodulatory activities provide a pharmacological basis for investigation in inflammation.\nThis study investigated the protective effects and underlying mechanisms of YPFS against lipopolysaccharide (LPS)-induced acute intestinal inflammation using network pharmacology, transcriptomics, molecular docking, and in vivo experiments.\nPutative active compounds, targets, and pathways were identified by network pharmacology and enrichment analysis. An LPS-induced acute intestinal inflammation mouse model was established, and clinical, histopathological, inflammatory, transcriptomic, and molecular outcomes were evaluated. MAPK- and apoptosis-associated changes were examined by RT-qPCR and Western blotting.\nNetwork analysis identified quercetin, decursin, astragaloside IV, ledebouriellol A, and formononetin as key compounds, with Tnf, Mapk1, Mapk3, Il1b, and Casp3 as core targets. YPFS pretreatment improved clinical manifestations, reduced DAI and organ indices, alleviated colonic injury, and attenuated goblet-cell loss. YPFS reduced IL-1β and TNF-α, increased IL-4 and IL-10, and improved ZO-1 and Occludin mRNA expression. Transcriptomic and RT-qPCR analyses indicated that YPFS modulated MAPK- and apoptosis-associated gene expression. Western blotting further showed reduced LPS-associated ERK and JNK phosphorylation and attenuation of apoptosis-associated protein changes, including BAX, BCL-2, and Cleaved-caspase-3.\nYPFS attenuated LPS-associated acute intestinal inflammatory injury and inhibited aberrant MAPK signaling, accompanied by attenuation of apoptosis-associated molecular changes and improvement of barrier-associated morphological and transcriptional alterations. These findings support the potential involvement of the MAPK/apoptosis axis in the protective effects of YPFS.",
+      "first_seen": "2026-12-08 06:26:51 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "옥병풍산이 MAPK/세포사멸 신호를 조절해 LPS 유발 급성 장 염증을 완화한다",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "옥병풍산이 LPS로 유발된 급성 장 염증을 완화하는지와 그 기전을 규명하고자 했다.",
+        "methods": "네트워크 약리학, 전사체 분석, 분자 도킹 및 LPS 유발 급성 장 염증 마우스 실험으로 효과와 기전을 평가했다.",
+        "results": "옥병풍산 전처치는 장 손상과 염증 반응을 줄였고 ERK/JNK 인산화 및 세포사멸 관련 변화와 장 장벽 관련 이상을 완화했다.",
+        "clinical_takeaway": "동물실험 수준에서 옥병풍산의 항염 및 장장벽 보호 가능성이 시사되지만, 임상 적용을 위해서는 인체 연구가 더 필요하다.",
+        "limitations": "마우스와 기전 연구에 기반한 결과로, 임상적 유효성과 안전성은 직접 확인되지 않았다.",
+        "pico": {
+          "p": "LPS로 유발된 급성 장 염증 마우스",
+          "i": "옥병풍산 전처치",
+          "c": "명확한 정보 없음",
+          "o": "장 염증과 조직 손상, 염증성 사이토카인, MAPK/세포사멸 관련 변화"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43045019",
+      "pmid": "43045019",
+      "doi": "10.1016/j.jep.2026.122619",
+      "title": "Bidirectional interplay of the gut microbiota and herbal medicine in Alzheimer's disease: Mechanisms and therapeutic prospects.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Liu DY, Zhang F, Ding K, Zhang LM, Sun YW, He J et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43045019/",
+      "abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder in which alterations in the gut microbiota and microbiota-gut-brain axis (MGBA) may contribute to disease-related pathological processes. Herbal medicines have long been used for memory impairment and age-related cognitive disorders and contain bioactive constituents with diverse molecular targets. Increasing evidence suggests that herbal interventions can modulate the gut microbiota, while gut microorganisms can biotransform selected herbal constituents and influence their absorption and biological activity. These reciprocal interactions provide a mechanistic basis for investigating herbal medicine in AD.\nThis review summarizes the bidirectional interactions between herbal medicine and the gut microbiota in AD, focusing on microbial composition and metabolites, intestinal barrier function, herbal biotransformation and bioavailability, signaling pathways, and multi-omics approaches.\nA structured narrative literature review was conducted using PubMed, Web of Science, and ScienceDirect for studies published from January 2010 to June 2026. Google Scholar searches and reference-list screening supplemented the database searches. Human, animal, and in vitro studies concerning AD, gut microbiota, herbal interventions, microbial metabolites, biotransformation, and bioavailability were included according to predefined eligibility criteria.\nHerbal formulas, extracts, and compounds have been reported to alter gut microbial composition and metabolite profiles, improve intestinal barrier integrity, and influence inflammatory, oxidative, amyloid-β (Aβ)-related, and synaptic pathways relevant to AD. Conversely, the gut microbiota can biotransform selected herbal constituents, thereby altering their absorption and pharmacological properties. Integrated microbiome-metabolome studies also link microbial taxa, metabolites, and host signaling pathways, but most findings remain preclinical or correlational.\nThe bidirectional interaction between herbal medicine and the gut microbiota may be relevant to AD treatment. However, current evidence is largely preclinical and clinical validation remains limited. Future studies should clarify microbiota-dependent biotransformation and pharmacokinetics, standardize herbal formulas and dosing, establish causal microbe-metabolite-host relationships, assess long-term safety and herb-drug interactions, and conduct rigorous clinical trials before translation into AD management.",
+      "first_seen": "2026-12-08 06:26:51 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "알츠하이머병에서 장내 미생물군과 한약의 양방향 상호작용: 기전과 치료적 전망",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Safety",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "safety",
+        "herb-drug",
+        "interaction"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "한약과 장내 미생물군의 양방향 상호작용이 알츠하이머병에 어떤 기전적 의미를 갖는지 평가한 문헌고찰이다.",
+        "methods": "2010년부터 2026년 6월까지의 인간, 동물, 세포 연구를 대상으로 PubMed 등에서 검색한 구조화 서술형 문헌고찰이다.",
+        "results": "한약은 장내 미생물 조성과 대사산물, 장 장벽, AD 관련 염증·산화스트레스·Aβ·시냅스 경로에 영향을 줄 수 있고, 장내 미생물은 한약 성분의 생체변환과 약리특성을 바꿀 수 있었으나 근거는 주로 전임상적이었다.",
+        "clinical_takeaway": "한약의 AD 관련 가능성은 장내 미생물 매개 기전과 함께 볼 수 있지만, 임상 적용 전에는 안전성, 약물상호작용, 그리고 엄격한 임상시험 근거가 더 필요하다.",
+        "limitations": "대부분의 근거가 전임상 또는 상관적 연구이며 임상 검증이 제한적이라는 점이 가장 큰 한계이다.",
+        "pico": {
+          "p": "알츠하이머병 환자 및 관련 인간·동물·세포 연구",
+          "i": "한약 처방, 추출물, 단일 성분",
+          "c": "명확한 정보 없음",
+          "o": "장내 미생물 조성·대사산물, 장 장벽, Aβ 및 관련 병태 경로"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
     {
       "id": "pmid-43044320",
       "pmid": "43044320",
@@ -15,7 +380,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044320/",
       "abstract": "Emerging evidence suggests that cancer stem cells (CSCs) are well-established therapeutic target for overcoming drug resistance and developing novel treatment strategies to prevent cancer relapse. Natural compounds have emerged as promising alternative therapeutic agents because of their favourable safety profiles and comparatively lower toxicity toward normal cells. Despite extensive research studies, promising preclinical efficacy, tumor microenvironment and limited bioavailability remain major obstacles. The aim of this review is to highlight key CSC markers, including CD44, CD133, and aldehyde dehydrogenase 1 (ALDH1), as well as the major signaling pathways that regulate CSC maintenance and function, such as Wnt/β-catenin, Notch, Hedgehog (Hh), NF-κB, and PI3K/Akt/mTOR signaling. In addition, how dysregulation of these markers and pathways contributes to resistance against chemotherapy and radiotherapy. Given the central role of these signaling pathways in sustaining CSC properties, phytochemicals such as curcumin, resveratrol, sulforaphane, quercetin, berberine, and epigallocatechin gallate (EGCG) have been extensively explored for their ability to modulate these pathways. The literature search was conducted using the PubMed/MEDLINE, Google Scholar, Web of Science, and Scopus databases, as well as ResearchGate. The search primarily focused on recent publications, with particular focus on relevant preclinical and clinical studies investigating the therapeutic potential of natural compounds for targeting CSCs. The review summarizes experimental and current clinical evidence on natural compounds targeting CSC and their effects on CSC markers, and preclinical efficacy demonstrated in both in-vitro and in-vivo models. Furthermore, how combination therapies could reduce adverse effects, enhance therapeutic efficacy and target multiple signaling pathways simultaneously are discussed. Overall, this review highlights recent advances in understanding the mechanisms underlying CSC mediated therapy resistance and discusses how natural compounds may reduce or overcome this resistance.",
       "first_seen": "2026-12-03 20:11:16 UTC",
-      "last_seen": "2026-12-07 01:13:49 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
       "title_ko": "종양 저항성 극복: 암줄기세포를 표적으로 하는 천연화합물 매개 접근",
       "publication_types": [
         "Journal Article",
@@ -59,7 +424,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43107336/",
       "abstract": "Complementary and integrative health treatments (e.g., acupuncture, yoga) are widely used for chronic pain, yet the characteristics of individuals with chronic pain who are most likely to benefit from these treatments and the moderators of treatment effects remain poorly understood.\nTo identify moderators of complementary and integrative health treatment effects and characterize the subgroups of individuals most likely to benefit from these treatments.\nSecondary analysis of a quasi-experimental cohort design.\nSixteen US Military Health System pain specialty clinics.\nA total of 4612 active-duty service members, aged ≥ 17 years, receiving treatment for chronic pain between 2014 and 2023.\nUsing a machine-learning causal forest approach, we developed three prediction models of the conditional average treatment effect of complementary and integrative health treatment on the pain impact score at 6 months after initial assessment, stratified by the number of complementary and integrative health sessions received. We examined potential moderators using variable importance rankings, conditional average treatment effect-covariate scatter plots, and best linear projection. To characterize who is most likely to benefit, participants were stratified into high-benefit and low-benefit subgroups based on the estimated conditional average treatment effect, and their baseline characteristics were compared.\nA statistically significant average treatment effect on pain impact reduction and heterogeneity of treatment effect was observed only in the high-dose model (≥ 12 sessions; average treatment effect = -0.76 [-1.47, -0.04]). Conditional average treatment effect-covariate scatter plots revealed non-linear, U-shaped moderation patterns for covariates (e.g., sleep impairment, anxiety, and anger). Compared with the low-benefit subgroup, the high-benefit subgroup presented with greater sleep impairment (64.42 vs. 58.27; d = 0.68), anxiety (59.12 vs. 52.84; d = 0.60), anger (57.08 vs. 50.76; d = 0.55), and fatigue (62.04 vs. 57.24; d = 0.52), and lower physical function (38.05 vs. 40.35; d = -0.39) (all p < 0.001).\nThe causal forest approach revealed heterogeneity in the effects of complementary and integrative health treatment on chronic pain among active-duty service members. Treatment effectiveness appeared to be moderated by baseline characteristics in a potentially U-shaped manner, with participants with moderate symptom severity showing the greatest estimated benefit. These findings provide nurses and interdisciplinary care teams with evidence to inform individualized chronic pain management.\nNot registered.",
       "first_seen": "2026-11-30 01:22:58 UTC",
-      "last_seen": "2026-12-07 01:13:49 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
       "title_ko": "현역 군인의 만성 통증에서 보완·통합의료 치료의 반응자 하위군과 조절요인 규명: 인과포리스트를 이용한 준실험 코호트 연구의 2차 분석",
       "publication_types": [
         "Journal Article"
@@ -209,6 +574,47 @@
       ]
     },
     {
+      "id": "pmid-43068803",
+      "pmid": "43068803",
+      "doi": "10.1016/j.jep.2026.122686",
+      "title": "Potential central neuroprotective and peripheral intestinal homeostasis-regulating effects of jiuwei xifeng granules in MPTP-Induced Parkinson's disease mice.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Zhang M, Zhang Y, Xu Y, Wang P, Zhang C, Zhang Y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43068803/",
+      "abstract": "Jiuwei Xifeng Granules (JXG) is a traditional Chinese medicine formula made from nine herbs, which include: Gastrodiae Rhizoma, Rehmanniae Radix Praeparata, Gentianae Radix Et Rhizoma, etc. The formula is generally used to nourish yin and tonify the kidney, calm the liver and stop wind, resolve phlegm, and soothe the mind. Clinically, it is mainly used to treat pediatric tic disorders caused by kidney yin deficiency and liver wind stirring, but its potential in treating Parkinson's disease remains untapped and is worthy of further exploration.\nIn a 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP)-induced PD mouse model, the neuroprotective effects of JXG and its possible molecular signaling pathways in PD mice were investigated.\nAn MPTP-induced PD mouse model was used, and a control group, a model group, low- and high-dose JXG groups, and an L-Dopa positive control group were set up. The effects of JXG were evaluated through behavioral studies, immunohistochemistry, immunofluorescence, Western blot, transcriptome sequencing, 16S rRNA sequencing, and untargeted metabolomics.\nMotor dysfunction in MPTP mice can be improved by JXG, TH-positive neurons in the substantia nigra can be protected, abnormal α-syn aggregation can be reduced, and microglial activation can be inhibited. The dopaminergic synapse was suggested by transcriptome sequencing to be one of the core enriched pathways; after JXG intervention, p-ERK and p-CREB levels rebounded, and the protein expression of VMAT2, DAT, and Drd2 was synchronously upregulated, suggesting a potential association between the ERK-CREB signaling axis and the modulation of dopaminergic synaptic function by JXG. MPTP induced motor dysfunction, as well as colonic damage. At the peripheral level, JXG alleviated colonic barrier damage, inhibited colonic iNOS, TNF-α, and IL-6 mRNA expression, and was associated with alterations in the dysregulated gut microbiota and the recovery of arginine and proline metabolism. Furthermore, JXG improved the oxidative-inflammatory imbalance in both gut and brain tissues by lowering MDA and increasing GSH.\nThe multi-target anti-PD effects of JXG are manifested as concurrent central dopaminergic neuroprotection and peripheral gut homeostasis improvement. Nevertheless, the causal relationship between the ERK-CREB signaling axis and synaptic proteins, as well as the exact gut-brain interaction mechanisms, still need further verification.",
+      "first_seen": "2026-11-24 04:17:52 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "MPTP 유발 파킨슨병 마우스에서 Jiuwei Xifeng Granules의 중추 신경보호 및 말초 장 항상성 조절 가능성",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Safety",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "interaction"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "Jiuwei Xifeng Granules가 MPTP 유발 파킨슨병 마우스에서 신경보호와 장 항상성에 어떤 영향을 주는지 평가한 연구이다.",
+        "methods": "MPTP 유발 파킨슨병 마우스에 대조군, 모델군, 저·고용량 JXG군, L-Dopa 양성대조군을 두고 행동학, 면역조직화학, 면역형광, Western blot, 전사체, 16S rRNA, 비표적 대사체 분석을 시행했다.",
+        "results": "JXG는 운동장애와 흑질 TH 양성 뉴런 손상을 완화하고 α-syn 응집과 미세아교세포 활성, 대장 손상과 염증을 줄였으며 ERK-CREB 및 도파민성 시냅스 관련 지표와 장내 미생물·대사 이상을 개선하는 경향을 보였다.",
+        "clinical_takeaway": "이 결과는 JXG의 파킨슨병 관련 다중표적 가능성을 시사하지만, 동물실험 근거이므로 임상 적용은 추가 검증이 필요하다.",
+        "limitations": "ERK-CREB 축과 시냅스 단백질, 그리고 장-뇌 상호작용의 인과관계는 아직 확정되지 않았고 동물모델 연구라는 점이 한계이다.",
+        "pico": {
+          "p": "MPTP 유발 파킨슨병 마우스",
+          "i": "Jiuwei Xifeng Granules 투여",
+          "c": "대조군, 모델군, L-Dopa 양성대조군",
+          "o": "운동기능, 도파민성 신경보호, 대장 손상 및 염증, 장내 미생물과 대사 변화"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
       "id": "pmid-43068535",
       "pmid": "43068535",
       "doi": "10.1016/j.tranon.2026.103109",
@@ -219,7 +625,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43068535/",
       "abstract": "Cutaneous melanoma is a highly malignant skin cancer with high incidence and mortality rates. Matrine, a traditional Chinese medicine component, has been shown to possess antitumor activity, but its specific mechanisms in cutaneous melanoma remain unclear.\nWe first evaluated the effects of matrine on proliferation, migration, invasion, and apoptosis of human cutaneous melanoma cells in vitro using EDU staining, MTT, Transwell, and TUNEL staining. Subsequently, we established a subcutaneous xenograft tumor model in immunodeficient nude mice to assess the in vivo antitumor efficacy of matrine treatment. Then, we identified AKT1 as a target gene of matrine through network pharmacology. Subsequently, we used Western blot, immunofluorescence, and flow cytometry to analyze the effects of matrine on the AKT1 signaling pathway, mitochondrial function, and apoptosis.\nOur study found that matrine significantly inhibits the proliferation of cutaneous melanoma cells and induces apoptosis. Mechanistic studies revealed that matrine decreases the activity of AKT1, reducing the interaction between AKT1 and SQSTM1, thereby promoting the binding of KEAP1 and SQSTM1 and the ubiquitination of SQSTM1, leading to a decrease in SQSTM1 protein levels. This ultimately inhibits mitophagy and promotes apoptosis. These changes result in the apoptosis of cutaneous melanoma cells and the inhibition of tumor growth.\nThis study uncovers a novel mechanism by which matrine inhibits cutaneous melanoma cell autophagy and promotes apoptosis through the regulation of the SQSTM1-KEAP1-AKT1 signaling pathway, providing new targets and strategies for the treatment of cutaneous melanoma.",
       "first_seen": "2026-11-24 04:17:52 UTC",
-      "last_seen": "2026-12-07 01:13:49 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
       "title_ko": "마트린이 AKT1-SQSTM1 축을 통해 미토파지를 조절하여 피부 흑색종 세포 사멸을 촉진한다",
       "publication_types": [
         "Journal Article"
@@ -243,6 +649,88 @@
           "i": "마트린",
           "c": "명확한 정보 없음",
           "o": "세포 증식, 이동·침윤, apoptosis, 종양 성장"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43067536",
+      "pmid": "43067536",
+      "doi": "10.1016/j.jep.2026.122687",
+      "title": "Honeysuckle extract attenuates lung ischemia-reperfusion injury: Involvement of TLR4/NF-κB signaling.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Zhao Y, Ren K, Liu B, Wang L, Qiao Y, Xiao X et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43067536/",
+      "abstract": "Lung ischemia-reperfusion injury (LIRI) is the leading cause of primary graft dysfunction (PGD) after lung transplantation, with very limited targeted therapeutic options. Honeysuckle (Lonicera japonica Thunb.; Caprifoliaceae) is a classic traditional Chinese herbal medicine with heat-clearing and detoxifying effects, which has been widely applied to treat various pulmonary inflammatory diseases. However, its potential role in LIRI remains unclear.\nThis study aimed to investigate the protective effects of honeysuckle extract against LIRI and explore the potential mechanisms underlying these effects.\nThe chemical constituents of honeysuckle extract were analyzed by ultra-high performance liquid chromatography tandem mass spectrometry (UHPLC-MS/MS). Network pharmacology was utilized to predict its potential therapeutic targets and related signaling pathways. A BEAS-2B hypoxia/reoxygenation (H/R) injury model and a rat LIRI model were established to evaluate the effects of honeysuckle extract pretreatment, and the levels of oxidative stress-related biomarkers and inflammatory cytokines were detected. Subsequently, techniques including quantitative polymerase chain reaction (qPCR), Western blotting, immunohistochemistry and immunofluorescence were applied to verify its pulmonary protective mechanism, and transcriptomics and molecular docking were performed to provide exploratory evidence.\nA total of 91 constituents were preliminarily identified by UHPLC-MS/MS, mainly flavonoids, terpenoids and polyphenols. Network pharmacology predicted that TLR4/NF-κB was one of the core signaling pathways involved in LIRI. In H/R-stimulated BEAS-2B cells, honeysuckle extract improved cell viability, reduced intracellular oxidant-sensitive fluorescence and attenuated oxidative stress, restored antioxidant capacity, inhibited the production of pro-inflammatory mediators, and suppressed the activation of the TLR4/MyD88/NF-κB cascade. In LIRI model rats, honeysuckle pretreatment alleviated pulmonary edema and histopathological damage, restored pulmonary redox homeostasis, and decreased the levels of IL-6, IL-1β and TNF-α. Meanwhile, it downregulated the expression of TLR4 in lung tissues and reduced NF-κB p65-associated fluorescence intensity in lung tissues. Transcriptomic analysis identified 346 differentially expressed genes, which were significantly enriched in the Toll-like receptor, NF-κB signaling pathway and TNF signaling pathway. Molecular docking generated predicted poses and scores for morroniside and chlorogenic acid against TLR4-, MyD88-, and NF-κB p65-associated receptor models. These calculations do not demonstrate direct binding or establish which compounds account for the effects of the whole extract.\nIn the experimental models used, honeysuckle extract pretreatment was associated with reduced indices of oxidative stress, inflammation, and lung tissue injury. Attenuated TLR4/MyD88/NF-κB signaling accompanied these effects, but pathway dependence was not established. These findings support further evaluation of honeysuckle extract as a potential preconditioning intervention for LIRI.",
+      "first_seen": "2026-11-23 00:19:15 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "인동초 추출물이 TLR4/NF-κB 신호를 통해 폐 허혈-재관류 손상을 완화한다",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "인동초 추출물이 폐 허혈-재관류 손상을 줄일 수 있는지와 그 기전을 평가하였다.",
+        "methods": "BEAS-2B 저산소-재산소화 모델과 랫드 폐 허혈-재관류 손상 모델에서 인동초 추출물 전처리 효과를 평가하고, UHPLC-MS/MS, 네트워크 약리학, qPCR, Western blot, 면역염색, 전사체 분석과 분자도킹을 수행하였다.",
+        "results": "인동초 추출물은 산화스트레스와 염증을 낮추고 폐조직 손상을 완화했으며, TLR4/MyD88/NF-κB 신호 억제와 동반되었다.",
+        "clinical_takeaway": "동물 및 세포 실험에서 폐 허혈-재관류 손상에 대한 잠재적 전처치 후보로 시사되지만, 임상 적용 가능성은 추가 검증이 필요하다.",
+        "limitations": "실험모델 연구로서 경로 의존성이 입증되지 않았고, 전처리 효과의 임상적 유효성은 확인되지 않았다.",
+        "pico": {
+          "p": "BEAS-2B 세포와 랫드의 폐 허혈-재관류 손상 모델",
+          "i": "인동초 추출물 전처리",
+          "c": "명확한 정보 없음",
+          "o": "산화스트레스, 염증, 폐조직 손상 및 TLR4/NF-κB 신호 변화"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43067535",
+      "pmid": "43067535",
+      "doi": "10.1016/j.jep.2026.122685",
+      "title": "Traditional Chinese medicine ameliorates ulcerative colitis through multi-target regulation of the NLRP3 inflammasome: A systematic review.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Li X, Ma D, Wang Y, Bai M, Zhou Y, Li Y et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43067535/",
+      "abstract": "In traditional Chinese medicine (TCM), ulcerative colitis (UC)-like manifestations are commonly related to diarrhea, dysentery, chronic dysentery, and hematochezia. Classical prescriptions and medicinal materials used for these conditions are increasingly investigated for their capacity to regulate the NLRP3 inflammasome, a central inflammatory platform in UC.\nThis review aims to elucidate the regulatory mechanisms of the NLRP3 inflammasome in the pathophysiology of UC and to systematically analyze the pharmacological mechanisms underlying TCM-mediated modulation of the NLRP3 inflammasome for UC amelioration.\nWeb of Science, PubMed, Embase, and MEDLINE were searched using the combined keywords \"NLRP3 inflammasome,\" \"traditional Chinese medicine,\" and \"ulcerative colitis\" and relevant intervention names. A systematic review was conducted on animal and cell studies that met the criteria.\nThe available evidence indicates that TCM interventions can attenuate NLRP3 activation and downstream Caspase-1/GSDMD-mediated pyroptosis, enhance autophagy and mitophagy, regulate gut microbiota-derived metabolites, reduce mitochondrial oxidative stress, and influence upstream pathways including NF-κB, TLR4/MyD88, TXNIP, AMPK/ULK1, PINK1/Parkin, AhR, and Nrf2. However, most evidence is preclinical; clinical confirmation, standardized preparations, exposure-response data, and rigorous safety assessment remain limited.\nTCM provides an ethnopharmacologically grounded source of multi-component interventions targeting the NLRP3-centered inflammatory network in UC. Future studies should directly connect traditional indications with authenticated botanical sources, standardized chemical profiles, clinically relevant dosing, and well-designed randomized trials.",
+      "first_seen": "2026-11-23 00:19:15 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "전통중의학, NLRP3 인플라마좀의 다중 표적 조절을 통해 궤양성 대장염을 개선한다: 체계적 문헌고찰",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "evidence_type": "Meta-analysis",
+      "evidence_level": "높음",
+      "clinical_applicability": "낮음",
+      "priority": "보류",
+      "safety_flags": [
+        "safety"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "전통중의학이 궤양성 대장염에서 NLRP3 인플라마좀 관련 염증 경로를 어떻게 조절하는지 평가했다.",
+        "methods": "웹오브사이언스, PubMed, Embase, MEDLINE을 검색한 동물·세포 연구 기반 체계적 문헌고찰이다.",
+        "results": "전통중의학 중재는 NLRP3 활성과 pyroptosis를 억제하고 자가포식, 장내미생물 대사산물, 미토콘드리아 산화스트레스 및 관련 상위 경로들을 조절하는 것으로 보고되었다.",
+        "clinical_takeaway": "궤양성 대장염에서 한약의 항염 기전 근거는 주로 전임상 자료에 기반하므로, 임상 적용에는 표준화된 제제와 임상시험 근거가 더 필요하다.",
+        "limitations": "대부분의 근거가 전임상 연구이며, 임상적 확인과 안전성 평가가 충분하지 않다.",
+        "pico": {
+          "p": "궤양성 대장염 관련 전임상 동물·세포 모델",
+          "i": "전통중의학 중재",
+          "c": "명확한 정보 없음",
+          "o": "NLRP3 인플라마좀 활성 및 관련 염증 경로 조절"
         }
       },
       "categories": [
@@ -289,6 +777,46 @@
       ]
     },
     {
+      "id": "pmid-43039304",
+      "pmid": "43039304",
+      "doi": "10.1016/j.jep.2026.122651",
+      "title": "Huanglian Jiedu decoction: An ethnopharmacological perspective on molecular mechanisms and clinical applications in inflammatory diseases.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Li G, Liu Y, Li Q, Yang K, Wang Z, Wang L et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43039304/",
+      "abstract": "Huanglian Jiedu Decoction (HLJDD) is a classic traditional Chinese medicine (TCM) renowned for its heat-clearing and detoxifying effects. For centuries, this formula has been widely used under the guidance of TCM theory to treat various inflammatory disorders characterized as \"heat toxin\" or \"excess fire in the three burners.\" TCM considers \"heat toxin\" to be a common pathological mechanism underlying many inflammatory diseases, with clinical manifestations functionally analogous and corresponding to the infectious and non-infectious inflammation defined by modern Western medicine, rather than being strictly equivalent. Therefore, the traditional effects of HLJDD in clearing heat, purging fire, detoxifying, and cooling the blood provide a unique TCM theoretical foundation and alternative intervention strategy for the treatment of modern inflammatory diseases.\nThis review aims to systematically summarize the components, traditional efficacy, main active ingredients of HLJDD in inflammatory diseases, as well as its modern pharmacological effects and molecular mechanisms. By integrating traditional experience with modern scientific evidence, we strive to provide a solid scientific basis and translational strategies for the ethnomedicinal applications of this herbal medicine and its modern use in the prevention and treatment of inflammatory diseases.\nA narrative literature search was performed in PubMed and CNKI from database inception to December 31, 2025, using \"Huanglian Jiedu Decoction\", \"HLJDD\", \"anti-inflammatory\", \"inflammation\" and their synonyms. Original research articles on the phytochemistry, network pharmacology, mechanisms, or clinical applications of HLJDD or its constituent herbs in inflammatory diseases were included; reviews, case reports, non-English/Chinese publications, and duplicates were excluded. Two reviewers independently screened titles/abstracts and full texts, with disagreements resolved by consensus. A three-tier evidence classification (whole formula/single herb/pure compound) was applied to mechanistic studies, and findings were synthesized narratively given substantial heterogeneity. Only PubMed and CNKI were searched, which may limit comprehensiveness.\nThe anti-inflammatory activity of HLJDD is mainly attributed to its various alkaloids and flavonoid compounds. These components exert synergistic effects through multi-target and multi-pathway mechanisms, significantly inhibiting the release of pro-inflammatory cytokines (such as TNF-α, IL-1β, and IL-6) and effectively regulating the activation of key inflammatory signaling pathways (such as NF-κB, MAPK, JAK-STAT, and the NLRP3 inflammasome). Both in vivo and in vitro experiments have confirmed that HLJDD exhibits significant anti-inflammatory and tissue-protective effects in various inflammatory disease models, including sepsis, acute lung injury, colitis, and skin inflammation. Its mechanism of action is characterized by a typical \"multi-component, multi-target, multi-pathway\" network regulation feature.\nWhat is established is that HLJDD and its constituent compounds modulate the NF-κB, MAPK, JAK-STAT, and NLRP3 pathways in cellular and animal systems, although most mechanistic evidence derives from isolated compounds rather than the whole formula. What is suggestive is that HLJDD-containing interventions may confer clinical benefit in selected inflammatory conditions; however, current clinical evidence remains of very low certainty, as most reported studies are small-sample, non-blinded trials using modified formulas or combination therapies rather than the classic HLJDD formula alone. What remains hypothetical is whether these preclinical mechanisms translate into clinically meaningful efficacy in humans. Future research should therefore prioritize: in-depth mechanistic studies that rigorously distinguish whole-formula from compound-level evidence; standardized extraction and quality-control systems; delivery systems to improve bioavailability; and large-scale, rigorously designed randomized controlled trials-so that HLJDD may progressively advance from empirical use toward a safe and effective evidence-based anti-inflammatory therapy.",
+      "first_seen": "2026-11-18 01:37:27 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "황련해독탕: 염증성 질환에서의 분자기전과 임상적 적용에 대한 민족약리학적 관점",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "RCT",
+      "evidence_level": "높음",
+      "clinical_applicability": "낮음",
+      "priority": "보류",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "황련해독탕이 염증성 질환에서 어떤 성분과 분자기전을 통해 항염증 효과를 보이는지 평가한 문헌고찰이다.",
+        "methods": "PubMed와 CNKI에서 2025년 12월 31일까지의 관련 원저를 서술적으로 검색·선별하여 전통 효능, 활성성분, 기전, 임상 적용을 종합한 서술적 문헌고찰이다.",
+        "results": "황련해독탕은 알칼로이드와 플라보노이드 성분을 중심으로 TNF-α, IL-1β, IL-6과 NF-κB, MAPK, JAK-STAT, NLRP3 경로를 조절하는 항염증 기전이 보고되었다.",
+        "clinical_takeaway": "기초 및 일부 임상자료는 가능성을 시사하지만, 현 시점에서는 제형 표준화와 고품질 무작위시험이 부족해 임상적 유효성은 신중하게 해석해야 한다.",
+        "limitations": "PubMed와 CNKI만 검색했고, 임상근거의 상당수가 소규모·비맹검·변형 처방 연구라 근거 확실성이 낮다.",
+        "pico": {
+          "p": "염증성 질환 환자 또는 관련 전임상 모델",
+          "i": "황련해독탕 또는 그 구성 약물/성분",
+          "c": "명확한 정보 없음",
+          "o": "염증성 사이토카인 감소 및 염증 신호경로 조절"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
       "id": "pmid-43038889",
       "pmid": "43038889",
       "doi": "10.1016/j.prp.2026.156747",
@@ -299,7 +827,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43038889/",
       "abstract": "Non-alcoholic steatohepatitis (NASH), an advanced stage of non-alcoholic fatty liver disease (NAFLD), is characterized by hepatic steatosis, inflammation, and oxidative stress, yet effective pharmacological therapies remain limited. The present study investigated the therapeutic effects and potential underlying mechanisms of electroacupuncture (EA) combined with traditional Chinese medicine (TCM) decoction in a high-fat diet-induced rat model of NASH. Rats were treated with EA, TCM decoction, or their combination, and liver pathology, biochemical parameters, transcriptomic profiles, inflammatory responses, oxidative stress, and related signaling pathways were comprehensively evaluated. Combined EA and TCM treatment markedly reduced liver weight and liver index, alleviated hepatic steatosis and histopathological injury, improved liver function by decreasing serum alanine aminotransferase and aspartate aminotransferase levels, and ameliorated lipid and glucose metabolism disorders. Transcriptome sequencing identified 351 differentially expressed genes, with enrichment analyses indicating that inflammatory and oxidative stress-related pathways were potentially associated with the interventional effect. Molecular results showed that the combined treatment significantly suppressed the TLR4/NF-κB signaling pathway, resulting in decreased the expression of inflammatory mediators, and simultaneously activated the Keap1/Nrf2/HO-1 antioxidant pathway to enhance cellular antioxidant defense. In addition, HSD11B1 expression was markedly downregulated, suggesting its potential involvement in mediating the interplay between lipid metabolism and inflammatory responses during disease progression. Overall, in this high-fat diet-induced rat NASH model, EA combined with TCM decoction ameliorates NASH-related pathological alterations by regulating the TLR4/NF-κB and Nrf2/HO-1 signaling pathways, improving hepatic pathology, restoring metabolic homeostasis, suppressing inflammation, and attenuating oxidative stress damage. This combined intervention regimen provides preclinical evidence for future studies on NASH therapy.",
       "first_seen": "2026-11-18 01:37:27 UTC",
-      "last_seen": "2026-12-07 01:13:49 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
       "title_ko": "전침과 한약 병용요법이 TLR4/NF-κB 및 Nrf2/HO-1 경로를 조절하여 비알코올성 지방간염을 개선한다",
       "publication_types": [
         "Journal Article"
@@ -455,6 +983,208 @@
       ]
     },
     {
+      "id": "pmid-43025723",
+      "pmid": "43025723",
+      "doi": "10.1016/j.jep.2026.122639",
+      "title": "Celastrus orbiculatus Thunb. stem extract attenuates cigarette smoke-induced chronic obstructive pulmonary disease in mice by modulating PI3K/AKT/NF-κB pathway and NLRP3-associated inflammatory signaling.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Yang N, Zhai J, Gong J, Zhang Y, Yu L, Wang C et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025723/",
+      "abstract": "Celastrus orbiculatus Thunb. (COT) is a traditional Chinese medicine (TCM), with its root, stem, and leaf being used for medicinal purposes. COT characterized by the efficacy of dispelling wind-dampness, invigorating blood, and relieving pain, traditional records in Quanzhou Bencao document the use for asthma, indicating that its traditional treatment in lung system disorders. Previous pharmacological studies have demonstrated that the COT stem (COTS) exhibits anti-inflammatory and protective effects in experimental models related to chronic obstructive pulmonary disease (COPD). However, the systemically efficacy and molecular mechanisms underlying the anti-COPD effects of COTS remain poorly understood.\nThe purpose of this study is to systematically investigate the therapeutic efficacy of the extract of COTS (ECOTS) against COPD in mice through metabolomics and serum pharmacochemistry combined with network pharmacology, thereby providing experimental evidence for elucidating the underlying mechanisms through which ECOTS exerts its therapeutic effects on COPD.\nCigarette smoke (CS)-induced COPD-like mouse model was established to evaluate the therapeutic effects of ECOTS. The potential biomarkers were identified by metabolomics. The blood-entering components were profiled by serum pharmacochemistry. The primary targets and signaling pathways of ECOTS were predicted through network pharmacology analysis. These predictions were further validated using immunohistochemical, immunofluorescence, and Western blot.\nECOTS significantly suppressed inflammation and mitigated lung tissue damage in CS-induced mice. Network pharmacology screening and verification experiments revealed that the protective effects of ECOTS may be associated with modulation of the PI3K/AKT/NF-κB pathway and NLRP3-associated inflammatory signaling in vivo and in vitro. Furthermore, the PI3K agonist 740 Y-P apparently impaired the effects of ECOTS in CS extract (CSE)-exposed BEAS-2B cells.\nECOTS attenuates CS-induced COPD-like pathological changes in mice, and these protective effects may be associated with modulation of the PI3K/AKT/NF-κB pathway and NLRP3-associated inflammatory signaling. This study extends previous evidence for the anti-COPD activity of the COTS and provides a potential mechanistic and pharmacological basis for its further investigation in COPD.",
+      "first_seen": "2026-11-14 22:59:52 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "조피나무(Celastrus orbiculatus) 줄기 추출물이 PI3K/AKT/NF-κB 경로와 NLRP3 관련 염증 신호를 조절하여 흡연 유발 COPD를 완화함",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "조피나무 줄기 추출물이 흡연 유발 COPD 유사 병변을 완화하는지와 그 기전을 규명하고자 했다.",
+        "methods": "흡연 유발 COPD 마우스 모델에서 대사체학, 혈청 약물화학, 네트워크 약리학과 면역조직화학·면역형광·Western blot으로 효과와 기전을 평가했다.",
+        "results": "추출물은 염증과 폐조직 손상을 줄였고, 그 보호 효과는 PI3K/AKT/NF-κB 경로와 NLRP3 관련 염증 신호 조절과 연관된 것으로 나타났다.",
+        "clinical_takeaway": "본 연구는 조피나무 줄기 추출물의 항-COPD 가능성을 시사하지만, 임상 적용 전에는 동물 및 세포 수준 근거에 머문다는 점을 유의해야 한다.",
+        "limitations": "마우스와 세포 실험 중심 연구로 인간 COPD에 대한 유효성과 안전성은 확인되지 않았다.",
+        "pico": {
+          "p": "흡연 유발 COPD 유사 병변의 마우스 및 CSE 노출 BEAS-2B 세포",
+          "i": "Celastrus orbiculatus Thunb. 줄기 추출물",
+          "c": "명확한 정보 없음",
+          "o": "염증 감소, 폐조직 손상 완화, PI3K/AKT/NF-κB 및 NLRP3 관련 신호 변화"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43020299",
+      "pmid": "43020299",
+      "doi": "10.1016/j.jep.2026.122634",
+      "title": "Sanmiao San attenuates D-galactose-induced chondrocyte senescence by regulating the FoxM1-p21 signaling pathway.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Ren T, Gao T, Zhou Y, Yuan P, Yuan H, Kang W et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43020299/",
+      "abstract": "Sanmiao San (SMS), a traditional Chinese medicine formula, is commonly used to treat Bi syndrome and has been widely applied in the clinical management of knee osteoarthritis (KOA) in China. However, its protective effects against cartilage degeneration and chondrocyte senescence, as well as the underlying molecular mechanisms, remain to be fully elucidated.\nTo investigate the inhibitory effects of SMS on D-galactose (D-gal)-induced chondrocyte senescence and to elucidate the underlying molecular mechanisms and primary active components of SMS.\nD-gal-induced senescence models were established in a human chondrocyte cell line and rat primary chondrocytes. Cellular senescence was assessed by senescence-associated β-galactosidase (SA-β-gal) staining. Colony formation assays were performed to evaluate the clonogenic capacity of chondrocytes. Proteoglycan secretion was evaluated by toluidine blue staining. γ-H2A.X expression was assessed by immunofluorescence. Cell cycle arrest was analyzed by flow cytometry. Transcriptomic analysis was performed to identify differentially expressed genes. These genes were annotated using the CellAge database to screen for senescence-related genes and senescence-associated secretory phenotype (SASP) factors. Key SASP factors were further validated by enzyme-linked immunosorbent assay (ELISA). Intracellular reactive oxygen species (ROS) levels were measured by fluorescence assay. The expression of Forkhead box M1 (FoxM1) and p21 was analyzed by quantitative real-time PCR (qRT-PCR), Western blotting and immunofluorescence. The prototype constituents and metabolites of SMS in rat serum were identified by ultra-performance liquid chromatography-mass spectrometry (UPLC-MS).\nSMS-containing serum (SMS-CS) attenuated D-gal-induced chondrocyte senescence by reducing the proportion of SA-β-gal-positive cells, downregulating p21 and γ-H2A.X expression, alleviating cell cycle arrest and promoting colony formation. Transcriptomic analysis revealed that SMS-CS upregulated most genes annotated as downregulated during senescence and downregulated a subset of those annotated as upregulated during senescence in the CellAge database. SMS-CS also modulated most SASP factors, particularly interleukin-6 (IL-6) and monocyte chemoattractant protein-1 (MCP-1), as further confirmed by ELISA. KEGG and GO enrichment analysis of specific drug targets revealed significant enrichment in cell cycle, mitotic processes and cellular senescence, while comprehensive bioinformatics analysis predicted FoxM1 as a core target. FoxM1 inhibitor intervention showed that SMS-CS significantly counteracted the FoxM1 downregulation-induced increases in SA-β-gal-positive cell percentage, p21 mRNA levels, γ-H2A.X expression, ROS levels and SASP secretion, as well as the FoxM1 downregulation-induced decrease in proteoglycan secretion, thereby attenuating chondrocyte senescence progression. UPLC-MS analysis identified the following major prototype components and metabolites of SMS in rat serum: Ferulic acid, Esculetin, Atractyloside A, Inokosterone, 20,26-Dihydroxyecdysone, trans-Ferulic acid + hydroxy, Obacunone + hydroxy, and Atractylenolide III + hydroxy.\nThese findings suggest that the FoxM1-p21 axis may be involved in the anti-senescence effects of SMS-CS in chondrocytes and could represent a potential therapeutic target for KOA.",
+      "first_seen": "2026-11-14 00:20:58 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "삼묘산이 FoxM1-p21 신호축을 조절해 D-갈락토오스 유도 연골세포 노화를 억제한다",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "삼묘산이 D-갈락토오스로 유도된 연골세포 노화와 연골 퇴행을 억제하는지, 그리고 그 기전이 무엇인지 평가하였다.",
+        "methods": "인간 연골세포주와 쥐 원발 연골세포의 D-갈 유도 노화 모델에서 삼묘산 함유 혈청을 적용해 세포노화, SASP, 산화스트레스, 유전자 발현과 FoxM1-p21 경로를 분석한 실험연구이다.",
+        "results": "삼묘산 함유 혈청은 SA-β-gal 양성세포, p21과 γ-H2A.X, ROS와 SASP를 줄이고 proteoglycan 분비와 colony formation을 개선했으며, FoxM1 억제 조건에서도 이러한 항노화 효과가 FoxM1-p21 축과 연관됨을 보였다.",
+        "clinical_takeaway": "무릎골관절염에서 삼묘산의 연골 보호 가능성이 시사되지만, 본 연구는 세포·전임상 자료이므로 임상적 유효성과 안전성은 추가 검증이 필요하다.",
+        "limitations": "세포 및 동물 유래 혈청 기반의 전임상 연구로, 실제 환자에서의 임상 효과를 직접 입증하지 못했다.",
+        "pico": {
+          "p": "D-갈락토오스로 노화가 유도된 인간 연골세포주와 쥐 원발 연골세포",
+          "i": "삼묘산 함유 혈청",
+          "c": "대조 혈청 또는 FoxM1 억제 조건",
+          "o": "연골세포 노화, SASP, 산화스트레스, proteoglycan 분비와 FoxM1-p21 발현"
+        }
+      },
+      "categories": [
+        "근골격",
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43008876",
+      "pmid": "43008876",
+      "doi": "10.1016/j.jep.2026.122576",
+      "title": "Mechanism of Sini Decoction and its self-assembled component in improving doxorubicin-induced cardiomyopathy.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Liu Y, Pu Z, Chen X, Peng Y, Peng C, Li X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008876/",
+      "abstract": "Sini decoction (SND) is a typical Traditional Chinese Medicine (TCM) prescription composed of Aconitum carmichaelii Debx, Zingiberis Rhizoma, and Glycyrrhizae Radix et Rhizoma Praeparate cum Melle, used to treat cardiomyopathy in TCM clinical trials. Recent studies have shown that the active ingredients of SND can form self-assembled complexes during decoction, whose bioactivity differs from that of the monomeric compound. However, current research on the active ingredients of SND has not yet included these self-assembled components, and the mechanism by which SND exerts its effects on doxorubicin (Dox)-induced cardiomyopathy remains unclear.\nThis study aimed to investigate the underlying mechanisms by which SND and its self-assembled component (SAC) improve Dox-induced cardiomyopathy in mice. The complete isolation of the self-assembled complex component from SND was achieved for the first time, and its activity and mechanism were explored, providing a new perspective for revealing the substance basis of TCM prescriptions.\nSAC and the unassembled component (SMC) were separated from SND by ultrafiltration, and UHPLC-Q-TOF-MS/MS was used to qualitatively analyze their chemical components. Based on the main components of SAC, Benzoylmesaconine-glycyrrhizic acid complex (GBMA) was prepared under simulated decoction conditions of SND. A mouse model of cardiomyopathy was established by intraperitoneal injection of Dox, followed by oral administration of SND, SAC, SMC, and GBMA, to evaluate improvements in cardiac systolic function across treatment groups. The effects of SND and its components on cardiac systolic function were evaluated to reveal the differences in their medicinal effects. The mechanisms by which SND and SAC improve cardiomyopathy were systematically investigated using Seahorse energy metabolism analysis, autophagic flux analysis, and Western blotting, with a focus on the interconnected organelles, mitochondria, and autophagosomes.\nA total of 173 compounds were identified in SAC. Among them, molecules with lower hydrophilicity tend to self-assemble in the decoction, while molecules with a molecular weight less than 300 Da participate less in self-assembly. SND, SAC, and GBMA significantly improved abnormal cardiac systolic function in Dox-induced cardiomyopathy mice, while SMC had no such effects. SAC and GBMA inhibited Dox-induced excessive mitophagy by downregulating BNIP3 and MFN2 expression, thereby protecting mitochondria and cardiomyocyte nuclei. SND, SAC, and GBMA all alleviated mitochondrial functional impairment in the cardiomyopathy model. They could trigger energy metabolism reprogramming (reducing the expression of the pyruvate dehydrogenase complex subunits PDC-E2 and PDC-E3, and increasing the expression of OXPHOS-CI and OXPHOS-CIV) to optimize mitochondrial energy supply efficiency. SMC could downregulate CII expression in OXPHOS and exert some mitochondrial protective effects, but failed to significantly improve mitochondrial functional impairment.\nSND and SAC administration improve Dox-induced cardiomyopathy. They could protect mitochondria and cardiomyocyte nuclei through optimizing mitochondrial energy metabolism efficiency and inhibiting autophagy, while the specific active constituents and their absorption routes remain to be determined. This study elucidates the molecular mechanism by which the adminstration of SAC in SND improves Dox-induced cardiomyopathy, providing new scientific evidence for the combined clinical application of SND and Dox. It also offers a new approach to the research of the substance basis of TCM prescriptions, namely, focusing on the self-assembled substances present in the decoction, rather than assuming the active components are small molecules, to accurately reveal the overall effects of TCM prescriptions and the scientific connotation of their compatibility. It should be noted that the current findings are based on a single batch of SND, and further validation using multiple batches is required to confirm the consistency of the observed effects.",
+      "first_seen": "2026-11-12 01:32:45 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "시니탕과 자가조립 성분이 독소루비신 유발 심근병증을 개선하는 기전",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "시니탕과 그 자가조립 성분이 독소루비신 유발 심근병증을 어떻게 개선하는지 확인하는 것이다.",
+        "methods": "독소루비신으로 심근병증을 유발한 생쥐에 시니탕, 자가조립 성분, 비조립 성분, 합성 복합체를 투여하고 심기능, 미토콘드리아 기능, 자가포식 및 단백질 발현을 분석한 실험연구이다.",
+        "results": "시니탕, 자가조립 성분, 복합체는 심수축 기능과 미토콘드리아 기능을 개선했으며, BNIP3와 MFN2 억제를 통한 과도한 미토파지를 줄여 심근세포를 보호했다.",
+        "clinical_takeaway": "시니탕의 효과는 단순한 소분자 성분보다 탕제 중 형성되는 자가조립 물질과 관련될 수 있어, 한약 처방 연구에서 제조 과정의 물질적 특성을 함께 고려할 필요가 있다.",
+        "limitations": "단일 배치의 시니탕만 사용해 관찰된 효과의 일관성은 추가 검증이 필요하다.",
+        "pico": {
+          "p": "독소루비신으로 심근병증이 유발된 생쥐",
+          "i": "시니탕 및 자가조립 성분(SAC)과 관련 복합체",
+          "c": "비조립 성분(SMC)",
+          "o": "심기능 개선과 미토콘드리아 기능 및 자가포식 조절"
+        }
+      },
+      "categories": [
+        "대사/비만",
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43008875",
+      "pmid": "43008875",
+      "doi": "10.1016/j.jep.2026.122620",
+      "title": "Traditional Chinese medicine interventions for hyperhomocysteinemia-associated vascular injury: an evidence-mapped, mitochondria-centered review.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Xie H, Zhang W, Wang Y, Sun Z, Bai M, Xiao J et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008875/",
+      "abstract": "Hyperhomocysteinemia (HHcy) is associated with vascular injury. Traditional Chinese medicine (TCM) has an ethnopharmacological background in vascular disorders, and contemporary evidence warrants focused evaluation in HHcy-associated vascular injury.\nTo integrate clinical and experimental TCM evidence, distinguish direct HHcy/Hcy evidence from supportive evidence, and map mechanistic relationships and evidence boundaries.\nThis structured narrative review with evidence mapping searched PubMed, Web of Science Core Collection, and CNKI Academic Journals through October 13, 2026, and classified evidence according to intervention identity and HHcy directness. Formal study-level risk-of-bias assessment was not completed for the final human evidence set.\nThe review identified 71 scientifically distinct intervention-level entities: 9 extracts/fractions, 27 isolated compounds, 14 formulas/herb pairs, 16 patent/marketed medicines, 3 combination regimens, and 2 derivatives/salts. The final direct-evidence set comprised 199 independent direct studies, including 84 human, 45 animal, and 70 directly relevant experimental studies. Mechanistic findings were synthesized qualitatively across recurring vascular and mitochondrial themes; quantitative network topology was not reported because independently verified edge-level provenance was not established.\nTCM interventions show broad mechanistic evidence relevant to HHcy-associated vascular injury, but the qualitative evidence map reflects mechanistic coverage rather than therapeutic efficacy. Evidence remains predominantly experimental/preclinical, and evidence for durable cardiovascular or cerebrovascular benefit remains insufficient. Further work requires standardized interventions, rigorous mechanistic validation, and well-designed clinical studies assessing long-term safety and vascular outcomes.",
+      "first_seen": "2026-11-12 01:32:45 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "고호모시스테인혈증 관련 혈관 손상에 대한 중의학 중재: 근거 지도를 활용한 미토콘드리아 중심 고찰",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Safety",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "safety"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "고호모시스테인혈증 관련 혈관 손상에서 중의학 중재의 직접 및 보조 근거와 기전적 연관성은 무엇인지 평가했다.",
+        "methods": "PubMed, Web of Science, CNKI를 검색한 근거 지도화 기반 구조화 서술고찰로, 직접성에 따라 임상 및 실험 근거를 분류했다.",
+        "results": "71개의 중재 단위와 199개의 직접 연구가 확인되었고, 중의학 중재는 혈관 및 미토콘드리아 관련 기전에 대한 광범위한 근거를 보였으나 치료 효능과 지속적 심뇌혈관 이득 근거는 불충분했다.",
+        "clinical_takeaway": "한약 근거는 주로 전임상과 기전 중심이므로, 임상 적용 시 유효성보다 근거 범위와 안전성, 장기 혈관 결과의 불확실성을 함께 봐야 한다.",
+        "limitations": "최종 인간 근거에 대한 정식 비뚤림 평가가 없었고, 근거 지도는 치료 효과가 아니라 기전적 커버리지를 주로 반영했다.",
+        "pico": {
+          "p": "고호모시스테인혈증 관련 혈관 손상 환자 또는 관련 실험모델",
+          "i": "중의학 중재",
+          "c": "명확한 정보 없음",
+          "o": "혈관 손상 관련 기전 및 임상적 심뇌혈관 결과"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43008874",
+      "pmid": "43008874",
+      "doi": "10.1016/j.jep.2026.122595",
+      "title": "Catalpol alleviates glandular and pulmonary injury in primary Sjögren's syndrome via regulation of sphingolipid metabolism.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Cui T, Luo J, Li Z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008874/",
+      "abstract": "In traditional Chinese medicine, pSS-related oral and ocular dryness is associated with depletion of yin and body fluids, while pulmonary involvement may reflect impaired lung moistening. Rehmannia glutinosa is traditionally used to nourish yin, generate fluids, and relieve dryness. Catalpol, its major iridoid glycoside, may provide a pharmacological basis for these traditional uses.\nThis study investigated the protective effects of catalpol in experimental pSS and examined the involvement of KDSR-mediated sphingolipid metabolism.\nAn antigen-induced experimental Sjögren's syndrome (ESS) mouse model, interferon-γ-stimulated A253 cells, and transforming growth factor-β-stimulated NIH-3T3 fibroblasts were used. Pseudo-targeted sphingolipidomics, multi-cohort transcriptomic analysis, molecular docking, molecular dynamics simulation, cellular thermal shift assays, and KDSR knockdown were performed.\nCatalpol improved salivary secretion and reduced glandular inflammation and epithelial apoptosis in ESS mice. It also attenuated ESS-associated pulmonary inflammation and fibrosis-related changes and suppressed fibroblast activation. Integrated sphingolipidomic and transcriptomic analyses identified disease-associated KDSR upregulation and alterations in the sphinganine/3-ketodihydrosphingosine ratio. Molecular simulation and cellular thermal shift assays supported a potential interaction between catalpol and KDSR. Catalpol reduced KDSR expression and inhibited integrin/FAK/MYH9 signaling, whereas KDSR knockdown attenuated its protective effects in vitro.\nCatalpol ameliorated glandular dysfunction and pulmonary injury in experimental pSS. These effects were associated with KDSR-mediated sphingolipid metabolism and suppression of integrin/FAK/MYH9 signaling.",
+      "first_seen": "2026-11-12 01:32:45 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "캇탈폴이 스핑고지질 대사 조절을 통해 원발성 쇼그렌증후군의 샘 및 폐 손상을 완화함",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Cohort",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "interaction"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "캇탈폴이 실험적 원발성 쇼그렌증후군에서 샘 기능저하와 폐 손상을 완화하는지, 그리고 그 기전이 KDSR 매개 스핑고지질 대사와 관련되는지 평가했다.",
+        "methods": "ESS 마우스와 자극된 세포 모델에서 스핑고지질체학, 전사체 분석, 분자도킹, 분자동역학, 열안정성 분석, KDSR knockdown을 이용해 기전과 보호효과를 평가했다.",
+        "results": "캇탈폴은 타액 분비를 개선하고 샘 염증·상피세포 apoptosis와 폐 염증·섬유화 관련 변화를 줄였으며, KDSR 발현과 integrin/FAK/MYH9 신호를 억제했다.",
+        "clinical_takeaway": "Rehmannia glutinosa 유래 캇탈폴은 실험적 pSS에서 건조증과 폐 침범과 관련한 병태를 완화할 가능성을 보여 한약 본초의 기전 연구 근거가 될 수 있다.",
+        "limitations": "동물 및 세포 기반 전임상 연구로, 실제 환자에서의 유효성과 안전성은 확인되지 않았다.",
+        "pico": {
+          "p": "실험적 원발성 쇼그렌증후군 모델",
+          "i": "캇탈폴",
+          "c": "명확한 정보 없음",
+          "o": "타액 분비, 샘 염증과 apoptosis, 폐 염증과 섬유화 관련 변화"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
       "id": "pmid-43002820",
       "pmid": "43002820",
       "doi": "10.1016/j.talanta.2026.130924",
@@ -489,6 +1219,46 @@
           "i": "HaloTag로 자기 나노입자에 고정화한 PAD4를 이용한 표적 스크리닝",
           "c": "용해성 PAD4",
           "o": "PAD4 억제 활성과 유효 성분 동정"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43003195",
+      "pmid": "43003195",
+      "doi": "10.1016/j.jep.2026.122621",
+      "title": "Research progress of Astragali Complanati Semen based on Bibliometric Analysis: Herbal textual research, processing, chemical constituents, and pharmacological activities.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2027-02-28",
+      "authors": "Wu H, Li D, Yang H, Li Z, Wang J, Zhao H et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43003195/",
+      "abstract": "Astragali Complanati Semen (ACS), the dried mature seeds of Astragalus complanatus R. Br., is a traditional Chinese medicine with a long history of medicinal use. According to traditional Chinese medicinal records, ACS is traditionally used for tonifying the kidney and strengthening yang, consolidating essence and reducing urinary frequency, and nourishing the liver and improving visual function. Modern phytochemical and pharmacological studies have revealed that ACS contains various bioactive constituents, including flavonoids, triterpenoid saponins, amino acids, fatty acids, sterols, sesquiterpenoids, polysaccharides, and trace elements, which may contribute to its traditional therapeutic applications.\nThis review aimed to identify research trends and hotspots in ACS and to summarize its geo-authenticity, processing methods, chemical constituents, pharmacological activities, mechanisms, and future prospects.\nBibliometric visualization was performed using publications retrieved from the China National Knowledge Infrastructure (CNKI), Wanfang Data Knowledge Service Platform (Wanfang), VIP Chinese Science and Technology Journal Database (VIP), Web of Science (WoS), and PubMed. The findings were integrated with a comprehensive review of herbal textual research, processing, chemical constituents, pharmacological effects, and mechanisms.\nThe number of publications increased steadily, with China accounting for the largest share. Institutions from 28 Chinese provinces and municipalities contributed, with Shaanxi Province showing the highest publication frequency. Research hotspots included geo-authenticity, processing, chemical constituents, pharmacological activities, and mechanisms. ACS contains diverse chemical constituents, including flavonoids, sesquiterpenoids, triterpenoid saponins, polysaccharides, and other constituents. Major pharmacological activities include antihypertensive, lipid-lowering, hepatoprotective, antifibrotic, antioxidant, and anti-inflammatory effects.\nThis review clarifies ACS research trends and hotspots and comprehensively summarizes its major research domains. Future studies should focus on quality markers (Q-markers), the activities and mechanisms of flavonoid monomers, and the isolation, purification, structural characterization, and structure-activity relationships of polysaccharides.",
+      "first_seen": "2026-11-11 00:03:54 UTC",
+      "last_seen": "2026-12-08 06:26:51 UTC",
+      "title_ko": "아스트라갈리 콤플라나티 세문의 서지분석 기반 연구 동향: 본초 문헌고찰, 가공, 화학성분 및 약리활성",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "아스트라갈리 콤플라나티 세문의 연구 동향과 주요 연구 주제는 무엇인지 살펴보았다.",
+        "methods": "CNKI, Wanfang, VIP, WoS, PubMed 문헌을 바탕으로 서지계량분석과 본초 문헌고찰, 가공, 화학성분, 약리효과 및 기전을 종합한 리뷰이다.",
+        "results": "ACS의 출판은 꾸준히 증가했고, 주요 연구 초점은 도지성, 가공, 화학성분, 약리활성 및 기전이었으며 다양한 성분과 항고혈압·지질저하·간보호·항섬유화·항산화·항염 효과가 보고되었다.",
+        "clinical_takeaway": "본초 연구에서 ACS의 전통적 용도와 현대 약리활성이 함께 정리되었지만, 임상 적용은 성분 표준화와 기전 규명이 더 필요함을 시사한다.",
+        "limitations": "서지분석과 문헌종합 연구로서 실제 임상효과를 직접 검증한 근거는 아니다.",
+        "pico": {
+          "p": "아스트라갈리 콤플라나티 세문 연구 문헌",
+          "i": "서지계량분석과 문헌고찰",
+          "c": "명확한 정보 없음",
+          "o": "연구 동향, 화학성분, 약리활성 및 기전"
         }
       },
       "categories": [
