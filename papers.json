@@ -1,8 +1,659 @@
 {
-  "updated": "2026-12-19 22:13:07 UTC",
+  "updated": "2026-12-20 22:27:50 UTC",
   "total": 50,
   "source": "PubMed (NCBI E-utilities)",
   "papers": [
+    {
+      "id": "pmid-43214771",
+      "pmid": "43214771",
+      "doi": "10.1016/j.apjon.2026.101081",
+      "title": "Corrigendum to \"Acceptability of traditional Chinese medicine nursing techniques among patients with cancer: A qualitative study\" [Asia Pac J Oncol Nurs (13) (2026) 101067].",
+      "journal": "Asia-Pacific journal of oncology nursing",
+      "pub_date": "2027-12-01",
+      "authors": "Yang L, Wang W, Lin J, Sheng X, Lin R, Wu X et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214771/",
+      "abstract": "[This corrects the article DOI: 10.1016/j.apjon.2026.101067.].",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "“암 환자에서 전통 중국의학 간호기술의 수용성: 질적 연구”에 대한 정정",
+      "publication_types": [
+        "Published Erratum"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "이 논문은 기존 게재 논문의 DOI를 정정하기 위한 것인지 확인하려는 정정문이다.",
+        "methods": "기존 논문의 DOI 오류를 바로잡는 정정(corrigendum)으로, 새 연구 방법은 제시되지 않았다.",
+        "results": "정정 내용은 원 논문의 DOI가 10.1016/j.apjon.2026.101067임을 명시한 것이다.",
+        "clinical_takeaway": "임상적 결론은 없고, 원문 인용 시 정정된 DOI를 확인해야 한다.",
+        "limitations": "새로운 임상자료나 결과는 포함되지 않은 정정문이다.",
+        "pico": {
+          "p": "명확한 정보 없음",
+          "i": "명확한 정보 없음",
+          "c": "명확한 정보 없음",
+          "o": "명확한 정보 없음"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43214569",
+      "pmid": "43214569",
+      "doi": "10.1016/j.bbrep.2026.102918",
+      "title": "Mechanistic investigation of Zhuanggu Zhitong Capsule in osteoporosis based on network pharmacology, preliminary experiment, and genetic causal inference.",
+      "journal": "Biochemistry and biophysics reports",
+      "pub_date": "2027-03-01",
+      "authors": "Liao J, Li Q, Liu Z, Wu Y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214569/",
+      "abstract": "Traditional Chinese medicine (TCM) formulas exert therapeutic effects through multi-component, multi-target synergistic and holistic regulation. Zhuanggu Zhitong capsules (ZGZT) have been applied in the treatment of osteoporosis (OP); however, their underlying mechanisms remain incompletely understood, and conventional approaches are often insufficient to decipher their complex pharmacological networks. This study integrated network pharmacology, molecular docking, and Mendelian randomization (MR) to comprehensively investigate the molecular basis underlying the therapeutic effects of ZGZT in OP. Network pharmacology and molecular docking analyses identified CTNNB1, TNF, IL6 and TP53 as putative key targets of ZGZT in OP, while apigenin, flavone, naringenin, Ethyl linolenate and 4-[(Z,1R)-3-(4-methoxyphenyl)-1-vinylprop-2-enyl]phenol (Z-MSP) were recognized as major bioactive constituents. MR further supported a significant causal association between CTNNB1 and OP risk. Given the key role of the MAPK signaling pathway in osteoclast differentiation and its high ranking in KEGG enrichment analysis, we further validated this pathway in vitro. Preliminary experiments showed that ZGZT inhibited osteoclast differentiation and the expression of osteoclast-specific genes, accompanied by suppression of MAPK pathway activity, while Western blot analysis revealed increased β-catenin (CTNNB1) protein levels. Collectively, these preliminary findings indicate that ZGZT exert its anti-osteoporotic effects through inhibiting osteoclast differentiation and modulating MAPK signaling pathways in vitro while restoring β-catenin expression. The hub genes, including CTNNB1, identified by bioinformatics analyses represent potential therapeutic targets. This study provides preliminary in vitro mechanistic evidence for the clinical application of ZGZT and offers a theoretical basis for further pharmacological exploration.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "장구지통 캡슐의 골다공증 작용 기전에 대한 네트워크 약리학·예비실험·유전인과추론 연구",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "장구지통 캡슐이 골다공증에 작용하는 분자기전이 무엇인지 평가했다.",
+        "methods": "네트워크 약리학, 분자 도킹, 멘델 무작위화와 세포 수준의 예비 실험을 결합한 기전 연구이다.",
+        "results": "장구지통 캡슐은 파골세포 분화와 MAPK 신호를 억제하고 β-catenin 발현을 회복시키는 방향의 결과를 보였다.",
+        "clinical_takeaway": "이 약물의 항골다공증 가능성을 시사하는 전임상 근거가 있지만, 임상 적용 여부는 추가 검증이 필요하다.",
+        "limitations": "예비 in vitro 결과와 간접적 분석 중심이라 임상적 유효성과 인과성을 확정하기에는 제한적이다.",
+        "pico": {
+          "p": "골다공증 모델 또는 관련 분자 표적이 있는 연구 대상",
+          "i": "장구지통 캡슐",
+          "c": "명확한 정보 없음",
+          "o": "파골세포 분화, MAPK 신호, β-catenin 발현, 골다공증 관련 위험"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43110153",
+      "pmid": "43110153",
+      "doi": "10.1016/j.neuroscience.2026.11.053",
+      "title": "Ferroptosis in acquired hearing loss: molecular regulation, cell-death crosstalk, and translational opportunities.",
+      "journal": "Neuroscience",
+      "pub_date": "2027-01-09",
+      "authors": "Guo S, Zhang J, Shang D, Zhang H, Yu G",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110153/",
+      "abstract": "Acquired hearing loss involves oxidative, metabolic, and inflammatory injury in distinct auditory cell populations. Ferroptosis, an iron-dependent form of regulated cell death driven by phospholipid peroxidation, may contribute to this injury, but iron accumulation or altered antioxidant markers alone cannot establish ferroptotic execution. This critical narrative review integrates iron handling, membrane lipid remodeling, antioxidant defenses, and interactions with autophagy and other cell-death pathways. Its contribution is an evidence-graded interpretation organized by cochlear cell type, disease context, and injury stage. Direct mechanistic evidence is distinguished from pharmacological support, association, and non-auditory extrapolation. Selected cisplatin and spiral-ganglion-neuron models provide genetic and rescue evidence, whereas noise, aging, middle-ear inflammation, and ischemia require model-specific interpretation. Human studies of antioxidants measure hearing outcomes and do not establish ferroptosis-targeted efficacy. Natural compounds and acupuncture are evaluated according to their actual experimental support. Clinical translation remains premature because target engagement, cochlear delivery, treatment windows, and long-term safety are unresolved.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "후천성 난청에서의 페롭토시스: 분자 조절, 세포사멸 간 상호작용, 그리고 중개의학적 가능성",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Safety",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "safety",
+        "interaction"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "후천성 난청에서 페롭토시스가 어떤 역할을 하며 임상적 전환 가능성이 있는지 평가하고자 했다.",
+        "methods": "달팽이관 세포 유형과 질환 맥락별로 철 대사, 지질 과산화, 항산화 방어, 다른 세포사멸 경로와의 상호작용을 비판적으로 통합한 서술형 문헌고찰이다.",
+        "results": "시스플라틴과 일부 신경절 뉴런 모델에서는 기전적 근거가 있으나, 소음·노화·염증·허혈 및 사람 연구에서는 페롭토시스 표적 치료의 직접적 효능을 확정할 근거가 부족했다.",
+        "clinical_takeaway": "침구/전침을 포함한 개입의 난청 관련 효과를 논의할 때는 페롭토시스 표적성보다 실제 실험 근거와 모델 적합성을 우선 검토해야 한다.",
+        "limitations": "임상 전환에는 표적 관여, 달팽이관 전달, 치료 시점, 장기 안전성이 아직 불확실하다는 한계가 있다.",
+        "pico": {
+          "p": "후천성 난청 환자 또는 동물/세포 모델",
+          "i": "페롭토시스 관련 개입, 자연물, 침구/전침",
+          "c": "명확한 정보 없음",
+          "o": "청력 보존 또는 개선, 페롭토시스 관련 분자 지표"
+        }
+      },
+      "categories": [
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43113445",
+      "pmid": "43113445",
+      "doi": "10.1016/j.clinthera.2026.08.015",
+      "title": "Efficacy of Auricular Acupressure Combined With Auricular Scraping for Insomnia in Patients Undergoing Bronchoscopy.",
+      "journal": "Clinical therapeutics",
+      "pub_date": "2027-01-01",
+      "authors": "Fan Y, Gu H, Liu Q, Wang Y, Su Y, Ding G",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113445/",
+      "abstract": "This study focused on ascertaining the efficacy of auricular acupressure plus auricular scraping in improving insomnia in patients scheduled for bronchoscopy.\nThis study was a single-center, prospective trial. One hundred insomnia patients before bronchoscopy were randomized into a control group (n = 50, conventional treatment and nursing) and a treatment group (n = 50, an additional 30‑minute session of auricular acupressure and auricular scraping 1 day before bronchoscopy) using the random number method. Sleep quality, anxiety, and depression scores were assessed. Traditional Chinese medicine (TCM) syndrome evaluation criteria were applied to determine clinical efficacy. Sleep latency, total sleep time, and symptom scores were recorded. Serum 5‑hydroxytryptamine (5‑HT) and brain‑derived neurotrophic factor (BDNF) levels were measured.\nBoth groups showed reductions in sleep, anxiety, and depression scores after treatment, with greater improvements in the treatment group (P < 0.05). The treatment group exhibited shorter sleep latency, longer sleep time, and lower TCM symptom scores than the control group (P < 0.05). Serum 5‑HT and BDNF levels increased in both groups, with higher post‑treatment levels in the treatment group (P < 0.05). The total effective rate was 92% in the treatment group versus 68% in the control group.\nUnder the conditions of this study, auricular acupressure combined with auricular scraping can improve the sleep status of patients with insomnia before bronchoscopy, regulate the serum levels of 5-HT and BDNF, alleviate anxiety and depression, and improve TCM clinical symptoms. It provides a reference for clinical intervention in insomnia before bronchoscopy. However, its long-term effects still require further verification through multi-center, large-sample studies.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "기관지경 검사 전 불면증 환자에서 이침 지압과 이침 사혈 병용의 유효성",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "RCT",
+      "evidence_level": "높음",
+      "clinical_applicability": "높음",
+      "priority": "필독",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "기관지경 검사 예정 불면증 환자에서 이침 지압과 이침 사혈 병용이 불면증 개선에 유효한지 평가하였다.",
+        "methods": "단일기관 전향적 무작위 대조시험으로, 일반 치료·간호 대조군과 여기에 1일 전 30분간 이침 지압 및 이침 사혈을 추가한 치료군을 비교하였다.",
+        "results": "치료군은 대조군보다 수면, 불안, 우울 점수와 TCM 증상 점수가 더 크게 개선되었고 수면 잠복기와 총 수면시간, 5-HT 및 BDNF가 더 호전되었으며 총 유효율도 더 높았다.",
+        "clinical_takeaway": "이침 지압과 이침 사혈 병용은 기관지경 전 불면 증상 완화의 보조적 근거를 제시하지만, 일반화에는 추가 검증이 필요하다.",
+        "limitations": "단일기관의 소규모 연구이며 장기 효과와 다기관 재현성이 확인되지 않았다.",
+        "pico": {
+          "p": "기관지경 검사를 앞둔 불면증 환자",
+          "i": "이침 지압과 이침 사혈 병용",
+          "c": "일반 치료와 간호",
+          "o": "수면 상태, 불안·우울, TCM 증상 점수, 혈청 5-HT와 BDNF"
+        }
+      },
+      "categories": [
+        "수면/정신",
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43217691",
+      "pmid": "43217691",
+      "doi": "10.1080/00365521.2026.2736873",
+      "title": "Gut microbiota alterations associated with disease severity and prognosis in acute pancreatitis: a prospective cohort study.",
+      "journal": "Scandinavian journal of gastroenterology",
+      "pub_date": "2026-12-20",
+      "authors": "He J, Xie X, Nie J, Zhang F, Huang G",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217691/",
+      "abstract": "To characterize gut microbiota profiles across acute pancreatitis (AP) severity grades and evaluate their prognostic value for adverse clinical outcomes.\nA prospective cohort study enrolled 518 consecutive AP patients at Dongguan Hospital of Traditional Chinese Medicine (January 2023-December 2024). Fecal samples collected within 48 h of admission underwent 16S rRNA gene sequencing. Intestinal barrier markers, short-chain fatty acids (SCFAs), and inflammatory cytokines were assessed. Patients were stratified by the revised Atlanta classification. Multivariate logistic regression and receiver operating characteristic (ROC) analyses, with bootstrap internal validation, evaluated microbiome-based prognostic performance.\nOf 518 patients, 262 (50.6%) had mild AP (MAP), 174 (33.6%) moderately severe AP (MSAP), and 82 (15.8%) severe AP (SAP). Alpha diversity declined significantly with increasing severity (Shannon index: 4.18 vs 3.62 vs 2.95; p < 0.001). SAP patients exhibited marked expansion of Proteobacteria and Escherichia-Shigella alongside depletion of Firmicutes and beneficial genera including Bifidobacterium, Faecalibacterium, and Lactobacillus. Intestinal barrier marker D-lactate increased while fecal butyrate decreased progressively with severity (both p < 0.001). Escherichia-Shigella abundance demonstrated excellent discriminatory performance for SAP (AUC = 0.987), organ failure (AUC = 0.816), and mortality (AUC = 0.827). A combined microbiome model achieved an AUC of 0.844 for mortality prediction.\nGut microbiota dysbiosis - characterized by reduced diversity, opportunistic pathogen expansion, and SCFA-producing bacteria depletion - is significantly associated with AP severity and adverse outcomes. Microbiome-based biomarkers may assist early risk stratification in AP patients, although external validation in independent cohorts is warranted.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "급성 췌장염에서 질병 중증도와 예후와 연관된 장내 미생물군 변화: 전향적 코호트 연구",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Cohort",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "adverse"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "급성 췌장염에서 장내 미생물군 변화가 중증도와 불량 예후를 예측하는지 평가하고자 하였다.",
+        "methods": "입원 48시간 이내 대변을 수집해 16S rRNA 시퀀싱과 장벽 지표, SCFA, 염증성 사이토카인을 측정한 전향적 코호트 연구이다.",
+        "results": "중증도가 높을수록 미생물 다양성은 감소하고 Proteobacteria와 Escherichia-Shigella는 증가했으며, Escherichia-Shigella는 중증 급성 췌장염과 장기부전, 사망 예측에서 높은 변별력을 보였다.",
+        "clinical_takeaway": "급성 췌장염의 장내 미생물 불균형은 중증도와 예후 평가의 잠재적 바이오마커가 될 수 있으나, 임상 적용 전 외부 검증이 필요하다.",
+        "limitations": "단일 기관 코호트이며 외부 검증이 없어 일반화에 주의가 필요하다.",
+        "pico": {
+          "p": "급성 췌장염 환자",
+          "i": "입원 48시간 이내 장내 미생물군 분석",
+          "c": "중증도별 비교 또는 명확한 정보 없음",
+          "o": "중증도, 장기부전, 사망 예측"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43217028",
+      "pmid": "43217028",
+      "doi": "10.1002/smll.77368",
+      "title": "Ginseng Exosome-Capped Gold Nanocluster-siCD47 Complex for Lung Cancer Immunotherapy.",
+      "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+      "pub_date": "2026-12-20",
+      "authors": "Zhang N, Fan M, Zheng W, Zhao X, Zhou Y, Cai S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217028/",
+      "abstract": "Lung cancer is one of the most lethal malignancies, with its progression closely linked to the immune microenvironment, which can hardly be addressed by current clinical therapies. Herein, we develop a nanosystem (GE-GC) composed of a gold nanocluster-siCD47 complex (GC) core and a ginseng exosome (GE) shell for activating lung cancer immunotherapy. Network pharmacology analysis reveals that GE may play key roles in the recruitment and activation of immune cells, as well as the regulation of the tumor microenvironment. Taking advantage of the synergistic immunomodulatory properties against tumors afforded by GE and GC, the constructed nanoplatform markedly elevates the cytotoxic capacity of tumor-associated macrophages (TAMs) toward lung cancer cells. In an orthotopic lung cancer mouse model, GE-GC alone exerts potent immunomodulatory effects and yields up to 96.2% lung tumor suppression in the absence of additional anticancer chemotherapeutics. This strategy circumvents systemic toxic effects induced by anticancer drugs and fulfills the treatment of lung cancer guided by the \"regulatory conditioning\" principle of traditional Chinese medicine.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "인삼 엑소좀 캡핑 금 나노클러스터-siCD47 복합체를 이용한 폐암 면역치료",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "인삼 유래 엑소좀과 siCD47을 결합한 나노시스템이 폐암 면역미세환경을 조절해 항종양 효과를 높일 수 있는지 평가하였다.",
+        "methods": "골드 나노클러스터-siCD47 코어와 인삼 엑소좀 외피로 구성된 나노플랫폼을 구축하고, 네트워크 약리학과 이소성 폐암 마우스 모델에서 면역조절 및 항종양 효과를 평가하였다.",
+        "results": "GE-GC는 종양연관 대식세포의 암세포 살상 능력을 높였고, 추가 항암제 없이 이소성 폐암 마우스에서 최대 96.2%의 종양 억제를 보였다.",
+        "clinical_takeaway": "인삼 유래 성분 기반 나노플랫폼이 폐암 면역미세환경 조절에 활용될 가능성을 시사하지만, 전임상 결과이므로 임상 적용 가능성은 추가 검증이 필요하다.",
+        "limitations": "동물모델과 나노시스템 기반 전임상 연구로, 사람 대상 유효성과 안전성은 명확히 입증되지 않았다.",
+        "pico": {
+          "p": "폐암 및 종양면역미세환경이 관여하는 동물모델",
+          "i": "인삼 엑소좀 외피와 gold nanocluster-siCD47 복합체로 구성된 GE-GC",
+          "c": "명확한 정보 없음",
+          "o": "종양연관 대식세포 활성, 폐종양 억제"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43216744",
+      "pmid": "43216744",
+      "doi": "10.1016/j.ctim.2026.103524",
+      "title": "Staging-Based Traditional Chinese Medicine for Severe Acute Pancreatitis: A Retrospective Cohort Study with Propensity Score Analysis and Exploratory Machine Learning.",
+      "journal": "Complementary therapies in medicine",
+      "pub_date": "2026-12-19",
+      "authors": "Chen Y, Zhu C, Huang Y, Liu M, Yin Z, Shen Z et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216744/",
+      "abstract": "To explore the association between a staging-based traditional Chinese medicine (TCM) strategy and 28-day outcomes in critically ill patients with severe acute pancreatitis (SAP) in a real-world setting.\nThis single-center retrospective cohort study included 236 patients with SAP (median APACHE II score 28) who received guideline-based care with staging-based TCM (n = 159) or guideline-based care without staging-based TCM (control, n = 77). TCM treatment was staged according to intra-abdominal pressure (IAP) and organ failure. Propensity score matching (PSM; 2:1, caliper 0.02) was used to address measured baseline imbalance, and inverse probability of treatment weighting (IPTW) was used as a sensitivity analysis of covariate balance. The primary outcome was 28-day mortality. Secondary outcomes were exploratory, and Benjamini-Hochberg adjusted P values were calculated for the 17 secondary comparisons. Subgroup analyses used logistic regression with interaction terms. A machine learning analysis (ten algorithms; support vector machine [SVM] with SHAP) described associations of baseline and in-hospital variables with mortality.\nAfter PSM (73 TCM vs 49 control), 28-day mortality was 9.6% vs 12.2% (crude odds ratio [OR] 0.76, 95% CI 0.24-2.42; P = 0.64). The TCM group had shorter duration of intra-abdominal hypertension (IAH; P = 0.007) and of respiratory failure (P = 0.047) and a lower incidence of multidrug-resistant bacterial infection (MBI; P = 0.022); these differences did not remain significant after multiplicity adjustment. Local complications, invasive interventions, ICU stay, hospital stay and costs did not differ. In the full cohort (22 deaths), the adjusted OR for mortality was 0.36 (95% CI 0.15-0.88), with no significant treatment-by-subgroup interaction. In the SVM model (test-set AUC 0.956), IAH duration had the largest mean absolute SHAP value.\nIn this small observational cohort, no statistically significant difference in 28-day mortality was detected after PSM. Differences in secondary outcomes were exploratory and did not remain significant after multiplicity adjustment. The machine learning findings describe associations within this cohort and do not establish prediction or causal mechanisms. Prospective multicenter studies are needed.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "중증 급성 췌장염에서 병기 기반 중의학 치료: 성향점수 분석과 탐색적 मशीन러닝을 이용한 후향적 코호트 연구",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Cohort",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "interaction"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "중증 급성 췌장염 환자에서 병기 기반 중의학 치료가 28일 임상결과와 연관되는지 평가하였다.",
+        "methods": "단일기관 후향적 코호트 연구로, 표준치료에 병기 기반 중의학 치료를 병합한 군과 표준치료만 시행한 군을 성향점수매칭과 IPTW로 비교하였다.",
+        "results": "성향점수매칭 후 28일 사망률은 두 군에서 유의한 차이가 없었고, 일부 2차 결과 차이는 다중비교 보정 후 유의성이 소실되었다.",
+        "clinical_takeaway": "이 연구는 병기 기반 중의학 치료의 가능성을 시사하지만, 관찰연구 결과이므로 임상적 유효성은 전향적 다기관 연구로 재확인되어야 한다.",
+        "limitations": "단일기관의 소규모 후향적 관찰연구로 잔여 교란과 다중비교의 영향을 배제할 수 없다.",
+        "pico": {
+          "p": "중증 급성 췌장염 환자",
+          "i": "병기 기반 전통중의학 치료",
+          "c": "병기 기반 중의학 치료 없이 표준 가이드라인 치료",
+          "o": "28일 사망률"
+        }
+      },
+      "categories": [
+        "대사/비만",
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43216626",
+      "pmid": "43216626",
+      "doi": "10.1016/j.jep.2026.122830",
+      "title": "Astragalus polysaccharide alleviates ulcerative colitis via remodeling gut microbiota and TCR repertoire to enhance immune memory in mice.",
+      "journal": "Journal of ethnopharmacology",
+      "pub_date": "2026-12-19",
+      "authors": "Tan Z, Yu K, Tan Y, Lei X, Bao C, Xu S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216626/",
+      "abstract": "Astragali Radix (Huangqi), the dried root of Astragalus mongholicus Bunge, is a widely used traditional Chinese medicine that has been employed for centuries to invigorate vital energy and treat gastrointestinal disorders (ulcerative colitis, UC). Astragalus polysaccharides (APS) are considered its major bioactive constituents. Although previous studies have indicated that APS possess immunomodulatory and gut microbiota-regulating properties, their regulatory effects on the adaptive immune repertoire within the gut-associated lymphoid tissues have recently remained to be further elucidated.\nThis study aims to investigate whether APS alleviate UC by restoring immune homeostasis and modulating the gut microbiota, and to elucidate the potential mechanisms underlying this process.\nUC was induced in mice using 2.5% dextran sulfate sodium (DSS), followed by treatment with different doses of APS. Colonic histopathology, the single-cell landscape of mesenteric lymph nodes (MLNs), T cell receptor (TCR) clonotypic characteristics, and gut microbiota were subsequently analyzed.\nAPS significantly alleviated DSS-induced weight loss, colon shortening, and mucosal barrier disruption. Single-cell RNA sequencing revealed that APS restored immune homeostasis in MLNs by increasing memory B cells (MBCs), regulatory T (Treg) cells, and CD8+ memory T cells, while promoting IgA+ plasma cells (PCs) differentiation and suppressing inflammatory IgG+ PCs, T helper 17 cells, and effector T cells. Pathway enrichment analysis showed that APS may regulate immune cell migration through modulation of sphingolipid metabolism and phospholipase D signaling. Integrated 16S rRNA gene and TCR sequencing revealed associations between APS-induced microbial alterations and TCR repertoire reconstitution. APS enriched short-chain fatty acid (SCFA)-producing bacteria, including Lachnospiraceae NK4A136 group and Anaerotruncus, while reducing Rhodospirillum and Rhodanobacter. Targeted metabolomics further demonstrated increased fecal SCFA levels, particularly butyrate. Moreover, sodium butyrate intervention and fecal microbiota transplantation provided complementary in vivo evidence supporting the contributions of butyrate and gut microbiota to APS-mediated intestinal protection.\nAPS could alleviate the DSS-induced colitis in mice via improving gut microbiota composition, restoring TCR repertoire diversity, and promoting the accumulation of intestinal memory immune cells.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "황기 다당류가 장내 미생물군과 TCR 레퍼토리를 재구성해 마우스 대장염을 완화한다",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "황기 다당류가 DSS 유도 마우스 궤양성 대장염을 장내 미생물과 적응면역 레퍼토리 조절로 완화하는지 평가했다.",
+        "methods": "DSS로 대장염을 유도한 마우스에 황기 다당류를 투여하고, 대장 병리, 단일세포 RNA-seq, TCR 시퀀싱, 16S rRNA 분석과 대사체 분석을 시행한 전임상 연구이다.",
+        "results": "황기 다당류는 체중 감소와 결장 단축, 점막 장벽 손상을 줄였고, SCFA 생성균과 부티르산을 늘리며 MLN의 면역 항상성과 TCR 레퍼토리 재구성을 동반했다.",
+        "clinical_takeaway": "황기 다당류는 장내 미생물과 점막 면역을 함께 조절하는 가능성이 있는 한약 성분이지만, 근거는 마우스 전임상 결과로 해석에 주의가 필요하다.",
+        "limitations": "동물모델 연구이므로 사람 궤양성 대장염에 대한 임상적 유효성과 안전성은 직접 확인되지 않았다.",
+        "pico": {
+          "p": "DSS로 유도된 마우스 대장염",
+          "i": "황기 다당류",
+          "c": "명확한 정보 없음",
+          "o": "대장염 증상, 장 점막 손상, 면역세포 구성, 장내 미생물과 TCR 레퍼토리 변화"
+        }
+      },
+      "categories": [
+        "대사/비만",
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43216119",
+      "pmid": "43216119",
+      "doi": "10.1080/14786419.2026.2776595",
+      "title": "Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease.",
+      "journal": "Natural product research",
+      "pub_date": "2026-12-19",
+      "authors": "Muhammad F, Ren H, Chen Z, Li H",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216119/",
+      "abstract": "Alzheimer's disease (AD), the most common cause of dementia, is a progressive neurodegenerative disorder characterised by extracellular amyloid-β (Aβ1-42) deposition, neurofibrillary tangles, synaptic loss, and cognitive decline. Because AD arises from interconnected pathological processes, single-target therapies have shown limited efficacy, strengthening interest in drug repurposing for multi-target treatment. Traditional Chinese medicine (TCM), with its long history of clinical use, offers herbs, formulations, and natural products well suited to this approach. Using AD pathology as a mechanistic framework, this review examines how TCM-based interventions modulate Aβ1-42 aggregation, tau pathology, oxidative stress, neuroinflammation, cholinergic signalling, synaptic plasticity, and autophagy. We appraise preclinical evidence and model limitations, summarise clinical trials and existing meta-analyses, and discuss translational barriers, including standardisation, bioavailability, and trial quality. Overall, the interplay between tau pathology and Aβ1-42 toxicity emerges as a central target for mechanism-based repurposing of TCM-based interventions in AD.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "알츠하이머병에서 전통중의학의 치료 전략으로서의 재창출",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Safety",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [
+        "toxicity"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "전통중의학 기반 중재가 알츠하이머병의 다중 병태생리를 표적하는 치료 전략이 될 수 있는지 검토하였다.",
+        "methods": "알츠하이머병 병태생리를 기전 틀로 삼아 전임상 근거, 임상시험, 메타분석, 그리고 번역적 한계를 종설한 리뷰이다.",
+        "results": "전통중의학 기반 중재는 Aβ1-42 응집, 타우 병리, 산화 스트레스, 신경염증, 콜린성 신호, 시냅스 가소성, 자가포식에 관여할 가능성이 보고되었다.",
+        "clinical_takeaway": "한약·본초 기반 중재는 다중표적 접근의 후보가 될 수 있지만, 현재 근거는 표준화와 생체이용률, 임상시험 질의 한계로 신중히 해석해야 한다.",
+        "limitations": "전임상 중심 근거가 많고 표준화, 생체이용률, 임상시험 질의 한계로 임상적 확정성은 낮다.",
+        "pico": {
+          "p": "알츠하이머병 환자 및 관련 모델의 전통중의학 기반 중재",
+          "i": "전통중의학 기반 한약, 처방, 천연물",
+          "c": "명확한 정보 없음",
+          "o": "Aβ1-42, 타우 병리, 산화 스트레스, 신경염증, 콜린성 신호, 시냅스 가소성, 자가포식 관련 변화"
+        }
+      },
+      "categories": [
+        "한약/본초"
+      ]
+    },
+    {
+      "id": "pmid-43213826",
+      "pmid": "43213826",
+      "doi": "10.1177/19336586261518030",
+      "title": "In My Experience, The Art of Medical Acupuncture.",
+      "journal": "Medical acupuncture",
+      "pub_date": "2026-12-16",
+      "authors": "Freedman M",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213826/",
+      "abstract": "",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "",
+      "publication_types": [
+        "Editorial"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "missing",
+      "summary": {
+        "question": "",
+        "methods": "",
+        "results": "",
+        "clinical_takeaway": "",
+        "limitations": "",
+        "pico": {
+          "p": "",
+          "i": "",
+          "c": "",
+          "o": ""
+        }
+      },
+      "categories": [
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43217520",
+      "pmid": "43217520",
+      "doi": "10.2147/JPR.S659303",
+      "title": "Evidence Gaps and Limitations in Systematic Reviews of Acupuncture and Acupotomy for Cervicogenic Headache: A Critical Methodological Audit.",
+      "journal": "Journal of pain research",
+      "pub_date": "2026-01-01",
+      "authors": "Zhao FY, Zhang WJ, Lee YX, Xu P, Chen Z, Fu QQ et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217520/",
+      "abstract": "Acupuncture and acupotomy are widely adopted complementary and alternative therapies for cervicogenic headache (CEH). This commentary examined six systematic reviews and meta-analyses (SR/MAs) on acupuncture/acupotomy for CEH, identified through comprehensive searches of seven Chinese/English databases. Although all six SR/MAs revealed potential therapeutic benefits of acupuncture/acupotomy on CEH, their methodological quality, as assessed using the AMSTAR-2 tool, was rated as \"Critically Low\", leaving considerable uncertainty regarding the reliability of the evidence supporting available favorable conclusions. Further analyses identified several recurrent methodological shortcomings across these SR/MAs, including substantial clinical heterogeneity within intervention/comparator arms, inappropriate pooling of outcome data, unclear classification of long-term follow-up periods, insufficient assessment of statistical heterogeneity, of publication bias, and of evidence certainty, as well as inadequate synthesis of safety outcomes. Collectively, these shortcomings compromise the credibility and interpretability of the existing evidence base and limit its usefulness for clinical decision-making. Future SR/MAs should move beyond repeatedly confirming effectiveness and instead prioritize the development of a more rigorous and decision-oriented evidence framework. In addition to assessing the overall effects of acupuncture and acupotomy as broad therapeutic categories, future research should delineate their optimal target populations, treatment combinations, and dosing strategies. Greater methodological rigor is expected to better define the precise role of acupuncture and acupotomy within the integrated management of CEH.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "경추성 두통에서 침과 침도요법 체계적 문헌고찰의 근거 공백과 한계: 비판적 방법론 감사",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Meta-analysis",
+      "evidence_level": "높음",
+      "clinical_applicability": "높음",
+      "priority": "필독",
+      "safety_flags": [
+        "safety"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "경추성 두통에서 침과 침도요법의 체계적 문헌고찰 근거가 얼마나 신뢰할 수 있는지 평가하였다.",
+        "methods": "중국어·영어 7개 데이터베이스에서 확인한 6편의 체계적 문헌고찰/메타분석을 AMSTAR-2로 비판적으로 평가한 논평 연구이다.",
+        "results": "모든 문헌고찰에서 침과 침도요법의 잠재적 이점이 보고되었지만, 방법론 질이 모두 ‘매우 낮음’으로 평가되어 결론의 신뢰성이 불확실하였다.",
+        "clinical_takeaway": "경추성 두통에 대한 침·침도요법의 유망한 결과가 있어도, 현재 메타분석 근거는 방법론적 한계가 커서 임상 해석에 주의가 필요하다.",
+        "limitations": "포함된 문헌고찰들에 임상적 이질성, 부적절한 자료 통합, 추적 기간 분류 불명확, 편향 평가 부족, 안전성 합성 미흡 등의 한계가 반복되었다.",
+        "pico": {
+          "p": "경추성 두통 환자.",
+          "i": "침 치료와 침도요법.",
+          "c": "기타 비교군 또는 대조군, 명확한 정보 없음.",
+          "o": "통증 및 관련 임상 결과와 안전성."
+        }
+      },
+      "categories": [
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43217486",
+      "pmid": "43217486",
+      "doi": "10.2147/JPR.S679490",
+      "title": "Transcriptomic Analysis of Acupuncture in a Nitroglycerin-Induced Migraine-Like Rat Model [Letter].",
+      "journal": "Journal of pain research",
+      "pub_date": "2026-01-01",
+      "authors": "Qian S, Dong Y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217486/",
+      "abstract": "",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "",
+      "publication_types": [
+        "Letter"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "missing",
+      "summary": {
+        "question": "",
+        "methods": "",
+        "results": "",
+        "clinical_takeaway": "",
+        "limitations": "",
+        "pico": {
+          "p": "",
+          "i": "",
+          "c": "",
+          "o": ""
+        }
+      },
+      "categories": [
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43217484",
+      "pmid": "43217484",
+      "doi": "10.2147/JPR.S657403",
+      "title": "Acupoint Stimulation versus Sham Control for Cancer-Related Pain: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "journal": "Journal of pain research",
+      "pub_date": "2026-01-01",
+      "authors": "Shen Q, Lu C, Wang X, Hu X, Zhan Z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217484/",
+      "abstract": "To evaluate the specific effect of acupoint stimulation beyond placebo on cancer-related pain and to explore potential influencing factors.\nWe systematically searched eight databases up to July 2026 for randomized controlled trials (RCTs) comparing real acupoint stimulation with sham control in patients with cancer-related pain. The primary outcome was pain intensity, assessed using the standardized mean difference (MD) with 95% confidence intervals (CIs). Subgroup analyses were performed to explore potential effect modifiers, specifically pain type, intervention modality, and treatment frequency. Sensitivity analyses were also conducted to assess robustness.\nNine RCTs involving 726 participants were included. The meta-analysis showed a statistically significant analgesic effect of acupoint stimulation beyond placebo (MD = -0.86, 95% CI -1.31 to -0.40, P = 0.0002), with substantial heterogeneity (I2= 81%). Importantly, subgroup analyses identified intervention modality and treatment frequency as significant effect modifiers. Among pain types, significant pain reduction was observed in patients with chronic pain (CP: MD = -0.89, P = 0.02) and aromatase inhibitor-induced arthralgia (AIA: MD = -0.92, P=0.006). Regarding intervention modality, manual acupuncture (MA) demonstrated a robust effect (MD = -1.26, P < 0.00001) and was significantly superior to electroacupuncture (EA) (between-subgroup difference: P = 0.003). For treatment frequency, courses exceeding 12 sessions were associated with the greatest benefit (MD = -0.78, P = 0.0005; between-subgroup difference: P = 0.002).\nAcupoint stimulation produced an analgesic effect exceeding that of sham control in cancer-related pain. Subgroup analyses suggested potential differences by pain type, intervention modality, and treatment frequency; however, these findings are exploratory and limited by the small number of included trials. Future research with more rigorous designs is warranted to confirm whether these apparent associations are reproducible.\nCRD420251089302.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "암 관련 통증에 대한 경혈 자극과 가짜 대조군 비교: 무작위대조시험의 체계적 문헌고찰 및 메타분석",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Meta-analysis",
+      "evidence_level": "높음",
+      "clinical_applicability": "높음",
+      "priority": "필독",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "경혈 자극이 암 관련 통증에서 위약을 넘어서는 진통 효과가 있는지 평가하였다.",
+        "methods": "무작위대조시험 9편을 포함한 체계적 문헌고찰 및 메타분석으로, 실제 경혈 자극과 sham 대조를 비교하였다.",
+        "results": "경혈 자극은 sham 대조보다 통증을 유의하게 감소시켰으나 이질성이 컸고, 시술 방식과 치료 횟수에 따라 효과 차이가 관찰되었다.",
+        "clinical_takeaway": "암 관련 통증에서 경혈 자극의 잠재적 진통 효과가 시사되지만, 소규모 연구와 탐색적 하위분석 결과이므로 해석에 주의가 필요하다.",
+        "limitations": "포함 연구 수가 적고 이질성이 높아 하위분석 결과의 재현성과 일반화에 제한이 있다.",
+        "pico": {
+          "p": "암 관련 통증 환자",
+          "i": "실제 경혈 자극",
+          "c": "sham 대조",
+          "o": "통증 강도"
+        }
+      },
+      "categories": [
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43217464",
+      "pmid": "43217464",
+      "doi": "10.2147/JPR.S654304",
+      "title": "Wrist-Ankle Acupuncture for Different Postoperative Pain Phenotypes After Mixed Hemorrhoidectomy: A Prospective Cohort Study.",
+      "journal": "Journal of pain research",
+      "pub_date": "2026-01-01",
+      "authors": "Wang X, Ye Y, Lan F, Weng Y, Yu J, Yu R et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217464/",
+      "abstract": "To observe changes in pain scores following wrist-ankle acupuncture (WAA) in patients with different pre-existing pain phenotypes after mixed hemorrhoidectomy.\nThis prospective, non-randomised observational cohort study enrolled 60 patients undergoing hemorrhoidectomy, all with a resting Visual Analogue Scale (VAS) score ≥ 4. Patients were classified by their pre-existing pain phenotype into Group A (anal sphincter spasm, n = 30) and Group B (acute inflammatory/traumatic pain, n = 30); no randomisation or control group was used. Prespecified primary outcomes were changes in VAS scores at 5 and 30 minutes after needling and on postoperative days 1-3, all of which were prespecified before analysis. Secondary outcomes were the total frequency of rescue analgesic use and nighttime awakenings on night 0 and nights 1-2. Group, time, and interaction effects were assessed using generalised estimating equations (GEE).\nGroup A patients experienced significantly greater reductions in VAS scores compared to Group B at both 5 minutes (median Δ: 2 vs 1 point, P < 0.001) and 30 minutes (median Δ: 3 vs 2 points, P < 0.001).Repeated-measures analysis confirmed that Group A had significantly better immediate and early pain relief (at 5 minutes, 30 minutes, and postoperative days 1-3), as well as fewer nocturnal awakenings during the first two postoperative nights, compared to Group B (all P < 0.001). By postoperative day 3 and Night 2, the differences in VAS scores and nocturnal awakenings were no longer significant (both P > 0.05).\nIn this study, WAA-associated pain reduction varied by pre-existing pain phenotype, with a faster decrease in patients with anal sphincter spasm pain. However, the non-randomised, uncontrolled design precludes attributing the between-group differences to either pain phenotype or WAA efficacy. Randomised or controlled studies are needed to confirm these findings.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "혼합 치핵절제술 후 서로 다른 수술 후 통증 표현형에 대한 수지-발목 침의 효과: 전향적 코호트 연구",
+      "publication_types": [
+        "Case Reports",
+        "Clinical Trial",
+        "Journal Article"
+      ],
+      "evidence_type": "RCT",
+      "evidence_level": "높음",
+      "clinical_applicability": "높음",
+      "priority": "필독",
+      "safety_flags": [
+        "interaction"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "혼합 치핵절제술 후 수지-발목 침의 진통 효과가 기존 통증 표현형에 따라 다른지 평가하였다.",
+        "methods": "수술 전 안정 시 VAS 4점 이상인 환자를 대상으로 한 전향적 비무작위 관찰 코호트 연구로, 항문괄약근 경련군과 급성 염증/외상성 통증군의 통증 변화를 비교하였다.",
+        "results": "항문괄약근 경련군에서 시술 후 초기와 조기 수술 후 통증 감소가 더 컸으나, 3일째에는 차이가 사라졌다.",
+        "clinical_takeaway": "수지-발목 침의 통증 반응은 환자의 기존 통증 양상에 따라 다를 수 있으나, 비무작위·무대조 설계이므로 효과 해석에는 주의가 필요하다.",
+        "limitations": "무작위배정과 대조군이 없는 관찰 연구라서 통증 표현형과 침 치료 효과를 분리해 해석하기 어렵다.",
+        "pico": {
+          "p": "혼합 치핵절제술을 받은 안정 시 VAS 4점 이상 환자",
+          "i": "수지-발목 침",
+          "c": "명확한 정보 없음",
+          "o": "VAS 변화, 구제 진통제 사용, 야간 각성"
+        }
+      },
+      "categories": [
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43214815",
+      "pmid": "43214815",
+      "doi": "10.2147/JPR.S653660",
+      "title": "Auricular Acupressure for Preventing Postoperative Patient-Controlled Analgesia-Related Nausea and Vomiting: A Scoping Review of Intervention Protocols, Outcome Measures, and Research Gaps.",
+      "journal": "Journal of pain research",
+      "pub_date": "2026-01-01",
+      "authors": "Qu L, Li X, Zhao W, Li J, Zhao J, Xu S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214815/",
+      "abstract": "To map the landscape of auricular acupressure for preventing postoperative patient-controlled analgesia (PCA)-related nausea and vomiting (PONV), including protocols, outcome measures, and research gaps.\nThis review followed the Joanna Briggs Institute (JBI) methodology for scoping reviews and the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR). Nine databases (CNKI, Wanfang, VIP, SinoMed, PubMed, Embase, Web of Science, CINAHL, and the Cochrane Library) were searched from January 2010 to 30 April 2026. Eligible studies evaluated auricular acupressure for PONV prevention in adults receiving PCA. Two reviewers independently screened all 118 de-duplicated records at title and abstract (Cohen's kappa = 0.80, 95% CI 0.68-0.93).\nTwenty-nine studies were included: 25 randomized controlled trials and four quasi-experimental studies (one dissertation of each design). Most addressed gynaecological, orthopaedic, or general surgery. Interventions fell into five categories: auricular acupressure alone; with moxibustion; with acupoint application, pressing, or injection; with hot compress; and with electrical stimulation. Three to ten points were used per protocol. Shenmen (25 of 29), Stomach (22), Subcortex (19), and Sympathetic (17) were the most frequent, and all four were used together in eight. Outcomes were PONV incidence, severity grading, visual analogue and gastrointestinal scores; acupoint selection, pressing parameters, timing, and compliance reporting varied. Twenty-six of the 29 studies reported favourable results, a further one only when auricular acupressure was combined with another therapy, and two reported no difference; all were conducted in China.\nAuricular acupressure protocols for PCA-related PONV are diverse and non-standardized, outcome reporting is inconsistent, and the value of combined interventions is unclear. Because studies are small, single-country, and heterogeneous, the evidence does not permit conclusions about clinical effectiveness. Future work should establish an operational consensus and core outcome set, and conduct large-sample, multicentre, sham-controlled trials.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "수술 후 환자조절진통(PCA) 관련 오심·구토 예방을 위한 이침 지압: 중재 프로토콜, 결과지표, 연구 공백에 대한 범위 문헌고찰",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Meta-analysis",
+      "evidence_level": "높음",
+      "clinical_applicability": "낮음",
+      "priority": "보류",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "PCA를 받는 성인에서 수술 후 오심·구토 예방에 이침 지압이 어떻게 적용되고 어떤 연구 공백이 있는가?",
+        "methods": "2010년부터 2026년 4월까지 9개 데이터베이스를 검색한 JBI·PRISMA-ScR 기반의 범위 문헌고찰이다.",
+        "results": "포함된 29편은 프로토콜과 결과보고가 매우 이질적이었고, 대부분 유리한 결과를 보고했지만 임상적 효과에 대한 결론은 내릴 수 없었다.",
+        "clinical_takeaway": "이침 지압은 PCA 관련 오심·구토에서 유망해 보이지만, 현재 근거는 비표준화·이질성 때문에 임상적 효과를 확정하기 어렵다.",
+        "limitations": "대부분 중국의 소규모 단일국가 연구로 구성되어 있어 일반화 가능성과 효과 추론에 한계가 있다.",
+        "pico": {
+          "p": "PCA를 받는 성인 수술 환자",
+          "i": "이침 지압",
+          "c": "명확한 정보 없음",
+          "o": "수술 후 오심·구토의 발생, 중증도, 관련 점수"
+        }
+      },
+      "categories": [
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43213932",
+      "pmid": "43213932",
+      "doi": "10.3389/fnagi.2026.1972079",
+      "title": "Acupuncture for non-motor symptoms in Parkinson's disease: an overview of systematic reviews.",
+      "journal": "Frontiers in aging neuroscience",
+      "pub_date": "2026-01-01",
+      "authors": "Wang ZF, Zhou ZG, Xiong J, Liu ZC, Du YQ",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213932/",
+      "abstract": "Non-motor symptoms (NMS) are prevalent and debilitating in Parkinson's disease (PD), yet their management remains challenging. Numerous systematic reviews (SRs) have evaluated acupuncture-related interventions used alone or as add-on therapy for PD-NMS, but the credibility of the available evidence remains unclear. This overview aims to critically appraise and synthesize evidence from SRs of acupuncture-related interventions for PD-NMS.\nWe searched eight databases from inception to February 1, 2026, for SRs on acupuncture-related interventions for six defined PD-NMS domains. Two reviewers independently screened records and extracted data. Methodological quality, risk of bias, reporting completeness, and evidence certainty were assessed using A Measurement Tool to Assess Systematic Reviews 2 (AMSTAR 2), Risk of Bias in Systematic Reviews (ROBIS), Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 (PRISMA 2020), and Grading of Recommendations Assessment, Development and Evaluation (GRADE), respectively. We quantified primary study overlap using Graphical Representation of Overlap for OVErviews (GROOVE), assessed the risk of bias of frequently included primary studies, and synthesized findings narratively by NMS domain, intervention modality, and comparator type.\nTwenty-three SRs were included. AMSTAR 2 rated 7 as low and 16 as very low in methodological confidence, while ROBIS judged all 23 at high overall risk of bias. PRISMA 2020 reporting ratings were high for 6 SRs, moderate for 12, and low for 5. Of 92 overall pooled estimates, 82 (89.1%) had low or very low GRADE certainty; the same was true of 25 of 27 modality- or comparator-specific subgroup estimates. The corrected covered area was 6.09%, indicating moderate primary-study overlap, and seven of eight frequently included primary studies had high overall risk of bias. Favorable findings were most consistent for sleep disorders, dysphagia, and cognitive impairment, although differences in interventions and comparators limit their interpretation. Seven SRs provided no extractable adverse-event information.\nAcupuncture-related interventions may offer potential benefits for certain PD-NMS, particularly sleep disorders, dysphagia, and cognitive impairment. However, the limited quality of the supporting evidence and incomplete safety reporting preclude firm clinical recommendations. More rigorous primary trials and SRs are needed to establish their effectiveness and safety.\nhttps://www.crd.york.ac.uk/PROSPERO/, Identifier CRD420261290476.",
+      "first_seen": "2026-12-20 22:27:50 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
+      "title_ko": "파킨슨병 비운동 증상에 대한 침 치료: 체계적 문헌고찰의 개요",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_type": "Meta-analysis",
+      "evidence_level": "높음",
+      "clinical_applicability": "높음",
+      "priority": "필독",
+      "safety_flags": [
+        "adverse",
+        "safety"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "침 관련 중재가 파킨슨병 비운동 증상에 도움이 되는지와 근거의 신뢰도가 어떤지 평가하고자 했다.",
+        "methods": "6개 비운동 증상 영역에 대한 침 관련 중재의 체계적 문헌고찰들을 대상으로 한 개요 연구로, 문헌의 방법론적 질, 비뚤림 위험, 보고 충실도, 근거 확실성을 평가했다.",
+        "results": "침 관련 중재는 수면장애, 연하장애, 인지장애에서 잠재적 이득이 시사되었으나, 대부분의 근거 확실도가 낮거나 매우 낮아 해석에 주의가 필요했다.",
+        "clinical_takeaway": "파킨슨병 일부 비운동 증상에서 침 치료의 가능성은 있으나, 근거의 질과 안전성 보고가 불충분해 임상적 권고로 연결하기에는 아직 이르다.",
+        "limitations": "포함된 체계적 문헌고찰들의 비뚤림 위험과 낮은 근거 확실성, 그리고 부작용 정보의 불완전성이 주요 제한점이다.",
+        "pico": {
+          "p": "파킨슨병 환자의 비운동 증상",
+          "i": "침 관련 중재",
+          "c": "명확한 정보 없음",
+          "o": "수면장애, 연하장애, 인지장애 등 비운동 증상과 안전성"
+        }
+      },
+      "categories": [
+        "수면/정신",
+        "침구/전침"
+      ]
+    },
     {
       "id": "pmid-43212779",
       "pmid": "43212779",
@@ -14,7 +665,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43212779/",
       "abstract": "Acute low back pain (ALBP) is a prevalent condition that significantly compromises patients' quality of life due to functional impairment. This study aimed to evaluate the analgesic efficacy of transcutaneous electrical nerve stimulation based on Wrist-Ankle Acupuncture theory (TENS-WAA) in a capsaicin-induced ALBP model and to compare the modulation characteristics of cortical hemodynamics and functional connectivity (FC) between ipsilateral and contralateral stimulation.\nForty-five healthy adult male participants were enrolled. The electrical stimulation group (n = 30) underwent a randomized crossover design, with each participant completing two experimental sessions (ipsilateral and contralateral stimulation in a randomized order, with a washout period of ≥ 7 days). The control group (placebo, n = 15) completed one session. Functional near-infrared spectroscopy (fNIRS) was employed to record pain-related cortical oxyhemoglobin (HbO) dynamics and FC. Pain intensity was assessed using the Visual Analogue Scale (VAS).\nThe capsaicin-heat model effectively induced alterations in cortical network connectivity patterns. Compared to placebo, TENS-WAA reduced mean and integral HbO in multiple key regions of interest (ROIs) at 10 min post-intervention (p < 0.05). Subjective pain scores decreased significantly over time during the intervention. Both ipsilateral and contralateral stimulation yielded significantly lower pain scores than placebo at 20 minutes post-intervention (p < 0.01). Exploratory connectivity analysis indicated an overall trend of decreased connection strength associated with TENS-WAA.\nTENS-WAA alleviated capsaicin/heat-induced ALBP, accompanied by modulation of blood-oxygenation characteristics in the prefrontal-motor network. FC showed an intragroup decreasing trend, but no significant between-group difference was observed; therefore, it was considered an exploratory observation only. Both ipsilateral and contralateral stimulation show analgesic potential, with no significant difference between them. The observed differences in spatial patterns were exploratory only and require validation in larger studies.",
       "first_seen": "2026-12-19 22:13:07 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "캡사이신/열 유발 급성 요통에서 손목-발목침 이론 기반 경피신경전기자극의 완화 효과: 자기 교차 대조시험",
       "publication_types": [
         "Journal Article"
@@ -54,7 +705,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43211855/",
       "abstract": "Xin-Ke-Shu (XKS), a standardized Chinese medicine formula, is widely prescribed for coronary heart disease, angina pectoris, and myocardial infarction (MI). Despite its well established clinical efficacy, the specific constituents mediating these effects remain systematically undefined, reflecting a persistent disconnect between in vitro chemical detectability and in vivo pharmacological relevance.\nTo establish an integrated, evidence-chain based multimodal framework and to apply it to XKS as a proof-of-concept for identifying hypoxia-inducible factor 1-alpha (HIF-1α)-targeted functional constituents in complex traditional Chinese medicine (TCM) formulas.\nUPLC-Q-TOF/MS was employed to characterize the global chemical space of XKS; network pharmacology was used to prioritize candidates and converged on a core target; a validated UPLC-MS/MS method was applied to quantify 33 candidates across 12 production batches; plasma, bile, and urine from XKS dosed rats were profiled to establish in vivo exposure and metabolism; surface plasmon resonance (SPR) was used to directly measure binding of candidates to the core target; and molecular docking was performed to resolve binding modes. Functional constituents were defined by intersecting four evidence layers, including target relevance, formulation abundance, systemic exposure, and direct binding affinity.\nA total of 207 constituents were characterized. Among them, 33 candidate functional constituents were prioritized via network pharmacology, with HIF-1α predicted as the core target. Quantification analysis revealed distinct formulation abundances of these candidates across batches. Following oral administration of XKS in rats, systematic profiling detected 25 prototype compounds/22 metabolites in plasma, 9/7 in bile, and 18/12 in urine, verifying the in vivo exposure and metabolic disposition of these constituents. SPR assays further confirmed the direct binding of nine candidates to HIF-1α, with salvianolic acid A showing the strongest binding affinity (KD = 16.6 μM). By intersecting relatively high quantitative abundance, detectable in vivo exposure and target-binding affinity, seven functional constituents were ultimately identified: salvianolic acid B, salvianolic acid A, daidzein, danshensu, ginsenoside Rb1, ginsenoside Rd, and 3'-hydroxypuerarin. These constituents are proposed to underpin the pharmacological effects of XKS via regulation of HIF-1α-related pathways, supporting the validity of this multimodal screening workflow.\nBy requiring candidates to simultaneously satisfy chemical abundance, systemic exposure, and direct target engagement, this framework bridges the gap between in silico prediction and pharmacological reality. The seven HIF-1α-associated constituents provide a rational material basis for XKS and candidate quality markers reflective of activity rather than content alone. Moreover, this multimodal pipeline provides a generalizable and evidence-driven pipeline for dissecting bioactive constituents from complex traditional herbal medicine prescriptions.",
       "first_seen": "2026-12-19 22:13:07 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "전사체·분자결합 다중 분석과 표면 플라스몬 공명을 통합한 전통 중국 처방의 기능성 성분 정밀 선별: Xin-Ke-Shu 사례",
       "publication_types": [
         "Journal Article"
@@ -93,7 +744,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43211853/",
       "abstract": "East Asian herbal medicine (EAHM) is widely used for knee osteoarthritis (KOA), but its polyherbal complexity and use in personalized combination therapies hinder conventional evidence synthesis. This gap impedes the translation of ethnopharmacological knowledge into evidence-based clinical applications and complicates the generation of data-driven hypotheses for drug discovery.\nWe employed a dual-analytical framework to quantify the therapeutic contribution of EAHM within complex regimens and to decode the prescriptive logic of its polyherbal formulations.\nWe synthesized 351 randomized controlled trials (34,262 participants) from 11 databases that compared oral EAHM with other treatments for KOA. A component network meta-analysis (CNMA) evaluated the comparative efficacy and safety of EAHM, and an integrated data-mining framework, combining frequent pattern mining and influence diffusion modeling, identified the core herbs within the prescription dataset.\nThe CNMA supported that EAHM as a therapeutic component improves pain and function with a favorable safety profile. Efficacy outcomes showed consistent evidence of non-additivity, suggesting potential interaction or synergistic effects between EAHM and co-interventions that warrant confirmation in appropriately designed studies, whereas the additivity assumption was not statistically rejected for safety. We judged the overall certainty of evidence as low to very low, primarily from a high risk of bias in the included trials. The influence diffusion modeling identified eight root herbs and three hub herbs that form the structural backbone of EAHM prescriptions for KOA.\nThis synthesis suggests that EAHM may offer consistent clinical utility and a favorable safety profile for managing KOA symptoms. Our dual-analytical framework decodes the prescriptive logic of EAHM and generates data-driven hypotheses based on eleven core herbs for the discovery of candidate disease-modifying osteoarthritis drugs. These derived hypotheses warrant subsequent high-quality clinical trials, prioritizing rigorous design over quantitative expansion of studies.",
       "first_seen": "2026-12-19 22:13:07 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "무릎 골관절염에서 동아시아 한약의 치료 기여와 처방 논리: 351개 무작위 대조시험의 구성요소 네트워크 메타분석과 영향 확산 모델링",
       "publication_types": [
         "Journal Article",
@@ -177,7 +828,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210639/",
       "abstract": "Informal and complementary health practices are increasingly disseminated through social media, where patients encounter treatment narratives, testimonials, images, and advice outside formal clinical settings. Such communication may make informal care appear accessible and meaningful, but it may also shape patient trust in ways that raise safety, privacy, and governance issues. This study examined how a WeChat-based informal acupuncture case in southwest China constructed credibility and the potential risks this communication may create for patients and digital health governance. We conducted a qualitative longitudinal netnographic case study of a semiprivate, WeChat-based, informal acupuncture community, drawing on platform materials posted from September 2025 to March 2026. The data included 143 WeChat Moments posts, close reading of 34 high-frequency posting days, supplementary treatment-related group-chat exchanges, and contextual interview excerpts from 9 patients and 6 practitioners. Thematic coding examined culturally familiar health explanations, image-related treatment narratives, patient feedback, relational self-presentation, and safety-related meanings. A random subset of 23 posts, representing approximately 16% of the dataset, was independently double-coded by 2 authors, yielding a pre-consensus agreement of 91% for primary-level codes and 87% for secondary-level codes. Three credibility-building processes were identified. First, symptoms and self-care advice were framed using solar terms, meridian language, and traditional Chinese medical explanations. Second, case narratives, image captions, and feedback screenshots produced a textually mediated form of clinical visibility, making therapeutic change appear concrete, although diagnoses and outcomes were not clinically verified. Third, maternal and everyday self-presentation created familiarity and moral personhood. Patient feedback appeared in 12 Moments posts (8.4%) and 14 group chat instances. Interviews suggested that trust was also shaped by family referral, dissatisfaction with aspects of formal care, affordability, and perceived practitioner restraint. In this case, cultural explanations, visible treatment narratives, and relational communication may have contributed to credibility beyond formal credentials. These mechanisms may support patient engagement but also create potential risks of unrealistic expectations, delayed diagnosis, privacy exposure, and confusion between testimonials and clinical evidence. Governance should combine provider status transparency, privacy protection, testimonial disclaimers, red-flag referral guidance, and a clearer separation between care and commercial promotion.",
       "first_seen": "2026-12-19 22:13:07 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "위챗 기반 비공식 침 치료에서 신뢰, 안전 위험, 거버넌스: 중국 남서부의 질적 넷노그래피 연구",
       "publication_types": [
         "Journal Article"
@@ -257,7 +908,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210599/",
       "abstract": "Progressive supranuclear palsy (PSP) is a sporadic tau-related neurodegenerative disorder predominantly affecting middle-aged and elderly individuals. Classic PSP presents with supranuclear ophthalmoplegia, postural instability, and axial dystonia, yet early symptoms are often nonspecific and heterogeneous, easily resulting in diagnostic delay and misdiagnosis, particularly for atypical phenotypes. This case report highlights the diagnostic value of multimodal biomarkers for early-stage atypical PSP.\nA 66-year-old woman with a 5-year history of unsteady gait and a 3-year history of progressive dysarthria. She initially had a \"walking on cotton\" sensation and recent-memory decline, followed by gradual worsening of dysarthria, reduced manual dexterity, occasional falls, right-hand action tremor, persistent low mood, anxiety, and sleep disturbances.\nSerial brain magnetic resonance imaging (MRI), dopamine transporter positron emission tomography, tau-PET, and cerebrospinal fluid (CSF) biomarker tests were performed. Isolated elevation of CSF phosphorylated tau with normal β-amyloid was observed in the early phase. Subsequent tau-PET showed a distribution suggestive of 4R-tau pathology in the striatum, thalamus, midbrain, and pons. These multimodal imaging and CSF findings provided supportive evidence, combined with the patient's longitudinal clinical progression and dynamic imaging changes, facilitating the clinical diagnosis of progressive supranuclear palsy-Richardson syndrome, with a Progressive Supranuclear Palsy Rating Scale score of 25/100.\nShe initially received symptomatic therapy for suspected cerebellar ataxia and mild cognitive impairment, including tandospirone, citicoline sodium, donepezil, memantine, traditional Chinese medicine, and acupuncture. After a definite progressive supranuclear palsy-Richardson syndrome diagnosis, medications were switched to zopiclone, paroxetine, levodopa/benserazide, vitamin B6, and amantadine.\nThe initial therapeutic regimen yielded limited clinical improvement. After treatment adjustment, the patient's neurological function and daily performance remained relatively stable during follow-up. Follow-up MRI demonstrated progressive midbrain atrophy and a declining midbrain-to-pons ratio.\nAtypical PSP with isolated early gait disturbance and cognitive impairment is prone to misdiagnosis. Multimodal assessments including serial MRI, tau-PET, dopamine transporter positron emission tomography, and CSF biomarkers can support early identification of atypical PSP and reduce misdiagnosis risk before classic clinical features emerge, while these biomarkers only provide valuable supportive evidence rather than conclusive diagnostic proof.",
       "first_seen": "2026-12-19 22:13:07 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "조기 보행 장애를 보인 진행성 핵상성 마비 증례 보고",
       "publication_types": [
         "Journal Article",
@@ -299,7 +950,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210595/",
       "abstract": "Ba Liao acupoints (Shang Liao-Xia Liao) at the sacral foramina are widely used for lumbar pain, pelvic disorders, and urinary dysfunction. Their anatomical basis and mechanisms remain to be clarified.\nA narrative review of PubMed, Web of Science, China National Knowledge Infrastructure, and Google Scholar was conducted to identify anatomical, neurophysiological, clinical, electroacupuncture, and safety literature relevant to Shang Liao-Xia Liao. Representative sources were selected according to their direct relevance to the review questions and the strength of the available evidence.\nSuperficial approaches primarily engage the soft tissues overlying the posterior sacral foramina and may be relevant to musculoskeletal pain. Deeper insertion brings the needle closer to sacral spinal nerves and their rami; proposed effects on pelvic autonomic pathways are anatomically plausible but have not been established as direct needle-nerve stimulation. Clinical literature most commonly concerns urinary dysfunction, constipation and anorectal disorders, dysmenorrhea and pelvic pain, and lumbosacral pain. Electroacupuncture may provide additional neuromodulatory input, although stimulation parameters and safety require careful standardization.\nBa Liao stimulation is most commonly applied to lumbosacral pain and pelvic disorders involving urinary, bowel, reproductive, and pelvic-floor function. Its clinical interpretation should be based on precise regional anatomy and a clear distinction between somatic sacral nerves and pelvic autonomic pathways. Current evidence supports potential clinical usefulness in selected conditions, but mechanistic claims: particularly those involving direct autonomic or systemic effects: should be interpreted cautiously.",
       "first_seen": "2026-12-19 22:13:07 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "바랴오혈 자극의 해부학적 근거와 임상적 의미: 서술적 고찰",
       "publication_types": [
         "Journal Article",
@@ -343,7 +994,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210590/",
       "abstract": "This study aimed to explicitly assess the prevalence of awareness and actual utilization of 3 core Traditional Chinese Medicine (TCM) external therapies (acupuncture, moxibustion, acupoint plaster) among patients with chronic cough and determine independent factors associated with nonuse of these interventions in real-world clinical practice. A total of 1532 patients with chronic cough were consecutively enrolled from January 2022 to December 2024 at the Department of Traditional Chinese Medicine, Affiliated Hospital of North Sichuan Medical College, and Nanchong Traditional Chinese Medicine Hospital. Data on sociodemographic characteristics, awareness of TCM external therapies, Cough Evaluation Test (CET) scores, and treatment utilization were collected. Multivariate logistic regression was conducted to identify factors independently associated with nonuse of TCM external therapies. Multivariate logistic regression demonstrated that nonuse of TCM external therapies was independently associated with rural residence (adjusted odds ratio [aOR] = 1.78, 95% confidence interval [CI]: 1.23-2.67, P = .039), age < 65 years (aOR = 1.73, 95% CI: 1.12-2.93, P = .044), primary education or below (aOR = 2.25, 95% CI: 1.22-3.56, P = .013), and CET score < 15 points (aOR = 2.02, 95% CI: 1.17-3.02, P = .027). Smoking status showed no significant independent association with nonuse. In conclusion, the external TCM therapies among patients with chronic cough are severely underutilized, and nonuse of these therapies is associated with residential location, age, educational level and cough severity.",
       "first_seen": "2026-12-19 22:13:07 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "만성 기침 환자에서 침, 뜸, 경혈 외용요법의 인지도와 이용 현황 및 관련 요인: 실제 진료 환경의 단면 연구",
       "publication_types": [
         "Journal Article"
@@ -383,7 +1034,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210587/",
       "abstract": "Acupuncture, a typical Chinese medicine technique, is a treatment option for various conditions, involving the placement of small needles into certain acupoints as a form of therapy. It is considered to be generally safe and clinically efficacious, with few adverse reactions. Countries like the US, South Korea, England, Germany, and Japan have shown a growing interest in acupuncture, leading to a substantial rise in related research studies, with China often considered the leading source of acupuncture research due to its origins in traditional Chinese medicine. However, few comprehensive summaries and rounded reviews are available, and relevant studies are scattered and fragmented. Thus, in this study, data were retrieved and analyzed from published literature to investigate hotspots and frontiers as a means to determine the progress made in this field.\nWe searched and retrieved acupuncture-related literature from the Web of Science Core Collection database. CiteSpace, Microsoft Excel, and VOSviewer were utilized in this study to visually analyze annual publishing trends, publishing countries/regions, institutions, as well as authors, journals, keywords, and references in the field.\nThe papers included were 10,043 in total. Published papers in this field increased annually, particularly in 2022. South Korea, the USA, and China are frontrunners. Most publications were from Beijing University of Chinese Medicine. Medicine, this journal published the most papers. The most prolific author is Lee Myeong Soo. Keywords with the highest frequency were randomized controlled trial, electroacupuncture, systematic review, pain, management, stimulation, and quality of life. Eight clusters and 28 burst keywords were generated.\nTo date, the research focus in this field has primarily focused on 3 aspects: investigation of target diseases and therapeutic effects, mechanism of action and pathway target research, and different acupuncture methods and evaluation indexes. Moreover, research on microscopization, normalization, standardization, and objectification of acupuncture has also been developing.",
       "first_seen": "2026-12-19 22:13:07 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "1996년부터 2024년까지 침술 연구의 현황과 핵심 주제에 대한 시각적 분석: 서지계량학적 고찰",
       "publication_types": [
         "Journal Article",
@@ -467,7 +1118,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43153901/",
       "abstract": "Ulcerative colitis (UC) is a chronic inflammatory disorder characterized by dysregulated intestinal immunity and gut microbiota dysbiosis. Microbiota-derived secondary bile acids (SBAs) have emerged as important mediators of host-microbiota interactions. We previously identified SBA metabolite 12-ketolithocholic acid (12-KLCA) as a potential anti-inflammatory mediator in UC; however, its immunological mechanisms and strategies to enhance microbial-derived 12-KLCA production remain unclear. In this study, we demonstrate that Gegen Qinlian Decoction (GQD), a classical traditional Chinese medicine formula for UC, alleviates dextran sulfate sodium (DSS)-induced colitis by promoting the microbial biosynthesis of 12-KLCA. Integrated metagenomic and targeted metabolomic analyses revealed that GQD increased intestinal 12-KLCA levels, enriched bacteria with 12-KLCA-producing capacity, such as Bacteroides uniformis. Antibiotic-induced microbiota disruption markedly attenuated the protective effects of GQD on intestinal inflammation, barrier dysfunction, and ILC3 responses, whereas cohousing-mediated microbiota transfer partially restored these effects. Species-specific anaerobic culture experiments further demonstrated that GQD enhanced the growth and bile acid biotransformation capacity of B. uniformis, a candidate 12-KLCA-producing bacterium, thereby promoting 12-KLCA production in vitro. Functionally, 12-KLCA suppressed farnesoid X receptor (FXR) signaling in colonic group 3 innate lymphoid cells (ILC3s), accompanied by increased IL-22 and reduced IL-17A production. Selective pharmacological activation of FXR or antibody neutralization of IL-22 markedly attenuated the beneficial effects of GQD and 12-KLCA. Collectively, our findings identify GQD as a microbiota-targeting intervention that promotes the production of the immunoregulatory metabolite 12-KLCA and support the involvement of a 12-KLCA-FXR-ILC3 regulatory axis in its protective effects against experimental colitis.",
       "first_seen": "2026-12-18 22:50:28 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "장내미생물 매개 12-케토리소콜산 생합성을 통한 궤양성 대장염 완화와 FXR 의존성 ILC3 재프로그래밍",
       "publication_types": [
         "Journal Article"
@@ -547,7 +1198,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43207800/",
       "abstract": "Liver fibrosis is a dynamic wound-healing response to chronic hepatic injury and the principal substrate of cirrhosis, portal hypertension, liver failure, and hepatocellular carcinoma. Its global burden is reshaped by viral hepatitis, alcohol-associated liver disease, cholestatic and autoimmune disorders, and metabolic dysfunction-associated steatotic liver disease. These etiologies differ in initiating lesions but converge on hepatocyte stress, immune activation, hepatic stellate cell (HSC) activation, extracellular matrix (ECM) remodeling, and vascular dysfunction. However, current reviews rarely integrate etiological diversity with the multicellular mechanisms governing fibrosis and its reversibility. This review maps the epidemiology, etiological spectrum, and shared risk architecture of major chronic liver diseases, positioning metabolic dysfunction as a cross-etiological amplifier rather than a universal cause. We examine how lipotoxicity, glucotoxicity, organelle stress, and hepatocyte-derived signals establish a fibrogenic niche, and how immunometabolism reprograms HSCs, macrophages, sinusoidal endothelial cells, neutrophils, and lymphocytes. We analyze niche persistence, plasticity, matrix remodeling, and fibrosis regression, and evaluate therapies spanning etiology control, systemic metabolic intervetion, niche-targeted pharmacotherapy, targeted delivery, gene-based approaches, and traditional Chinese medicine. This framework connects epidemiology, immunometabolism, tissue mechanics, and therapeutic validation to show that fibrosis initiation, persistence, and reversibility reflect distinct processes, supporting mechanism-based risk stratification and antifibrotic development.",
       "first_seen": "2026-12-18 22:50:28 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "간 섬유화: 역학, 위험 인자, 병태생리, 치료",
       "publication_types": [
         "Journal Article",
@@ -670,7 +1321,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43207312/",
       "abstract": "Demand for the integration of complementary medicine (CM) into conventional care is increasing, particularly among patients with cancer. This study aimed to describe patterns of CM use, patient profiles, communication with health care professionals, and information needs among adults with cancer attending two Swiss oncology clinics.\nWe conducted a cross-sectional questionnaire-based survey among adults with cancer attending the outpatient oncology clinics of two hospitals in Switzerland between October and November 2023. Eligible patients who had attended either clinic in the previous four months were invited to complete a self-administered questionnaire in French or German. Descriptive analyses compared CM users and nonusers, while a multivariable logistic regression examined associations between age, sex, language, education, insurance status, time since diagnosis and CM use.\nOf 3730 eligible patients, 556 questionnaires were returned (14.9%). Mean age was 62.7 years, 58.2% were women, and 54.2% reported being CM users. CM use was associated with age, sex, education, and insurance status. Before cancer diagnosis, 41.0% reported CM use, of whom 87.9% continued, while 31.1% of previous nonusers initiated CM use after diagnosis. Most frequently used therapies were dietary supplements, massage, and acupuncture. Main reasons for CM use were to improve physical well-being (72.7%), reduce cancer- or treatment-related symptoms (57.0%), and improve emotional well-being (56.0%), while 18.7% reported to \"treat/fight cancer.\" Among participants using CM for cancer- or treatment-related symptoms, fatigue (69.3%), pain (46.6%), and anxiety (44.6%) were most frequently reported. Overall, 58.0% supported integrating a CM consultation service within the oncology department.\nCM use was common among surveyed patients, both before and after cancer diagnosis. Its use was more for symptom relief and well-being than for disease-directed intentions. Interest in dedicated CM consultations highlights the need to integrate supportive CM services into oncology care, particularly to help manage cancer- and treatment-related symptoms, in line with current integrative oncology guidelines.",
       "first_seen": "2026-12-18 22:50:28 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "스위스 외래 종양클리닉 환자의 보완의료 사용 이유와 기대에 대한 횡단면 설문 연구",
       "publication_types": [
         "Journal Article"
@@ -710,7 +1361,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43206997/",
       "abstract": "Acupuncture is commonly used to treat post-stroke aphasia (PSA), but its effectiveness and how it works for PSA are still unclear. We aimed to validate the efficacy of acupuncture for PSA and explore the brain reorganization underlying the acupuncture effect.\nThis multi-center, randomized, parallel group, participant-assessor blind, sham-controlled trial was conducted at 10 hospitals in China. Patients with post-stroke non-fluent aphasia (non-fluent PSA) were randomly assigned (1:1) to receive either acupuncture or sham acupuncture treatment for 8 consecutive weeks. The primary outcome was the difference in the Boston Diagnostic Aphasia Examination (BDAE) severity rating score at 8 weeks post-randomization. Lesion-symptom mapping, multi-voxel pattern analysis, and network analysis based on multimodal magnetic resonance imaging were used to explore acupuncture-induced brain reorganization.\nOf the 120 patients randomly allocated, 110 received treatment and 81 completed 8-week treatment. Compared with the sham acupuncture group, patients in the acupuncture group showed significantly improved BDAE severity rating score at 8 weeks (OR, 2.55; 95% CI, 1.04-6.28; P = 0.042) and 12 weeks post-randomization, as well as improved listening comprehension, repetition, transcription, description, and dictation. No serious adverse event was observed in either group. A fronto-temporo-parietal (FTP) network associated with PSA pathology and recovery was identified. The acupuncture group showed enhanced global integration, improved local specialized processing, and reorganized within-FTP-network-connectivity compared to the sham group, all of which correlated with changes in BDAE severity rating score.\nAcupuncture appeares safe and effective in improving the severity of language impairment and language function in patients with non-fluent PSA. The therapeutic effects of acupuncture may be related to the modulation of an FTP network.",
       "first_seen": "2026-12-18 22:50:28 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "실어증이 있는 뇌졸중 환자에서 침 치료는 언어 회복과 언어 네트워크 재구성에 도움이 되는가: 다기관 무작위 대조시험과 다중모달 MRI 연구",
       "publication_types": [
         "Journal Article"
@@ -751,7 +1402,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205761/",
       "abstract": "Acupuncture can regulate brain activity and has significant therapeutic effects on neurological disorders. Revealing the structured organization and transition patterns of large-scale brain activity under acupuncture stimulation is critical for understanding its neuromodulatory effect. In this work, we investigated structured network representations of brain states using a hidden Markov model (HMM) to characterize the transition dynamics of EEG-based brain states under acupuncture stimulation. EEG signals recorded during acupuncture at Zusanli were decomposed into discrete brain states, and their temporal transitions were represented as directed networks to assess acupuncture-induced reorganization of state transition structures. It is found that acupuncture stimulation evoked additional brain states with prominent parietal and temporoparietal scalp distributions, a spatial profile compatible with somatosensory processing. Acupuncture also selectively reshaped brain-state transition dynamics by reorganizing cyclical network trajectories and increasing transition intensity. Compared with lifting-thrusting (LT) stimulation, twirling-rotating (TR) stimulation induced more pronounced reorganization of transition topology and scalp-level coherence, along with higher network transition efficiency. Spectral analysis further revealed reduced parietal power in specific brain states and state-dependent modulation of alpha-band scalp coherence during stimulation. In a temporal holdout analysis of EEG, mean agreement between HMM prediction and offline Viterbi reference labels was 81.65% at rest, 86.25% during LT stimulation, and 88.20% during TR stimulation. These findings indicate that acupuncture modulates large-scale brain dynamics by reorganizing the network representation and transition progression of brain states, providing new insights into the neural mechanisms underlying acupuncture-induced neuromodulation.",
       "first_seen": "2026-12-18 22:50:28 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "침 자극 중 EEG 기반 뇌 상태 전이 동역학의 구조적 네트워크 표현",
       "publication_types": [
         "Journal Article"
@@ -790,7 +1441,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205625/",
       "abstract": "To investigate the effects of laser acupuncture at different power levels on the NLRP3/NLRP6 inflammasome balance and its functional activity in a benzalkonium chloride (BAC)-induced rat model of dry eye.\nSixty Sprague-Dawley rats were randomly divided into six groups (n = 10 each): normal control, BAC model, conventional acupuncture, and laser acupuncture (LA) at 5 mW, 10 mW, and 20 mW. Before and after 30 days of treatment, tear secretion (SIT), tear film break-up time (BUT), and corneal fluorescein sodium staining score (FL) were measured. After intervention, corneal histopathological changes were assessed by HE staining and stromal edema was quantified; corneal levels of IL-1β, IL-6, and TNF-α were determined by ELISA; mRNA and protein levels of NLRP3 and NLRP6 were quantified by RT-qPCR and Western blot, respectively; and the protein level of cleaved caspase-1 (a key downstream functional indicator of inflammasome activation) was also detected by Western blot.\nCompared with the conventional acupuncture, the LA 5 mW group showed a significant prolongation in BUT (P < 0.05), while the improvements in SIT and FL were comparable between the two groups. The LA 10 mW and LA 20 mW groups exhibited increased SIT, prolonged BUT, and decreased FL scores (P < 0.05). All laser acupuncture groups displayed reduced IL-1β, IL-6, and TNF-α levels, as well as downregulated NLRP3 expression (P < 0.05). Notably, the LA 10 mW group significantly upregulated protective NLRP6 expression and demonstrated the most balanced bidirectional regulation on the NLRP3/NLRP6 axis (P < 0.05). Importantly, the elevated cleaved caspase-1 expression in the BAC model was significantly and robustly suppressed by all laser acupuncture treatments (P < 0.01 or P < 0.0001).\nLaser acupuncture at 5 mW, 10 mW, and 20 mW, as a combined intervention of photobiomodulation and acupoint stimulation, alleviated inflammatory injury and exerted therapeutic effects on the dry eye model by regulating the NLRP3/NLRP6 axis and inhibiting downstream inflammasome functional activity.",
       "first_seen": "2026-12-18 22:50:28 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "건성안 랫드 모델에서 레이저 침이 NLRP3/NLRP6 인플라마좀 균형을 조절한다",
       "publication_types": [
         "Journal Article"
@@ -829,7 +1480,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43207799/",
       "abstract": "Acupuncture analgesia is mediated via local, segmental, and systemic mechanisms. Although trigger point (TrP) acupuncture likely specifically reduces peripheral sensitization, its spatial specificity in chronic low back pain (CLBP) remains unclear.\nTo evaluate the analgesic effects and spatial specificity of TrP acupuncture in patients with CLBP using quantitative sensory testing (QST).\nTwenty patients were randomly assigned to a TrP group (n = 10) or a non-TrP group (n = 10). The TrP group received acupuncture at lumbar tissues reproducing their pain, whereas the non-TrP group received acupuncture at tissue sites not reproducing pain. Pressure pain threshold (PPT) was measured at the local stimulation site, the corresponding dermatome, and a distant dermatome; temporal summation (TS) was assessed at a remote dermatome; and pain intensity was evaluated using a visual analogue scale (VAS), both before and immediately after acupuncture.\nThe TrP group showed significant increases in PPT and decreases in VAS scores at the stimulation site, with no significant changes at the corresponding or distant dermatomes. No significant changes were observed in the non-TrP group.\nA single session of TrP acupuncture reduced peripheral sensitization at the local stimulation site, without detectable segmental or systemic effects. These findings highlight the local specificity of TrP acupuncture in modulating pain in patients with CLBP.",
       "first_seen": "2026-12-18 22:50:28 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "만성 요통 환자에서 활성 트리거포인트와 비트리거포인트 침자극이 정량적 감각검사에 미치는 영향: 무작위대조시험",
       "publication_types": [
         "Journal Article"
@@ -908,7 +1559,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43208085/",
       "abstract": "",
       "first_seen": "2026-12-18 22:50:28 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "",
       "publication_types": [
         "Letter"
@@ -948,7 +1599,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43207840/",
       "abstract": "Acupuncture shows benefits in methadone maintenance treatment (MMT) for opioid use disorders (OUDs), but the associations between methadone tapering characteristics (MTCs) and symptom improvement remain unclear.\nTo explore the effects of acupuncture for MMT and the associations between MTCs and symptom improvement.\nA post hoc analysis of a randomized, two-arm, sham-controlled trial evaluating acupuncture for methadone tapering. (Trial Registry: ChiCTR2200058123).\nManual or sham acupuncture, three times/week, 8 weeks.\nPrimary and secondary outcomes were opioid craving (visual analog scale) and sleep quality (Pittsburgh Sleep Quality Index), respectively. Data on four MTCs, including starting dose, taper starting point, speed, and duration proportion, were collected, and the parameter dose tapering profile was also considered.\nAmong 116 participants (60 acupuncture, 56 sham; 11% female; most ≤59 years), acupuncture resulted in better craving control (ΔCraving Cliff's ∆ -0.460 (95% CI -0.615, -0.272)) and better sleep (ΔSleep Cliff's ∆ -0.347 (95% CI -0.511, -0.158)) (medium effect) versus sham control. Moderate taper duration (40-60%) was associated with lower cumulative odds of being in a higher craving improvement category (OR 0.185; 95% CI 0.065, 0.525) compared with high taper duration (>60%). Taper duration proportion may be partially associated with acupuncture's effects on craving and sleep improvement (β values of 0.127 and 0.117, with indirect-to-total coefficient ratios of 0.307 and 0.357, respectively).\nAcupuncture was associated with greater improvements in craving and sleep quality. A higher taper duration proportion was also associated with better outcomes and may partly explain the observed group differences.",
       "first_seen": "2026-12-18 22:50:28 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "침 치료의 효과와 메타돈 감량 특성 평가: 무작위 임상시험의 사후 분석",
       "publication_types": [
         "Journal Article",
@@ -1031,7 +1682,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43202862/",
       "abstract": "Endometrial insulin resistance (IR) is a key factor in the pathogenesis of polyendocrine metabolic ovarian syndrome (PMOS). Endoplasmic reticulum stress (ERS) has been implicated in the development of IR. This study investigated whether manual acupuncture (MA) alleviates endometrial IR by modulating the protein kinase R-like endoplasmic reticulum kinase/eukaryotic translation initiation factor 2α (PERK/eIF2α) pathway, thereby potentially improving PMOS-related features.\nA mouse model of PMOS and endometrial IR was established using dehydroepiandrosterone (DHEA), a high-fat diet, and adeno-associated virus (AAV)9 viral injections into the uterine horns. MA was administered daily for 30 min over 30 days following successful model establishment. Vaginal smears, hematoxylin-eosin (HE) staining and enzyme-linked immunosorbent assays (ELISAs) were employed to assess PMOS-related characteristics. Western blotting and RT-qPCR were used to evaluate the expression of PERK/eIF2α and IR-related molecules, while transmission electron microscopy was used to examine ultrastructural changes in the endoplasmic reticulum (ER).\nModel mice exhibited increased body weight, disrupted estrous cycles, abnormal ovarian/uterus morphology, hormonal imbalances (testosterone, estradiol, luteinizing hormone and follicle-stimulating hormone) and dysregulation of endometrial IR and ERS. MA treatment significantly reduced body weight, restored estrous cycles, improved ovarian morphology and normalized hormone levels. Furthermore, MA inhibited the expression of PERK/eIF2α pathway markers and upregulated the expression of IR markers at both the protein and mRNA levels, effectively restoring the structure of the ER.\nMA demonstrates potential in mitigating endometrial IR in this mouse model of PMOS, by way of effects that may be mediated through modulation of the PERK/eIF2α pathway.",
       "first_seen": "2026-12-17 22:49:57 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "수기침이 PERK/eIF2α 경로를 통해 다내분비 대사성 난소 증후군의 자궁내막 인슐린 저항성을 완화한다",
       "publication_types": [
         "Journal Article"
@@ -1113,7 +1764,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43201995/",
       "abstract": "Psychotic treatment-resistant depression (TRD) is a challenging psychiatric condition that may respond inadequately to conventional pharmacological treatment. Integrating traditional Chinese medicine (TCM) and narrative medicine may provide a holistic, patient-centered approach to its management. We report the case of a female patient with recurrent depressive episodes accompanied by psychotic symptoms, including auditory hallucinations, persecutory delusions, and suicidal ideation. Despite treatment with two selective serotonin reuptake inhibitors and one serotonin-norepinephrine reuptake inhibitor, her depressive symptoms persisted, with a Hamilton Depression Rating Scale-17 (HAMD-17) score of 14. Guided by Rita Charon's narrative medicine framework of Attention, Representation, and Affiliation, the patient's life narrative was explored to identify relevant childhood experiences, family relationships, and emotional stressors. Based on the Chinese narrative medicine and narrative-informed TCM syndrome differentiation, which indicated combined spleen and kidney deficiencies, liver qi stagnation, and internal dampness accumulation, individualized herbal prescriptions and electroacupuncture were incorporated into her treatment. Following clinical improvement, narrative medicine-informed psychotherapy was introduced to facilitate emotional regulation, cognitive restructuring, and psychological recovery. During 2 years of outpatient follow-up, the patient's HAMD-17 score decreased from 20 at baseline to 4 at 1 year after symptom resolution, with substantial improvement in psychotic symptoms, daily functioning, and social participation. This case illustrates a potential integrative approach to psychotic TRD through the coordinated application of Western medicine for symptom management, TCM for individualized holistic regulation, and narrative medicine for psychological empowerment.",
       "first_seen": "2026-12-17 22:49:57 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "정신병적 난치성 우울증에 대한 서사 의학 기반 한·양방 통합치료: 증례 보고",
       "publication_types": [
         "Journal Article"
@@ -1154,7 +1805,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198755/",
       "abstract": "Fluoroscopy-guided interventions for lumbar disc herniation (LDH) involve radiation exposure and rare but serious complications. Ultrasound-guided pharmacopuncture (USG-P), a radiation-free periradicular procedure, is used in Korean medicine. In this study, we examined the association between adding USG-P to usual care and radiating leg pain in patients with LDH.\nThis retrospective matched cohort study analyzed 84 outpatients treated between August 2024 and July 2025. Based on age decade, symptom duration, and baseline leg pain severity, 42 patients receiving USG-P plus usual care were matched 1:1 with controls receiving usual care alone. The primary outcome was the between-group difference in radiating leg pain averaged across 2, 4, and 12 weeks using a linear mixed-effects model.\nThe USG-P group had lower radiating leg pain at follow-up (p < 0.001); the time-by-group interaction was not significant (p = 0.516), though underpowered. Adjusted mean differences were -0.63 (95% confidence interval [CI], -1.11 to -0.15) and -0.90 (95% CI, -1.45 to -0.35) at 2 and 4 weeks, respectively; the 12-week estimate was imprecise owing to attrition. At 4 weeks, 45.2% of USG-P patients and 9.5% of controls achieved a ≥ 30% reduction (risk difference, 35.6 percentage points; 95% CI, 10.5-54.0). No significant difference was detected for low back pain. All adverse events were mild.\nAdding USG-P to usual care was associated with lower short-term radiating leg pain scores. Nonrandom treatment selection, differences in cumulative care, and incomplete follow-up preclude causal conclusions. This small cohort could not establish comparative safety.",
       "first_seen": "2026-12-17 22:49:57 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "요추 추간판 탈출증에서 일상치료에 초음파 유도 약침을 추가한 후향적 매칭 코호트 연구",
       "publication_types": [
         "Journal Article"
@@ -1198,7 +1849,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43203478/",
       "abstract": "Insomnia and mood symptoms are globally prevalent, burdening health care systems. Although growing evidence supports the efficacy of traditional Chinese medicine (TCM) for treating insomnia, depression, and anxiety, large-scale, primary care evaluations in a clinical setting remain lacking.\nTo evaluate the effectiveness of a TCM-driven stepped-care intervention for reducing mild to moderate insomnia, depression, and anxiety symptoms in a primary care setting.\nThis stepped-wedge cluster randomized clinical trial was conducted across 18 geographic districts (clusters) in Hong Kong between May 1, 2024, and July 1, 2025, with a follow-up duration ranging from 12 to 36 weeks. Participants included adults (aged 18 to 65 years) who presented with mild to moderate symptoms of insomnia (Insomnia Severity Index [ISI] score, 8-21), depression (module 9 of the Patient Health Questionnaire [PHQ-9] score, 5-19), or anxiety (7-item Generalized Anxiety Disorder [GAD-7] score, 5-14).\nClusters were randomly assigned to different sequences for crossover from the waiting list control to the 3-level TCM-driven stepped-care intervention. Treatment intensity escalated from standardized symptom-based herbal medicine (level 1) to syndrome differentiation-based herbal medicine (level 2) and then to personalized herbal medicine combined with psychotherapy (level 3), depending on symptom severity at baseline and treatment response.\nPrimary outcomes were symptom severity of insomnia measured by the ISI, depression measured by the PHQ-9, and anxiety measured by the GAD-7. Analyses followed the intention-to-treat principle.\nA total of 788 participants (mean [SD] age, 45.1 [13.3] years; 599 [76.0%] female) enrolled in the study. Compared with the waiting list control period, the intervention led to significant reductions in ISI (mean difference [MD], -1.30 [95% CI, -1.60 to -1.00]; P < .001), PHQ-9 (MD, -1.08 [95% CI, -1.32 to -0.83]; P < .001), and GAD-7 (MD, -0.89 [95% CI, -1.13 to -0.65]; P < .001) scores. No serious adverse events occurred. The mean (SD) overall treatment adherence rate was 86.3% (17.9%).\nIn this randomized clinical trial of adults with mild to moderate insomnia, depression, or anxiety, the TCM-driven stepped-care intervention was a safe, effective, and acceptable strategy for symptom management. These findings support the implementation of this intervention within primary care settings.\nChiCTR Identifier: ChiCTR2400083685.",
       "first_seen": "2026-12-17 22:49:57 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "1차 의료에서 불면, 우울, 불안 증상을 위한 전통중의학: 무작위 임상시험",
       "publication_types": [
         "Journal Article",
@@ -1241,7 +1892,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43202109/",
       "abstract": "Post-stroke depression (PSD) is a highly prevalent neuropsychiatric complication among elderly stroke survivors, which impairs functional recovery, reduces quality of life, and increases long-term mortality. Conventional antidepressant pharmacotherapy is limited by delayed onset of action, adverse gastrointestinal reactions, and gut microbiota dysbiosis, which may further exacerbate depressive symptoms via the microbiota-gut-brain axis (MGBA). Mind-Regulating Acupuncture, a traditional Chinese medicine (TCM) therapy guided by the theory of \"regulating qi and soothing the spirit\", has shown antidepressant effects in clinical practice. However, its mechanism from the perspective of gut microbiota remains poorly understood, especially in elderly populations.\nA single-center, randomized, parallel-group, assessor-blinded controlled trial was conducted. A total of 114 elderly patients with PSD were randomly assigned in a 1:1 ratio to the control group (venlafaxine hydrochloride sustained-release capsules, 150 mg once daily for 12 weeks) or the treatment group (venlafaxine plus Mind-Regulating Acupuncture, 3 sessions per week for 12 weeks). The Hamilton Depression Rating Scale (HAMD) and National Institutes of Health Stroke Scale (NIHSS) were evaluated at baseline, week 4, week 8, week 12 (end of treatment), week 16, and week 24 (follow-up). Fecal samples were collected at baseline and week 12 for 16S rRNA gene sequencing to analyze gut microbiota diversity and composition. Safety was monitored throughout the study.\nBoth groups showed significant reductions in HAMD and NIHSS scores over time. Compared with the control group, the treatment group exhibited significantly lower HAMD scores from week 4 to week 24 (all P < 0.05) and lower NIHSS scores from week 8 to week 24 (all P < 0.05). Gut microbiota analysis revealed that Mind-Regulating Acupuncture significantly increased alpha diversity (Shannon, Chao1 and Simpson indices), increased the relative abundances of Firmicutes and Actinobacteria while decreasing those of Bacteroidetes and Proteobacteria, and significantly elevated the Firmicutes/Bacteroidetes (F/B) ratio (all P < 0.05); these represent relative-abundance shifts whose functional significance is context-dependent. The microbial shifts occurred in parallel with the improvements in depressive and neurological outcomes; no formal correlation or mediation analysis was performed. No severe adverse events were reported in either group.\nMind-Regulating Acupuncture as an adjuvant therapy safely and effectively improves depressive symptoms and neurological function in elderly PSD patients, with earlier onset and more durable efficacy compared with venlafaxine monotherapy. Clinical improvements were accompanied by increased microbial alpha diversity and phylum-level compositional shifts in the gut microbiota. However, causal mediation via the microbiota-gut-brain axis remains unproven in this trial given the absence of direct measurements of intestinal permeability, inflammatory cytokines, and microbial metabolites; the observed microbiota changes are purely descriptive, and mediation by gut microbiota represents a hypothesis for future investigation. These observational findings are conceptually consistent with the TCM principle of \"the interior-exterior relationship between the heart and small intestine\", although direct mechanistic validation of this TCM theory was not achieved in the present trial.",
       "first_seen": "2026-12-17 22:49:57 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "‘심신 조절 침법’이 장내 미생물군매개 신경면역 항상성 조절을 통해 노인 뇌졸중 후 우울과 신경학적 결손을 개선하는 무작위 대조시험",
       "publication_types": [
         "Journal Article",
@@ -1288,7 +1939,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43202007/",
       "abstract": "Rapid eye movement sleep behavior disorder (RBD) is a parasomnia characterized by the loss of normal muscle atonia during REM sleep, resulting in dream-enactment behaviors that may cause injury to patients or bed partners. RBD frequently represents a prodromal phase of α-synucleinopathies, including Parkinson's disease, dementia with Lewy bodies, and multiple system atrophy, underscoring the need for both effective symptomatic therapies and disease-modifying interventions. Current guideline-supported symptomatic treatments prioritize environmental safety measures, clonazepam, and immediate-release melatonin, with conditional support for pramipexole and transdermal rivastigmine in select populations. In Japan, the traditional Japanese herbal medicine Yokukansan is available and may provide some symptomatic benefit. Evidence remains limited by small trials and observational study designs; however, pragmatic strategies can reduce injuries and improve nocturnal behaviors. Meanwhile, digital monitoring, biomarker discovery, and clinical trial frameworks are accelerating the development of neuroprotective approaches for isolated RBD. This review summarizes established management strategies, compares first-line treatment options, highlights special considerations (including secondary and drug-induced RBD), and outlines promising research directions and recommendations for clinical trial design. Emerging biomarkers, including α-synuclein seed amplification assays, skin biopsy, and multimodal imaging, may further refine risk prediction and facilitate biomarker-enriched clinical trials of disease-modifying therapies.",
       "first_seen": "2026-12-17 22:49:57 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "렘수면 행동장애의 관리: 현재 치료, 바이오마커, 새롭게 떠오르는 질병변형 전략과 일본의 임상 실무",
       "publication_types": [
         "Journal Article",
@@ -1331,7 +1982,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43201158/",
       "abstract": "Ficus species (Moraceae) have been used traditionally across Africa, Asia, and South America for managing diabetes and reproductive disorders. In Uganda, Ficus species (Moraceae), locally called \"omutuba\", are used by traditional healers for diabetes and male fertility. In Ayurvedic and Nigerian traditional medicine, F. religiosa L., F. benghalensis L., F. racemosa L., and F. sycomorus L. are documented for glycemic control and fertility enhancement. These traditional uses are attributed to their rich polyphenolic composition, including flavonoids and phenolic acids.\nThe aims of this study were to systematically review the mechanisms through which Ficus-derived polyphenols improve glycemic control and male reproductive outcomes in type 2 diabetes mellitus (T2DM), and to determine the most effective dose ranges for different Ficus species (Moraceae).\nA systematic review was conducted following PRISMA 2020 guidelines (PROSPERO registration: CRD420261433214). PubMed, Google Scholar, and Connecting Repositories (CORE) databases were searched (May 2016-May 2026) using keywords for Ficus species (Moraceae), male fertility, and T2DM. In vivo controlled studies reporting effects of Ficus extracts or isolated polyphenols on glycemic control and male reproductive outcomes were included. Data were extracted independently by two reviewers. Quality assessment used SYRCLE's Risk of Bias tool and GRADE framework. Random-effects meta-analysis was performed for homogeneous data.\nEighteen studies from three continents were included. Flavonoids (quercetin, hesperidin, and naringenin) were the most active polyphenols, with phenolic acids (ferulic and gallic) and coumarins (ficusin) showing synergistic effects. Fasting blood glucose reduction ranged from 39.0% to 79.9%. Sperm parameters improved significantly: count (+52.5% to +2,393%), motility (+114% to +583%), morphology (+653%), and testosterone (+315% to +859%). The optimal dose was 100-500 mg/kg in rodents, with a dose-response relationship. Mechanisms included α-glucosidase and α-amylase inhibition, antioxidant protection of reproductive tissues, GLUT-2 upregulation (+249.6%), and NRF2/Keap1 pathway activation.\nFicus-derived polyphenols demonstrate promising antidiabetic and fertility-enhancing effects in experimental T2DM models. However, evidence remains limited to preclinical studies, and well-designed clinical trials are required before translation into clinical practice.\nhttps://www.crd.york.ac.uk/PROSPERO/, identifier CRD420261433214.",
       "first_seen": "2026-12-17 22:49:57 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "무화과속(Moraceae) 유래 폴리페놀과 제2형 당뇨병의 남성 생식력 결과: 체계적 문헌고찰",
       "publication_types": [
         "Journal Article",
@@ -1371,7 +2022,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43201086/",
       "abstract": "Primary dysmenorrhea can impair daily functioning, while incomplete responses to first-line drugs motivate interest in adjunctive care.\nTo map randomized trials of non-pharmacological and complementary interventions, including approaches used in physiotherapy, and describe their reported outcomes and methodological limitations.\nFollowing PRISMA-ScR, PubMed, Embase, and Web of Science were searched for English-language randomized trials from January 2000 to 19 December 2025. Two reviewers screened reports; companion publications were linked at the trial level. Interventions were grouped by their principal treatment component, not by professional discipline.\nNinety unique randomized trials were mapped: acupuncture-based (n = 22), manual (n = 20), mind-body and movement-based (n = 19), nutritional/dietary (n = 21), and device-based or physical modalities (n = 8). Physiotherapy-relevant interventions occur in several categories rather than only the last group. Trials frequently reported lower menstrual pain, but protocol diversity, comparator limitations, short follow-up, and uneven adverse-event ascertainment constrain interpretation.\nThis evidence map does not establish clinical effectiveness or comparative superiority. Future trials should clearly specify exercise and multimodal rehabilitation components, use appropriate controls, and evaluate meaningful outcomes over multiple cycles.\nhttps://doi.org/10.17605/OSF.IO/Y8G45, OSF Y8G45.",
       "first_seen": "2026-12-17 22:49:57 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
+      "last_seen": "2026-12-20 22:27:50 UTC",
       "title_ko": "원발성 월경통에 대한 비약물 및 보완 중재: 무작위대조시험 범위 문헌고찰",
       "publication_types": [
         "Journal Article",
@@ -1399,657 +2050,6 @@
         }
       },
       "categories": [
-        "여성질환",
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43197272",
-      "pmid": "43197272",
-      "doi": "10.1007/s11033-026-13267-8",
-      "title": "The current research progress of traditional chinese medicine application in cisplatin-induced kidney injury: a narrative review.",
-      "journal": "Molecular biology reports",
-      "pub_date": "2026-12-16",
-      "authors": "Liu L, Feng Q, Lin Z, Yang J, Lin J",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197272/",
-      "abstract": "Cisplatin is a type of chemotherapeutic agent primarily excreted via the renal system, and is widely employed in the clinical management of various malignant neoplasms. The administration of cisplatin is associated with a spectrum of physiological effects, including the induction of apoptosis, vascular injury, oxidative stress, and endoplasmic reticulum stress. These pathological processes contribute to renal tubular dysfunction and a reduction in the glomerular filtration rate (GFR), ultimately culminating in nephrotoxicity and adversely affecting patient outcomes. Traditional Chinese Medicines (TCMs), grounded in the principles of traditional Chinese medical theory, have demonstrated efficacy in scavenging deleterious free radicals, enhancing redox homeostasis, mitigating oxidative stress, modulating systemic balance, and augmenting immune responses. In addition, the multi-pathway and multi-target mechanism of action of TCMs enables them to manifest a favorable therapeutic effect in a variety of diseases, including renal diseases. In this review, we summarize the pathophysiological mechanisms underlying cisplatin-induced nephrotoxicity, evaluate the application of TCMs in mitigating cisplatin-associated renal injury, and explore the relevant molecular mechanisms and potential therapeutic strategies. It is anticipated that this manuscript will offer valuable insights for researchers in this field.",
-      "first_seen": "2026-12-17 00:57:09 UTC",
-      "last_seen": "2026-12-17 00:57:09 UTC",
-      "title_ko": "시스플라틴 유발 신손상에서 전통중의약의 적용에 대한 최신 연구 진행: 서술적 고찰",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidence_type": "Safety",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [
-        "adverse",
-        "toxicity"
-      ],
-      "summary_status": "complete",
-      "summary": {
-        "question": "전통중의약이 시스플라틴 유발 신손상을 완화하는 데 어떤 근거와 기전이 있는지 검토한 논문이다.",
-        "methods": "시스플라틴 신독성의 병태생리와 전통중의약의 적용 및 관련 분자기전을 정리한 서술적 문헌고찰이다.",
-        "results": "전통중의약은 산화스트레스, 자유라디칼, 면역 및 항상성 조절과 관련된 다중 기전을 통해 시스플라틴 관련 신손상 완화 가능성을 보였다고 요약했다.",
-        "clinical_takeaway": "한약재 기반 접근은 시스플라틴 신독성 연구에서 유망한 후보로 보이지만, 임상 적용 가능성은 개별 근거와 안전성 자료를 함께 확인해야 한다.",
-        "limitations": "서술적 고찰이라 직접적인 임상효과를 확정할 수 없고, 포함 연구의 질과 이질성에 대한 제한이 있다.",
-        "pico": {
-          "p": "시스플라틴을 사용하는 암 환자에서 신손상 위험이 있는 경우",
-          "i": "전통중의약",
-          "c": "명확한 정보 없음",
-          "o": "시스플라틴 관련 신손상 및 신독성 완화"
-        }
-      },
-      "categories": [
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-43197018",
-      "pmid": "43197018",
-      "doi": "10.2196/99934",
-      "title": "A Structure-Aware Clinical Evidence Retrieval Framework for Similar-Case Search in Traditional Chinese Medicine Clinical Case Records: Development and Evaluation Study.",
-      "journal": "JMIR medical informatics",
-      "pub_date": "2026-12-16",
-      "authors": "Wu Q, Lu Y, Tong X, Tang Z, Xu S, Wang C",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197018/",
-      "abstract": "Clinically meaningful evidence in clinical case records is often documented as free-text narratives, limiting standardized reuse and similar-case retrieval, especially for short, compositional traditional Chinese medicine (TCM) tongue and pulse findings.\nThis study aimed to develop a structure-aware retrieval framework that converts free-text tongue and pulse findings into auditable subfield-level evidence and to evaluate whether this evidence improves clinician-rated similar-case retrieval.\nWe conducted a retrospective development and evaluation study using 2459 deidentified TCM cases comprising 5381 visits. Tongue and pulse findings were normalized into controlled subfield-level representations and encoded as sparse multihot vectors. Candidate cases were retrieved through complementary symptom-overlap, leakage-masked lexical, and symptom-text embedding routes and reranked using lexical and tongue-pulse structural evidence. In a frozen pooled evaluation, 2 physicians independently scored 453 query-case pairs from 15 source-traceable first-visit queries on a 0- to 3-point clinical relevance scale.\nIn the primary end-to-end clinician-rated comparison, adding tongue-pulse structural evidence to leakage-masked Best Matching 25 (BM25) increased precision at 10 from 0.313 (95% CI 0.247-0.383) to 0.400 (95% CI 0.330-0.470) and normalized discounted cumulative gain at 10 from 0.572 (95% CI 0.501-0.644) to 0.620 (95% CI 0.560-0.677); the Holm-adjusted P values were .02 and .03, respectively.\nStructure-aware encoding of tongue and pulse evidence improved clinician-rated top-ranked retrieval relative to a leakage-masked lexical baseline while preserving field-level auditability. These findings support explicit subfield-level evidence as a practical component of similar-case retrieval in TCM clinical case records.",
-      "first_seen": "2026-12-17 00:57:09 UTC",
-      "last_seen": "2026-12-17 00:57:09 UTC",
-      "title_ko": "전통중의학 임상 증례기록의 유사례 검색을 위한 구조 인식형 임상 근거 검색 프레임워크 개발 및 평가 연구",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "전통중의학 증례기록에서 설/맥 정보를 구조화한 근거가 유사례 검색의 임상적 적합도를 높이는지 평가했다.",
-        "methods": "비식별화된 TCM 증례 2459건을 후향적으로 이용해 설·맥 소견을 하위 항목 수준으로 정규화한 뒤, 구조 인식형 재정렬 검색 프레임워크의 clinician-rated 유사례 검색 성능을 비교했다.",
-        "results": "설·맥 구조 근거를 BM25에 추가하면 P@10과 nDCG@10이 각각 유의하게 향상되어 임상의가 평가한 상위 검색 결과가 개선되었다.",
-        "clinical_takeaway": "설·맥처럼 짧고 조합적인 TCM 소견은 하위 항목 수준의 구조화가 유사례 검색에서 임상적 활용 가능성을 높일 수 있으나, 단일 데이터셋 기반 결과로 해석에 주의가 필요하다.",
-        "limitations": "제한된 수의 질의와 단일 후향적 증례자료를 사용한 평가라 일반화 가능성에 주의가 필요하다.",
-        "pico": {
-          "p": "전통중의학 임상 증례기록의 유사례 검색 상황",
-          "i": "설·맥 소견의 구조화된 하위 항목 근거를 포함한 검색 프레임워크",
-          "c": "설·맥 구조 근거를 제외한 leakage-masked BM25 기준 검색",
-          "o": "임상의 평가 기반 P@10과 nDCG@10 개선"
-        }
-      },
-      "categories": [
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-40794846",
-      "pmid": "40794846",
-      "doi": "10.1093/jhmas/jraf015",
-      "title": "A Comparative History of Painless Childbirth in China: From Psychoprophylactic Method to the Lamaze Method.",
-      "journal": "Journal of the history of medicine and allied sciences",
-      "pub_date": "2026-12-16",
-      "authors": "Yanan J, Jingjing S",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40794846/",
-      "abstract": "In the 1950s, the Soviet psychoprophylactic method (PPM) of childbirth was introduced to the People's Republic of China, eliciting widespread enthusiasm. It was promoted through a top-down approach, and underwent a degree of localization intertwined with the concurrent acupuncture fever (zhenjiure) that characterized China's medical and cultural landscape during this period. PPM's spread can be understood as a result of ideology, political discourse, international politics, and specific healthcare demand, including the institutionalization of childbirth. Notably, the Soviet PPM also spread to the United States via France. Within the context of rising feminism, de-medicalization, and commercialism in American society, it became known as the Lamaze method, named after the French doctor and stripped of its Soviet associations. In the late 1970s, the so-called Lamaze method re-entered China quietly, but met with a lukewarm reception in the context of China's market-oriented healthcare reform. Compared to caesarean sections and obstetrics anaesthesia, the Lamaze method was less favourable in terms of performance and cost-effectiveness. This article examines why the Soviet PPM and the American Lamaze method showed divergent diffusion paths and outcomes, despite their shared underlying principles and historical origins. By situating these developments within international and Chinese political and sociocultural contexts, it explores how medical technologies are reinterpreted across cultures.",
-      "first_seen": "2026-12-17 00:57:09 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "중국의 무통분만 비교사: 정신예방적 방법에서 라마즈법까지",
-      "publication_types": [
-        "Journal Article",
-        "Historical Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "소련의 정신예방적 분만법이 중국과 미국에서 각각 어떻게 확산·변형되었는지를 비교한 연구이다.",
-        "methods": "1950년대 이후 중국·미국·프랑스의 역사적 맥락과 의료·정치·사회문화 자료를 바탕으로 한 비교 역사 연구이다.",
-        "results": "소련 PPM은 중국에서는 침구 열풍과 결합해 확산됐고 미국에서는 라마즈법으로 재해석되었으나, 1970년대 후반 중국 재유입 시에는 시장화된 의료 환경에서 낮은 선호를 보였다.",
-        "clinical_takeaway": "무통분만 관련 기법은 생물학적 원리보다도 제도·정치·문화적 맥락에 따라 수용과 재해석 양상이 달라질 수 있음을 시사한다.",
-        "limitations": "역사적 서술 연구로, 임상 효과를 직접 비교한 근거는 제공하지 않는다.",
-        "pico": {
-          "p": "중국과 미국의 무통분만 역사 및 수용 맥락",
-          "i": "소련 정신예방적 분만법과 라마즈법",
-          "c": "제왕절개와 산과 마취",
-          "o": "확산 양상, 선호도, 비용-효과성"
-        }
-      },
-      "categories": [
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43194432",
-      "pmid": "43194432",
-      "doi": "10.1177/09645284261510084",
-      "title": "Clinical practices and perceptions of ultrasound-guided acupuncture among Korean medicine doctors experienced in ultrasound-guided procedures.",
-      "journal": "Acupuncture in medicine : journal of the British Medical Acupuncture Society",
-      "pub_date": "2026-12-15",
-      "authors": "Chu H, Kim S, Kang K, Lee H, Cho E, Jun H et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43194432/",
-      "abstract": "Ultrasound-guided acupuncture (UGA) is increasingly used by Korean medicine doctors (KMDs) to potentially enhance precision, safety and efficacy. This study explored the clinical practices, perceptions and educational needs related to UGA among KMDs in Korea.\nA nationwide survey was conducted from February to March 2024 among 590 KMDs with ultrasound experience. It included questions regarding demographics, clinical usage, adverse events, education and key challenges. Responses of active users (those who perform UGA 10 or more times per week) and non-active users (those who perform UGA less than 10 times per week) were compared.\nAmong non-active users, 73.4% reported primarily treating shoulder conditions with UGA, followed by lumbar conditions (14.3%) and cervical conditions (6.6%). The corresponding proportions for lumbar and cervical conditions were higher among active users (21.4% and 12.1%, respectively). Pharmacopuncture was the most common procedure, with many practitioners reporting increased solution volumes and improved accuracy under ultrasound guidance. While most respondents were satisfied with their training, they emphasized the need for specialized education tailored to specific conditions and techniques, recommending its inclusion in undergraduate curricula. Most respondents perceived no change in the frequency of adverse events after adopting UGA, and a minority perceived a decrease. Respondents also perceived improvements in procedural precision and patient satisfaction, while noting the additional procedural time and technical demands involved. The main barriers to widespread UGA adoption were the lack of reimbursement in the national health insurance system and procedural complexity. Systematic educational programs and standardized clinical guidelines are essential for broader implementation.\nThis study highlights the growing role of UGA in Korean medicine and its potential to improve clinical outcomes. Future efforts should focus on developing standardized protocols, enhancing training programs, and evaluating effectiveness across various conditions.",
-      "first_seen": "2026-12-17 00:57:09 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "한국의 한의사에서 초음파 유도 침 시술의 임상적 활용과 인식",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "Safety",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [
-        "adverse",
-        "safety"
-      ],
-      "summary_status": "complete",
-      "summary": {
-        "question": "초음파 유도 침 시술(UGA)의 실제 임상 활용 양상, 안전성 인식, 교육 요구는 무엇인지 평가한 연구이다.",
-        "methods": "초음파 경험이 있는 한국 한의사 590명을 대상으로 2024년 2~3월 전국 설문조사를 시행하고, 주당 10회 이상 시행하는 활성 사용자와 그 미만의 비활성 사용자를 비교한 연구이다.",
-        "results": "응답자들은 UGA가 시술 정확도와 환자 만족도를 높인다고 인식했으며, 이상반응 빈도는 대부분 변화 없다고 보았고, 보상체계 부재와 시술 복잡성이 보급의 주요 장벽으로 보고되었다.",
-        "clinical_takeaway": "UGA는 정확도 향상에 대한 인식이 있으나, 실제 효과와 안전성은 조건별 표준화된 근거와 교육 체계로 추가 검증이 필요하다.",
-        "limitations": "자가보고 설문 연구로서 실제 임상 효과나 이상반응을 객관적으로 검증하지 못한 점이 한계이다.",
-        "pico": {
-          "p": "초음파 경험이 있는 한국 한의사",
-          "i": "초음파 유도 침 시술",
-          "c": "주당 10회 미만의 비활성 사용자",
-          "o": "임상 활용 양상, 이상반응 인식, 교육 요구, 시술 정확도와 환자 만족도 인식"
-        }
-      },
-      "categories": [
-        "근골격",
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43194912",
-      "pmid": "43194912",
-      "doi": "10.3389/fmicb.2026.1991319",
-      "title": "Effects of acupuncture on gut microbial community structure and metabolic profiles in a rat model of insomnia: a metabolomics and 16S rRNA gene sequencing study.",
-      "journal": "Frontiers in microbiology",
-      "pub_date": "2026-01-01",
-      "authors": "Liu W, Zhang T, Wang F, Peng R, Tang M",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43194912/",
-      "abstract": "Insomnia is a common sleep disorder involving multisystem disturbances in neurotransmission, immune and inflammatory responses, energy metabolism, circadian rhythms, and the gut microbial ecosystem. Acupuncture may ameliorate insomnia, but its multisystem regulatory effects require further investigation.\nTo evaluate the effects of acupuncture in rats with p-chlorophenylalanine (PCPA)-induced insomnia and explore its potential biological pathways.\nForty male Sprague-Dawley rats were randomized into control (CON), model (MOD), acupuncture (AP), sham acupuncture, and estazolam groups (eight per group). The acupuncture group received acupuncture at Baihui (GV20) and bilateral Shenmen (HT7) and Sanyinjiao (SP6) once daily for 7 consecutive days. Behavioral testing assessed pentobarbital-induced sleep responses and open-field behavior. Serum lipids and cytokines, hippocampal neuroactive metabolites, and hypothalamic proteins were assessed in assay-specific subsets. Serum metabolomics and colonic 16S profiling included six animals per group in CON, MOD, and AP; cross-omics analyses used 18 reported paired observations.\nAcupuncture significantly shortened sleep latency, prolonged sleep duration, and attenuated hyperactivity and anxiety-like behavior. It also reduced serum triglyceride, IL-1β, IL-6, and TNF-α levels; increased hippocampal GABA and 5-HT concentrations; enhanced hypothalamic AMPKβ1 phosphorylation; and downregulated TLR4 and NF-κB protein expression. Serum metabolomics yielded exploratory group-associated patterns, predominantly involving lipid, amino acid, bile acid, and circadian rhythm-related processes, but no feature passed Benjamini-Hochberg false-discovery-rate correction at 0.05 in either pairwise comparison. Gut microbial community composition differed between the acupuncture and model groups, without a detected difference in α-diversity or multivariate dispersion. In 18 animals with paired microbiome and metabolome data, associations of Helicobacter and Monoglobus with a serum feature annotated as melatonin persisted at nominal p < 0.05 after group adjustment. None of the 100 group-adjusted genus-metabolite tests survived BH-FDR correction, and the metabolite identity requires confirmation. Direct individual-level associations with sleep, hippocampal, and inflammatory outcomes were not established.\nAcupuncture-associated behavioral improvement was accompanied by neurochemical, inflammatory, metabolic, and microbial changes. These observations identify hypotheses for chemical and functional validation without establishing microbial mediation. The sham procedure differed in anatomical site and number of needle insertions, limiting acupoint-specific inference. Pentobarbital responses do not establish changes in spontaneous sleep architecture.",
-      "first_seen": "2026-12-17 00:57:09 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "침구가 불면증 랫드 모델의 장내 미생물 군집 구조와 대사 프로파일에 미치는 영향: 대사체학 및 16S rRNA 유전자 시퀀싱 연구",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "RCT",
-      "evidence_level": "높음",
-      "clinical_applicability": "낮음",
-      "priority": "보류",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "침구가 PCPA 유도 불면증 랫드에서 행동, 신경전달물질, 염증, 대사 및 장내 미생물 변화에 영향을 주는지 평가하였다.",
-        "methods": "PCPA 유도 불면증 랫드를 대조군, 모델군, 침구군, sham 침구군, 에스조람군으로 나누어 7일간 처치하고 행동검사, 혈청 대사체학, 16S rRNA 시퀀싱 및 관련 생화학 지표를 분석한 동물실험이다.",
-        "results": "침구는 수면 잠복기를 줄이고 수면 시간을 늘렸으며 과활동과 불안 유사 행동을 완화했고, 일부 염증·신경화학·미생물 관련 변화가 동반되었지만 대사체와 미생물의 다중비교 보정 후 유의한 특징은 확인되지 않았다.",
-        "clinical_takeaway": "이 연구는 침구가 불면증 관련 행동 및 생물학적 지표와 연관될 가능성을 시사하지만, 장내미생물 매개를 입증한 것은 아니므로 임상적 해석은 신중해야 한다.",
-        "limitations": "sham 처치의 자극 위치와 침 수가 달라 침점 특이성을 해석하기 어렵고, 펜토바르비탈 반응은 실제 수면 구조 변화를 직접 보여주지 못한다.",
-        "pico": {
-          "p": "PCPA 유도 불면증 랫드",
-          "i": "백회(GV20), 양측 신문(HT7), 삼음교(SP6) 침구",
-          "c": "대조군, sham 침구, 에스조람",
-          "o": "수면 관련 행동, 혈청 염증 및 대사 지표, 장내 미생물군"
-        }
-      },
-      "categories": [
-        "수면/정신",
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43192971",
-      "pmid": "43192971",
-      "doi": "10.1093/milmed/usag561",
-      "title": "Acupuncture Delivery Across the Military Health System: Temporal Trends, Facility-Level Variation, and Provider Characteristics.",
-      "journal": "Military medicine",
-      "pub_date": "2026-12-15",
-      "authors": "Lam W, Villanueva J, Amoako MY, Rupp TL",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192971/",
-      "abstract": "Acupuncture is an evidence-based nonpharmacologic treatment for pain that has been implemented across the U.S. Military Health System (MHS). We characterized temporal trends in acupuncture delivery, examined variation among Military Treatment Facilities (MTFs), and compared care delivered by licensed acupuncturists and non-acupuncturist providers.\nWe conducted a retrospective cross-sectional study of adults (≥18 years) enrolled in TRICARE Prime who received outpatient acupuncture between January 1, 2019, and March 5, 2025 (N = 108,130). Facility-level temporal analyses used monthly acupuncture encounter data from 2016 to 2025. Acupuncture encounters were identified using CPT codes from the MHS Data Repository. Bayesian model-averaged segmented regression identified changes in monthly utilization trajectories across facilities. Patient demographics, diagnoses, medication history, clinic type, and provider characteristics were summarized and compared by provider type.\nAcupuncture utilization declined sharply during early 2020, after which facility trajectories diverged substantially. Four broad implementation patterns were observed across high-volume MTFs: recovery following the early pandemic decline, sustained decline, later expansion, and relatively stable utilization. Licensed acupuncturists delivered care to 17% of patients. Compared with patients treated by non-acupuncturist providers, those treated by licensed acupuncturists had more treatment visits and were more likely to have musculoskeletal and nervous system diagnoses and prior dispensing of pain-related medications.\nDespite delivery within a single integrated healthcare system, acupuncture implementation varied considerably across MTFs. Marked facility-level heterogeneity and the limited proportion of care delivered by licensed acupuncturists identify opportunities to improve implementation, referral pathways, and equitable access to evidence-based nonpharmacologic pain care throughout the MHS.",
-      "first_seen": "2026-12-16 08:56:20 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "군 보건의료체계 전반의 침 치료 제공: 시간적 추세, 기관별 변이, 그리고 제공자 특성",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "미군 보건의료체계에서 침 치료 이용 추세와 기관별 차이, 그리고 면허 침구사와 비침구사 제공자 간 진료 특성은 어떠한가?",
-        "methods": "TRICARE Prime 성인 외래 침 치료 이용자를 대상으로 한 후향적 횡단 연구와 기관 수준 월별 이용자료를 분석한 관찰연구이다.",
-        "results": "2020년 초 이용이 급감한 뒤 기관별 이용 양상이 크게 달라졌고, 면허 침구사가 제공한 치료는 전체의 17%였으며 더 많은 치료 방문과 근골격계·신경계 진단 및 통증 관련 약제 병력이 더 흔했다.",
-        "clinical_takeaway": "군 의료체계 내 침 치료는 기관별 편차와 제공자 구성 차이가 커서, 비약물성 통증 치료의 접근성과 연계 경로를 점검할 필요가 있음을 시사한다.",
-        "limitations": "단일 통합 의료체계의 관찰자료 분석이므로 인과적 해석은 제한된다.",
-        "pico": {
-          "p": "TRICARE Prime에 등록된 18세 이상 외래 침 치료 이용자",
-          "i": "침 치료 제공과 면허 침구사에 의한 진료",
-          "c": "비침구사 제공자에 의한 진료",
-          "o": "시기별 이용 추세, 기관별 변이, 진료 방문 수 및 환자 특성"
-        }
-      },
-      "categories": [
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43192758",
-      "pmid": "43192758",
-      "doi": "10.1016/j.jep.2026.122791",
-      "title": "Buyang Huanwu Decoction Regulates Mitochondrial Function through the Niacin and Nicotinamide Metabolic Pathway to Suppress Vascular Aging and Atherosclerosis.",
-      "journal": "Journal of ethnopharmacology",
-      "pub_date": "2026-12-15",
-      "authors": "Tan W, Cao F, Li W, Xiong T, Zhang S, Ding H et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192758/",
-      "abstract": "Buyang Huanwu Decoction (BYHWD) is a classic prescription in traditional Chinese medicine used for the treatment of cardiovascular and cerebrovascular diseases associated with atherosclerosis, with antioxidant and anti-inflammatory effects. However, its impact on vascular aging and the underlying mechanisms remain unclear.\nTo investigate whether BYHWD inhibits vascular aging and atherosclerosis (AS) by regulating niacin and nicotinamide metabolism, elevating NAD+ levels, and improving mitochondrial function.\nQuality control of BYHWD was performed using UPLC-Orbitrap-MS. A vascular aging combined with AS model was established in ApoE-/- mice by subcutaneous injection of D-galactose (D-gal) combined with a high-fat diet (HFD), followed by BYHWD treatment. Aortic pathology, blood lipids, oxidative stress, inflammation, senescence markers, and plasma untargeted metabolomics were evaluated. Additionally, aortic NAD+ /NADH, ATP, mitochondrial biogenesis, and fusion/fission proteins were measured. In vitro, a senescence model of aortic vascular endothelial cells (AVEC) was induced by POVPC, and cell function, oxidative stress, and mitochondrial function were assessed. The mechanism was validated using niacin supplementation and the NAMPT inhibitor GMX1778.\nBYHWD significantly inhibited aortic intimal hyperplasia and lipid deposition, and improved blood lipid profiles, oxidative stress, inflammation, and senescence markers. Untargeted metabolomics showed that BYHWD increased plasma niacin levels and regulated niacin and nicotinamide metabolism. In both in vivo and in vitro experiments, BYHWD increased NAD+ /NADH, ATP, PGC-1α, key TCA cycle enzymes, and OPA1 expression, while inhibiting DRP1, thereby improving mitochondrial biogenesis and fusion/fission balance. In vitro, BYHWD reversed POVPC-induced AVEC senescence, inflammation, oxidative damage, and mitochondrial dysfunction; niacin mimicked these protective effects. After NAMPT inhibition by GMX1778, the effects of both BYHWD and niacin were significantly attenuated. BYHWD and niacin also reversed the decrease in SIRT3 and the increase in SOD2 acetylation.\nBYHWD regulates niacin and nicotinamide metabolism, increases NAD+ levels, upregulates SIRT3 expression, and reduces SOD2 acetylation, potentially improving mitochondrial function and suppressing vascular aging and AS.",
-      "first_seen": "2026-12-16 08:56:20 UTC",
-      "last_seen": "2026-12-16 08:56:20 UTC",
-      "title_ko": "보양환오탕이 니아신과 니코틴아미드 대사를 통해 미토콘드리아 기능을 조절하여 혈관 노화와 죽상동맥경화를 억제한다",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "보양환오탕이 니아신·니코틴아미드 대사와 NAD+를 조절해 혈관 노화와 죽상동맥경화를 억제하는지 평가하였다.",
-        "methods": "ApoE-/- 마우스와 POVPC 유도 대동맥 혈관내피세포 모델에서 보양환오탕의 병리, 대사체, 산화스트레스, 염증, 미토콘드리아 기능을 평가하고 니아신 및 NAMPT 억제로 기전을 검증하였다.",
-        "results": "보양환오탕은 혈관 병변과 지질침착, 산화스트레스, 염증 및 노화표지를 줄였고, 니아신-NAD+ 축과 미토콘드리아 생합성·융합/분열 균형을 개선했으며 이러한 효과는 NAMPT 억제 시 약화되었다.",
-        "clinical_takeaway": "한약 복합처방이 혈관 노화 관련 기전에 작용할 가능성을 시사하지만, 전임상 결과이므로 임상 적용은 추가 검증이 필요하다.",
-        "limitations": "동물 및 세포 실험 중심의 전임상 연구로, 사람에서의 유효성과 안전성은 확인되지 않았다.",
-        "pico": {
-          "p": "ApoE-/- 마우스와 POVPC 유도 대동맥 혈관내피세포의 혈관 노화/죽상동맥경화 모델",
-          "i": "보양환오탕",
-          "c": "대조군 및 니아신 보충, NAMPT 억제 조건",
-          "o": "혈관 노화, 죽상동맥경화, 산화스트레스, 염증, 미토콘드리아 기능"
-        }
-      },
-      "categories": [
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-43192672",
-      "pmid": "43192672",
-      "doi": "10.1016/j.ctim.2026.103520",
-      "title": "Beyond frequency: Disentangling acupoint usage and analgesic efficacy in primary dysmenorrhea using network science and explainable machine learning.",
-      "journal": "Complementary therapies in medicine",
-      "pub_date": "2026-12-15",
-      "authors": "Lee H, Park SH, Lee IS, Park SY",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192672/",
-      "abstract": "Primary dysmenorrhea (PD) affects 45-90% of reproductive-aged women, and acupuncture is widely used for its management. Data-mining studies have described acupoint selection by frequency or centrality without linking it to outcomes. Whether frequently used acupoints produce the largest analgesic effects, and which attributes are associated with them, remains untested.\nWe conducted a secondary analysis of 121 randomized controlled trial reports of acupuncture for PD. We constructed a weighted co-occurrence network with five centrality metrics and estimated acupoint-level effect sizes using dppc2. Four classifiers predicted high centrality and effect size from 109 attributes (meridian theory, neuroanatomy, and actions/indications), interpreted with SHapley Additive exPlanations. Study-level cross-validation assessed whether centrality improved effect-size prediction.\nSP6 and CV4 ranked highest in eigenvector centrality (0.484 and 0.462), but had below-median mean effect sizes; centrality was not significantly correlated with effect size (Pearson r = -0.14, p = 0.291; Spearman ρ = -0.22, p = 0.084). ExtraTrees performed best (F1 = 0.720 for centrality; 0.753 for effect size). Traditional meridian attributes were associated with high centrality, whereas posterior trunk and hip locations were associated with larger effect sizes. In study-level validation, attributes predicted effect size modestly better than a majority-class baseline (macro-F1, 0.582 vs. 0.356), and adding centrality did not improve prediction.\nFrequently used and structurally central acupoints were not those with the largest analgesic effects. Centrality was associated with traditional acupoint attributes, whereas larger effects were associated with locations possibly corresponding to uterine segmental innervation. These associations warrant trials comparing acupoints directly.",
-      "first_seen": "2026-12-16 08:56:20 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "빈도 이상: 네트워크 과학과 설명 가능한 머신러닝으로 본 원발성 월경통에서의 혈위 사용과 진통 효과 분리 분석",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "RCT",
-      "evidence_level": "높음",
-      "clinical_applicability": "높음",
-      "priority": "필독",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "원발성 월경통 침 치료에서 자주 쓰이거나 중심성이 높은 혈위가 가장 큰 진통 효과를 보이는지와 그 관련 속성이 무엇인지 확인하고자 했다.",
-        "methods": "121편의 원발성 월경통 침 치료 무작위대조시험을 후향적으로 분석해 혈위 공출현 네트워크와 혈위별 효과크기를 계산하고, 109개 속성으로 분류모형을 학습했다.",
-        "results": "SP6와 CV4는 중심성이 높았지만 효과크기는 평균 이하였고, 혈위 중심성과 진통 효과 사이의 유의한 상관은 없었다.",
-        "clinical_takeaway": "혈위의 빈도나 네트워크 중심성이 곧 진통 효과를 뜻하지 않을 수 있어, 임상 해석 시 전통적 속성과 효과를 구분해 볼 필요가 있다.",
-        "limitations": "2차 분석이어서 혈위 간 직접 비교를 충분히 통제하지 못했을 수 있고, 관찰된 연관성은 인과로 해석할 수 없다.",
-        "pico": {
-          "p": "원발성 월경통 여성의 침 치료 무작위대조시험 보고서",
-          "i": "침 치료 혈위 사용과 혈위 속성",
-          "c": "명확한 정보 없음",
-          "o": "혈위별 진통 효과크기와 중심성"
-        }
-      },
-      "categories": [
-        "대사/비만",
-        "여성질환",
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43152846",
-      "pmid": "43152846",
-      "doi": "10.1096/fj.202600386R",
-      "title": "A Novel Noninvasive DED-ATD Improves Dry Eye Symptoms and Restores Ocular Surface Homeostasis: A Clinical and Proteomic Study.",
-      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-      "pub_date": "2026-12-15",
-      "authors": "Su T, Liu G, Xu Z, Luo Y, Cai W, Lin R et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152846/",
-      "abstract": "To evaluate the clinical efficacy and potential molecular mechanisms of action of a novel noninvasive dry eye disease (DED) acupoint treatment device (DED-ATD) in patients with DED. In this prospective randomized controlled trial, 168 patients with DED were assigned (2:1) to receive either DED-ATD combined with sodium hyaluronate eye drops or eye drops alone for 8 weeks. Primary outcomes included fluorescein breakup time (FBUT), Schirmer I test (SIT), Ocular Surface Disease Index (OSDI), and fluorescein staining (FL). Tear samples from 30 participants with DED-ATD (pre- and post-treatment) and 30 healthy controls were analyzed by liquid chromatography-tandem mass spectrometry (LC-MS/MS) to characterize proteomic changes. The DED-ATD group exhibited significantly greater improvements in ΔFBUT, ΔSIT, and ΔOSDI compared with controls (all p < 0.01). Proteomic analysis identified 232 differentially expressed proteins (DEPs) in pre-treatment DED samples versus controls and 395 DEPs after treatment. Stress- and inflammation-associated proteins (e.g., VDAC2, KRT19, KRT6A, DEFA3, and PEBP4) were downregulated following therapy, whereas proteins related to metabolic regulation and antioxidant activity (e.g., GSTM4 and NUDT14) were upregulated. The noninvasive DED-ATD effectively alleviates DE symptoms by enhancing tear film stability and secretion, with proteomic evidence indicating reduced inflammation and stress, restored metabolic balance, and improved ocular surface homeostasis. Enrichment analyses further demonstrated modulation of pathways involved in inflammation, metabolism, and cellular stress responses.",
-      "first_seen": "2026-12-16 08:56:20 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "건성안 증상을 개선하고 안구 표면 항상성을 회복시키는 새로운 비침습적 DED-ATD: 임상 및 단백체 연구",
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_type": "RCT",
-      "evidence_level": "높음",
-      "clinical_applicability": "높음",
-      "priority": "필독",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "비침습적 건성안 경혈치료 장치(DED-ATD)가 건성안 증상과 안구 표면 항상성에 도움이 되는지 평가했다.",
-        "methods": "건성안 환자를 대상으로 DED-ATD와 히알루론산 나트륨 점안액 병용군과 점안액 단독군을 8주간 비교한 전향적 무작위 대조시험과, 일부 대상자의 눈물 단백체 분석을 시행했다.",
-        "results": "DED-ATD 병용군은 점안액 단독군보다 FBUT, SIT, OSDI의 개선이 더 컸고, 단백체 분석에서는 염증·스트레스 관련 단백질 감소와 대사·항산화 관련 단백질 증가가 관찰되었다.",
-        "clinical_takeaway": "건성안에서 비침습적 경혈치료 장치가 증상과 눈물막 지표 개선에 기여할 가능성이 있으나, 병용치료 효과와 기전 해석은 추가 검증이 필요하다.",
-        "limitations": "단백체 분석은 일부 참여자에 한정되었고, 치료 효과가 점안액 병용인지 장치 단독인지의 분리가 어렵다.",
-        "pico": {
-          "p": "건성안 환자",
-          "i": "비침습적 DED-ATD와 히알루론산 나트륨 점안액 병용",
-          "c": "히알루론산 나트륨 점안액 단독",
-          "o": "FBUT, SIT, OSDI, fluorescein staining 및 눈물 단백체 변화"
-        }
-      },
-      "categories": [
-        "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43192154",
-      "pmid": "43192154",
-      "doi": "10.1016/j.maturitas.2026.109210",
-      "title": "Personalized management of domain-specific autonomic symptoms in Parkinson's disease: A Bayesian network meta-analysis of herbal medicines.",
-      "journal": "Maturitas",
-      "pub_date": "2026-12-09",
-      "authors": "Zhao H, Won J, Kwon O, Jang JH",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192154/",
-      "abstract": "Autonomic dysfunction in Parkinson's disease affects multiple domains, but the comparative effects of herbal medicines on these domains remain uncertain. For this systematic review and Bayesian network meta-analysis, reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines, 10 databases were searched for randomized controlled trials comparing Korean herbal medicines plus conventional dopaminergic therapy with conventional dopaminergic therapy alone or with placebo plus conventional dopaminergic therapy. The primary outcomes were the total and domain scores on the Scales for Outcomes in Parkinson's Disease-Autonomic Dysfunction. Twenty-nine randomized controlled trials involving 2969 patients with Parkinson's disease were included. Compared with conventional dopaminergic therapy alone, adjunctive herbal medicine significantly improved the total and domain scores. In the network meta-analysis, with each formulation combined with conventional dopaminergic therapy, Zhenganxifeng Tang ranked highest for the total score, Yangxindingji capsule for gastrointestinal and cardiovascular symptoms, and Liuweidihuang Wan for urinary, thermoregulatory, and sexual symptoms. Adverse events were generally mild, most commonly gastrointestinal discomfort and dizziness. However, 26 of the 29 trials (89.7%) raised some concerns regarding risk of bias, and the certainty of evidence was low or very low for most outcomes. Thus, the observed effects and treatment rankings should be considered exploratory rather than definitive evidence of treatment superiority. High-quality randomized controlled trials are needed to confirm these findings. PROSPERO REGISTRATION: CRD420251118904.",
-      "first_seen": "2026-12-16 08:56:20 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "파킨슨병의 영역별 자율신경 증상 개인맞춤 관리: 한약의 베이지안 네트워크 메타분석",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidence_type": "Meta-analysis",
-      "evidence_level": "높음",
-      "clinical_applicability": "높음",
-      "priority": "필독",
-      "safety_flags": [
-        "adverse"
-      ],
-      "summary_status": "complete",
-      "summary": {
-        "question": "파킨슨병의 자율신경 증상에서 한약이 영역별 증상에 어떤 비교 효과를 보이는지 평가한 연구이다.",
-        "methods": "10개 데이터베이스의 무작위배정시험을 체계적 문헌고찰과 베이지안 네트워크 메타분석으로 통합해 한약 병용과 대조군을 비교했다.",
-        "results": "한약 병용은 전반적 자율신경 증상 총점과 여러 영역 점수를 유의하게 개선했으며, 일부 처방은 영역별 순위가 높게 나타났다.",
-        "clinical_takeaway": "파킨슨병 자율신경 증상에서 한약의 보조적 가능성이 시사되지만, 근거의 질이 낮아 순위 결과는 탐색적으로 해석해야 한다.",
-        "limitations": "대부분의 연구에서 비뚤림 위험 우려가 있었고 근거 확실성이 낮아 결과 해석에 주의가 필요하다.",
-        "pico": {
-          "p": "파킨슨병 환자의 자율신경 기능장애",
-          "i": "기존 도파민 치료에 한국 한약 병용",
-          "c": "기존 도파민 치료 단독 또는 위약 병용",
-          "o": "Scales for Outcomes in Parkinson's Disease-Autonomic Dysfunction의 총점과 영역별 점수"
-        }
-      },
-      "categories": [
-        "수면/정신",
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-43190052",
-      "pmid": "43190052",
-      "doi": "10.2147/DDDT.S642781",
-      "title": "Effects of Panax ginseng and Its Bioactive Constituents on ISO-Induced Myocardial Injury: A Systematic Review.",
-      "journal": "Drug design, development and therapy",
-      "pub_date": "2026-01-01",
-      "authors": "Wang C, Chen J, Weng Y, Hong Q, Lin D, Huang S et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43190052/",
-      "abstract": "Isoproterenol (ISO)-induced myocardial injury is a widely used model of catecholamine-associated cardiac injury but does not fully recapitulate atherothrombotic acute myocardial infarction (AMI). Panax ginseng and its bioactive constituents have shown cardioprotective potential; however, their effects in this model have not been systematically evaluated.\nThis systematic review aimed to synthesize evidence on the cardioprotective effects of Panax ginseng and its bioactive constituents in ISO-induced myocardial injury and summarize potential underlying mechanisms.\nFollowing PRISMA guidelines, we searched PubMed, Scopus, and Web of Science through May 2026. Of 172 records identified, 40 studies met the eligibility criteria. The methodological quality of in vivo studies was assessed using the SYRCLE risk-of-bias tool. Registered clinical trials from the Chinese Clinical Trial Registry (ChiCTR) and International Traditional Medicine Clinical Trial Registry (ITMCTR) were summarized.\nThe included preclinical studies suggest that Panax ginseng and its bioactive constituents may attenuate ISO-induced myocardial injury, improving cardiac function, reducing injury biomarkers and infarct size where assessed, and ameliorating histopathological changes. Interventions included 12 ginsenosides (Rb1, Rg3, Re, Rd, Rb3, Rc, Rg1, Rg2, Rg5, Rh1, Ro, and F2), two sapogenins, ginseng-derived extracts and preparations, RGP1-1, two additional constituents, and six Chinese herbal formulas. Proposed mechanisms involved apoptosis, oxidative stress, inflammation, mitochondrial function and energy metabolism, autophagy, fibrosis, and autonomic nervous function, with pathways including PI3K/Akt, Keap1-Nrf2/HO-1, SIRT3/SOD2, TLR4/NF-κB, NLRP3, AMPK, PINK1/Parkin, and TGF-β1/Smad. Registered trials primarily concerned other cardiovascular conditions; none specifically investigated ginseng-based preparations in ISO-induced myocardial injury.\nPreclinical evidence suggests potential cardioprotective effects through multiple mechanisms. However, methodological heterogeneity and limitations warrant cautious interpretation, and clinical relevance to human ischemic heart disease remains uncertain.",
-      "first_seen": "2026-12-16 08:56:20 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "인삼과 생리활성 성분이 ISO 유도 심근손상에 미치는 영향: 체계적 문헌고찰",
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "evidence_type": "Meta-analysis",
-      "evidence_level": "높음",
-      "clinical_applicability": "높음",
-      "priority": "필독",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "인삼과 그 생리활성 성분이 ISO 유도 심근손상을 완화하는지 평가하고자 했다.",
-        "methods": "PRISMA에 따라 문헌을 검색한 체계적 문헌고찰로, 전임상 연구의 비뚤림 위험을 평가하고 등록 임상시험을 함께 정리했다.",
-        "results": "전임상 연구에서는 인삼과 성분들이 심기능, 손상표지자, 경색 크기와 조직학적 손상을 개선할 가능성이 있었지만, 해당 모델을 직접 평가한 임상시험은 없었다.",
-        "clinical_takeaway": "실험적 근거는 다중 기전을 통한 심장보호 가능성을 시사하지만, 인간 허혈성 심질환에 대한 임상적 의미는 아직 불확실하다.",
-        "limitations": "연구 간 이질성과 방법론적 한계가 있어 결과 해석에 주의가 필요하다.",
-        "pico": {
-          "p": "ISO 유도 심근손상 모델의 전임상 연구와 등록 임상시험",
-          "i": "Panax ginseng과 생리활성 성분",
-          "c": "명확한 정보 없음",
-          "o": "심기능, 손상표지자, 경색 크기, 조직학적 변화"
-        }
-      },
-      "categories": [
-        "수면/정신",
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-43187834",
-      "pmid": "43187834",
-      "doi": "10.1007/s11259-026-11659-6",
-      "title": "Intervention of probiotic-fermented traditional Chinese medicine in the pathogenic mechanisms of weaning diarrhea in piglets.",
-      "journal": "Veterinary research communications",
-      "pub_date": "2026-12-15",
-      "authors": "Wang Z, Zhang Y, Liu H, Shang Z, Liu S, Xu Y et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43187834/",
-      "abstract": "Post-weaning diarrhea (PWD) in piglets is an important problem that impairs piglet health and reduces growth performance. Its occurrence is closely associated with intestinal microbiota dysbiosis, which refers to disruptions in microbial composition, diversity, stability, and functional activity, as well as intestinal barrier dysfunction and enhanced inflammatory responses. In this review, intestinal health refers to the maintenance of intestinal structural integrity, digestive and absorptive capacity, immune homeostasis, and balanced gut microbial composition and function, which together determine the ability of the intestine to maintain physiological functions and resist pathological disturbances. At present, traditional measures such as antibiotics and zinc oxide are mainly used for prevention and control in production. However, their long-term use may lead to bacterial resistance, drug residues, and environmental pollution. With the implementation of antibiotic-reduction policies, the development of safe, efficient, and green alternatives has become increasingly urgent. Traditional Chinese medicine refers to medicinal herbs, herbal formulations, and plant-derived bioactive substances traditionally used for health management and disease prevention. Probiotic-fermented traditional Chinese medicine combines the advantages of traditional Chinese medicine and probiotics, and has attracted increasing attention as a potential alternative to antibiotics. Existing studies have shown that probiotic-fermented traditional Chinese medicine can promote the microbial-mediated degradation and biotransformation of polysaccharides, flavonoids, phenolic acids, and other bioactive components, thereby facilitating the release of active compounds and improving their bioavailability. In addition, probiotic fermentation can generate fermentation-derived metabolites, including organic acids, which may contribute to the regulation of intestinal microecology and host health. These bioactive compounds and metabolites contribute to modulating gut microbial composition and metabolic function by promoting beneficial bacteria, limiting potential pathogens, and altering microbial metabolite profiles, thereby improving intestinal barrier function, reducing pro-inflammatory cytokine expression, and enhancing growth performance. This review focuses on the research progress of probiotic-fermented traditional Chinese medicine in intervening in the pathogenic mechanisms of PWD. It systematically analyzes its mechanisms of action in modulating gut microbial composition and metabolic function, alleviating inflammatory responses, and maintaining intestinal barrier integrity, and summarizes the regulatory effects of probiotics, active components of traditional Chinese medicine, and their fermentation products on intestinal health in piglets. The aim of this review is to provide a reference for the application of probiotic-fermented traditional Chinese medicine in the prevention and control of PWD and as an alternative to antibiotics.",
-      "first_seen": "2026-12-15 14:41:02 UTC",
-      "last_seen": "2026-12-15 14:41:02 UTC",
-      "title_ko": "자돈 이유 후 설사 병태기전에 대한 프로바이오틱 발효 한약의 개입",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "프로바이오틱 발효 한약이 자돈의 이유 후 설사 병태기전과 장 건강에 어떤 영향을 주는지 검토하였다.",
-        "methods": "이유 후 설사와 프로바이오틱 발효 한약의 기전 관련 기존 연구를 종합한 서술적 문헌고찰이다.",
-        "results": "프로바이오틱 발효 한약은 장내 미생물 조성·대사, 염증 반응, 장 장벽 기능에 작용하여 이유 후 설사 개선 가능성을 보였다.",
-        "clinical_takeaway": "항생제 대체 전략으로서 가능성은 있으나, 본고는 동물실험·기전 연구 중심의 고찰이므로 임상 적용 근거는 추가 검증이 필요하다.",
-        "limitations": "원저가 아닌 문헌고찰로서 실제 임상 효과와 안전성을 직접 입증하지 못한다.",
-        "pico": {
-          "p": "이유 후 설사가 있는 자돈",
-          "i": "프로바이오틱 발효 한약",
-          "c": "항생제, 산화아연 또는 무처치",
-          "o": "장내 미생물 균형, 염증 반응, 장 장벽 기능, 성장 성능"
-        }
-      },
-      "categories": [
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-43186071",
-      "pmid": "43186071",
-      "doi": "10.1515/jcim-2026-0099",
-      "title": "Establishment of an erectile dysfunction rat model with excessive cold syndrome in traditional Chinese medicine and the reversal effect of moxibustion.",
-      "journal": "Journal of complementary & integrative medicine",
-      "pub_date": "2026-12-15",
-      "authors": "Siyiti A, Ma Z, Liu W, Wang B, Hou P, Lutifula P et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186071/",
-      "abstract": "In Traditional Chinese Medicine (TCM), excessive exposure to cold or consumption of cold-natured foods may cause stagnation and impair the transformation of kidney essence into kidney qi, potentially leading to erectile dysfunction (ED). Clinical manifestations include low body temperature, pale complexion, lethargy, and metabolic disturbances, collectively termed Excessive Cold Syndrome (Han Zheng). However, experimental evidence linking cold exposure, this syndrome, ED, and moxibustion treatment remains limited.\nThis study investigated whether chronic cold exposure induces Excessive Cold Syndrome and ED in rats, and whether moxibustion can reverse these effects.\nRat models were established through prolonged cold exposure. Erectile function was assessed using mating tests, apomorphine-induced erection tests, and intracavernous pressure/mean arterial pressure (ICP/MAP) measurements. Moxibustion was applied at Guanyuan (CV4) acupoint. Penile tissue fibrosis was evaluated via Masson staining, and protein expression of eNOS, nNOS, ET-1, ANG II, α-SMA, Collagen I/III, TNF-α, TGFβ1, and IL-6 was analyzed by western blot.\nCold-exposed rats exhibited metabolic disturbances, reduced sexual function, decreased ICP/MAP, elevated penile fibrosis, and downregulation of eNOS/nNOS/α-SMA, with upregulation of ET-1/ANG II/Collagen I/Collagen III/TNF-α/TGFβ1/IL-6. Moxibustion significantly improved all parameters, restoring erectile function and molecular balance.\nChronic cold stress induces Excessive Cold Syndrome and ED in rats, and moxibustion effectively reverses these changes, supporting its therapeutic potential for cold-related ED.",
-      "first_seen": "2026-12-15 14:41:02 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "과도한 한증을 동반한 발기부전 쥐 모델의 확립과 뜸의 개선 효과",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "만성 냉자극이 한증과 발기부전을 유발하는지, 그리고 뜸이 이를 되돌릴 수 있는지 평가하였다.",
-        "methods": "쥐에 장기간 냉자극을 가해 모델을 만들고, 교미시험·아포모르핀 유발 발기시험·ICP/MAP 측정과 음경 조직 섬유화 및 관련 단백질 발현을 비교한 실험 연구이다.",
-        "results": "냉노출 쥐는 대사 이상과 성기능 저하, 발기지표 감소, 음경 섬유화 증가를 보였고, 뜸은 이러한 변화와 분자 표지를 유의하게 개선하였다.",
-        "clinical_takeaway": "이 전임상 결과는 한랭 관련 발기부전에 대한 뜸의 가능성을 시사하지만, 사람 대상 근거로 바로 일반화하기에는 이르다.",
-        "limitations": "쥐 실험이어서 임상적 유효성과 안전성을 직접 판단할 수 없다.",
-        "pico": {
-          "p": "냉자극에 노출된 쥐",
-          "i": "관원(CV4) 뜸",
-          "c": "명확한 정보 없음",
-          "o": "발기기능, 음경 섬유화, 관련 단백질 발현"
-        }
-      },
-      "categories": [
-        "침구/전침",
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-42415459",
-      "pmid": "42415459",
-      "doi": "10.32687/0869-866X-2026-34-3-566-571",
-      "title": "[THE TRADITIONAL AND COMPLEMENTARY MEDICINE IN THE PUBLIC HEALTH SYSTEM OF THE RUSSIAN FEDERATION: ANALYSIS OF EVIDENCE BASE AND LEGAL ASPECTS OF INTEGRATION].",
-      "journal": "Problemy sotsial'noi gigieny, zdravookhraneniia i istorii meditsiny",
-      "pub_date": "2026-12-15",
-      "authors": "Zilov VG, Kosmodemyansky LV",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42415459/",
-      "abstract": "The article considers placement of methods of traditional and complementary medicine in the public health system of the Russian Federation, focusing on prevention and management of chronic non-communicable diseases. The analysis of the evidence base on key methods of traditional and complementary medicine (acupuncture, phytotherapy, homeopathy, manual therapy, osteopathy) was carried out, including differentiated estimate of level of evidence for forms of homeopathy based on the latest systematic review of meta-analyses. The legal framework of its application in Russia are explored. The corresponding collisions and barriers are identified. The following proposals concerning integrative health care model are formulated: differentiated register of methods, clinical guidelines, pilot integration into compulsory health insurance system and enhancement of research.",
-      "first_seen": "2026-12-15 14:41:02 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "러시아 연방 공중보건체계에서 전통·보완의학의 근거와 통합의 법적 측면 분석",
-      "publication_types": [
-        "English Abstract",
-        "Journal Article"
-      ],
-      "evidence_type": "Meta-analysis",
-      "evidence_level": "높음",
-      "clinical_applicability": "높음",
-      "priority": "필독",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "러시아 공중보건체계에 전통·보완의학을 어떻게 통합할 수 있는지 근거와 법적 측면을 검토한 연구이다.",
-        "methods": "전침과 한약을 포함한 전통·보완의학 주요 방법의 근거 수준과 러시아의 법적 적용 체계를 문헌적으로 분석한 메타분석이다.",
-        "results": "침구와 식물요법 등 주요 방법의 근거를 검토하고, 통합의료 모델을 위한 등록체계·임상지침·시범적 보험 적용·연구 강화 제안을 도출하였다.",
-        "clinical_takeaway": "전통·보완의학의 공공의료 통합은 근거 수준의 차이와 법적 장벽을 함께 고려해 차등적으로 접근해야 한다.",
-        "limitations": "개별 중재의 효과 크기나 임상결과를 직접 제시하지 않고 법적·제도적 분석에 비중을 둔 점이 한계다.",
-        "pico": {
-          "p": "러시아 공중보건체계에서 만성 비감염성 질환의 예방·관리 대상 인구",
-          "i": "침구, 식물요법, 동종요법, 수기치료, 정골요법 등 전통·보완의학",
-          "c": "명확한 정보 없음",
-          "o": "근거 수준과 통합 가능성, 법적 장벽"
-        }
-      },
-      "categories": [
-        "침구/전침",
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-42415445",
-      "pmid": "42415445",
-      "doi": "10.32687/0869-866X-2026-34-3-561-565",
-      "title": "[THE RESERVES ENHANCING PUBLIC HEALTH].",
-      "journal": "Problemy sotsial'noi gigieny, zdravookhraneniia i istorii meditsiny",
-      "pub_date": "2026-12-15",
-      "authors": "Khabriev RU, Skopintseva ME",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42415445/",
-      "abstract": "In Russia, the population preservation and health promotion are defined as national development goal, and within its framework life expectancy is to increase up to 78 years by 2030. In national normative legal acts considerable attention is paid not only to issues of medical care support but also to importance of making system to maintain and to promote health. In 2025, the WHO adopted the Global strategy of traditional medicine for the period up to 2034. The strategy defines concepts of traditional medicine, complementary medicine and integrative medicine. When considering integrative medicine exactly as comprehensive approach supporting health it is essential to understand whether there are opportunities to improve and to maintain population health. The study permitted to comprehensively analyze indicators both characterizing performance of health care system (financial support and infrastructure conditions) and public health (index of universal health care services coverage; non-communicable disease mortality rate; probability to die at the age from 30 to 70 years from any cardiovascular diseases, cancer, diabetes, or chronic respiratory diseases; and life expectancy at birth) in countries with no application of regulated methods of integrative medicine and in countries with implemented system of integrative medicine. The obtained data testify availability of potential to enhance public health under application of methods of integrative medicine.",
-      "first_seen": "2026-12-15 14:41:02 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "공중보건 증진의 잠재력",
-      "publication_types": [
-        "English Abstract",
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "통합의학 적용 여부가 국가의 공중보건 지표와 관련이 있는지 평가하였다.",
-        "methods": "통합의학 제도 시행 국가와 미시행 국가의 보건의료체계 지표와 공중보건 지표를 비교 분석한 연구이다.",
-        "results": "통합의학 방법 적용 국가에서 공중보건을 향상시킬 잠재력이 있다는 결과가 제시되었다.",
-        "clinical_takeaway": "이 연구는 통합의학과 공중보건 지표의 연관 가능성을 시사하지만, 관찰적 국가 비교이므로 인과로 해석하기는 어렵다.",
-        "limitations": "국가 간 비교 연구로 교란 요인을 충분히 배제하기 어려우며, 통합의학의 효과를 직접 입증하지는 못한다.",
-        "pico": {
-          "p": "통합의학 제도 시행 여부가 다른 국가의 보건의료체계 및 공중보건 지표",
-          "i": "규제된 통합의학 방법의 적용",
-          "c": "규제된 통합의학 방법을 적용하지 않는 국가",
-          "o": "보편적 보건의료서비스 보장지수, 비감염성질환 사망률, 30~70세 조기사망 확률, 출생 시 기대수명"
-        }
-      },
-      "categories": [
-        "대사/비만"
-      ]
-    },
-    {
-      "id": "pmid-43188855",
-      "pmid": "43188855",
-      "doi": "10.1111/jmwh.70208",
-      "title": "Pilot Trial of Auricular Acupuncture for Latent Labor-Related Pain and Anxiety.",
-      "journal": "Journal of midwifery & women's health",
-      "pub_date": "2026-12-14",
-      "authors": "Gregory-Davis K, Knutson J, Tucker R, Austin S, McNeil L, Sigman I et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43188855/",
-      "abstract": "This pilot double-masked randomized controlled trial explored the feasibility of studying a standardized 5-needle protocol (5NP) of auricular acupuncture (AA) effect on pain and anxiety during latent labor in our emergency department.\nParticipants were randomized to receive placebo or AA. Eligibility criteria included Spanish or English speaking, at least 18 years old, term singleton pregnancy, and experiencing latent labor. Individuals randomized to the treatment group received acupuncture with adhesives containing needles in both ears according to the 5NP protocol for 30 minutes. Those randomized to placebo had adhesives without needles placed at the same acupoints. Vital signs and visual analog scale pain and anxiety scores were collected pre- and post-intervention, as well as survey questions regarding the participant's history and treatment experience. The trial was registered with ClinicalTrials.gov as NCT06678893.\nThirty-eight participants were randomized; 19 received acupuncture, 18 received placebo, and 1 withdrew before receiving intervention. The distribution of measured pretreatment characteristics was similar across the intervention and control placebo groups. The masking was effective, with the 2 groups having no statistically significant difference in perception of the trial arm to which they were randomized. Participants reported high treatment satisfaction scores in both placebo and acupuncture groups. The likelihood of trying acupuncture or participating in a study again was high, with no significant difference between groups.\nA double-masked randomized controlled trial on AA in latent labor is feasible and acceptable. We readily achieved planned enrollment numbers with minimal loss to follow-up. Randomization and masking were effective, and the duration of treatment was similar across groups. Moreover, participants reported high satisfaction, an interest in repeating acupuncture, and an interest in participating in research again. These findings suggest that a larger study, powered for efficacy as a primary outcome, would be feasible and acceptable.",
-      "first_seen": "2026-12-15 14:41:02 UTC",
-      "last_seen": "2026-12-19 22:13:07 UTC",
-      "title_ko": "잠복기 분만 관련 통증과 불안을 위한 이개 침술 시범시험",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "RCT",
-      "evidence_level": "높음",
-      "clinical_applicability": "낮음",
-      "priority": "보류",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "잠복기 분만 중 이개 침술이 통증과 불안에 미치는 효과를 평가할 수 있는지 확인하고자 했다.",
-        "methods": "응급실에서 잠복기 분만 산모를 대상으로 위약 대조 이중눈가림 무작위배정 시범시험을 시행했다.",
-        "results": "무작위배정과 눈가림은 잘 유지되었고, 참여 수용성과 만족도가 높아 향후 유효성 평가를 위한 더 큰 연구가 가능함을 보였다.",
-        "clinical_takeaway": "이개 침술은 잠복기 분만에서 실행 가능성과 수용성이 확인된 중재이나, 실제 통증·불안 감소 효과는 본 연구만으로 판단하기 어렵다.",
-        "limitations": "본 연구는 주된 목적이 타당성 평가인 시범시험이어서 유효성 결론을 내리기에는 규모와 설계상 한계가 있다.",
-        "pico": {
-          "p": "잠복기 분만의 성인 임산부",
-          "i": "양측 귀에 5개 침을 사용하는 표준화 이개 침술 30분",
-          "c": "같은 경혈 부위의 비침 위약",
-          "o": "통증과 불안, 수용성 및 눈가림 성공 여부"
-        }
-      },
-      "categories": [
-        "수면/정신",
         "여성질환",
         "침구/전침"
       ]
