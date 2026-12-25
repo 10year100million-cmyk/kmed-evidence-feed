@@ -1,8 +1,132 @@
 {
-  "updated": "2026-12-24 23:29:33 UTC",
+  "updated": "2026-12-25 23:26:52 UTC",
   "total": 50,
   "source": "PubMed (NCBI E-utilities)",
   "papers": [
+    {
+      "id": "pmid-43240988",
+      "pmid": "43240988",
+      "doi": "10.1136/bmjopen-2024-093683corr1",
+      "title": "Correction: Effect of acupuncture on endometrial receptivity in women with thin endometrium: study protocol for a single-centre, randomised, sham-controlled trial.",
+      "journal": "BMJ open",
+      "pub_date": "2026-12-24",
+      "authors": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240988/",
+      "abstract": "",
+      "first_seen": "2026-12-25 23:26:52 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
+      "title_ko": "",
+      "publication_types": [
+        "Journal Article",
+        "Published Erratum"
+      ],
+      "evidence_type": "RCT",
+      "evidence_level": "높음",
+      "clinical_applicability": "낮음",
+      "priority": "보류",
+      "safety_flags": [],
+      "summary_status": "missing",
+      "summary": {
+        "question": "",
+        "methods": "",
+        "results": "",
+        "clinical_takeaway": "",
+        "limitations": "",
+        "pico": {
+          "p": "",
+          "i": "",
+          "c": "",
+          "o": ""
+        }
+      },
+      "categories": [
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43240722",
+      "pmid": "43240722",
+      "doi": "10.1016/j.ctim.2026.103532",
+      "title": "Acupuncture for Improving Autonomic Nervous Function and Sleep Quality in Patients with Insomnia Disorder: A Systematic Review and Meta-Analysis.",
+      "journal": "Complementary therapies in medicine",
+      "pub_date": "2026-12-24",
+      "authors": "Wang C, Yin X, Yin R, Hao Y, Ma M, Sun J et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240722/",
+      "abstract": "Acupuncture is used for insomnia by stimulating acupoints to restore bodily balance, a process closely related to the regulation of sympathetic-parasympathetic activity. However, quantitative evidence regarding its effects on autonomic nervous function in insomnia disorder remains limited. This meta-analysis aimed to assess acupuncture's impacts on heart rate variability (HRV) and subjective sleep quality in patients with insomnia disorder, and to explore commonly used acupoint patterns associated with autonomic modulation.\nRelevant randomized controlled trials (RCTs) were retrieved from eight electronic databases from inception to October 15, 2025. Two reviewers independently screened studies, extracted data, and assessed risk of bias. Meta-analysis was performed using RevMan 5.4 and Stata 17.0 software, while R 4.3.2 software was used for data mining to identify acupoint patterns.\n11 studies involving 762 participants were included. The results showed that acupuncture significantly increased high frequency (HF) (SMD = 0.31, 95% CI: 0.14 to 0.47, p = 0.0002), decreased low frequency (LF) (SMD = -0.51, 95% CI: -0.78 to -0.24, p = 0.0002), and reduced the LF/HF ratio (MD = -0.25, 95% CI: -0.32 to -0.17, p < 0.00001). It also reduced the Pittsburgh Sleep Quality Index (PSQI) score (MD = -1.90, 95% CI: -2.59 to -1.21, p < 0.0001) and Fatigue Scale-14 (FS-14) score (MD = -2.68, 95% CI: -4.24 to -1.12, p = 0.0008), and elevated total effective rate (RR = 1.20, 95% CI: 1.08 to 1.33, p = 0.0008). Subgroup analysis indicated that acupuncture was superior to sham acupuncture in improving HF and reducing the LF/HF ratio. Adverse events were rare with no serious cases reported, and the certainty of evidence ranged from moderate to very low. Data mining identified Shenmen (HT7), Neiguan (PC6), Sanyinjiao (SP6), and Baihui (GV20) as core acupoints.\nAcupuncture may modulate autonomic nervous function and improve subjective sleep quality in patients with insomnia disorder, with a favorable safety profile. However, due to the heterogeneity and methodological limitations of the included studies, more large-sample, high-quality studies are needed to verify the robustness of these conclusions.\nhttps://www.crd.york.ac.uk/PROSPERO/search, identifier CRD420251168134.",
+      "first_seen": "2026-12-25 23:26:52 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
+      "title_ko": "불면장애 환자에서 자율신경 기능과 수면의 질 개선을 위한 침 치료: 체계적 문헌고찰 및 메타분석",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_type": "Meta-analysis",
+      "evidence_level": "높음",
+      "clinical_applicability": "높음",
+      "priority": "필독",
+      "safety_flags": [
+        "adverse",
+        "safety"
+      ],
+      "summary_status": "complete",
+      "summary": {
+        "question": "불면장애 환자에서 침 치료가 자율신경 기능과 주관적 수면의 질을 개선하는지 평가한 연구이다.",
+        "methods": "8개 데이터베이스의 RCT를 체계적으로 검색해 11개 연구, 762명을 포함한 메타분석과 혈위 패턴 분석을 시행하였다.",
+        "results": "침 치료는 HF를 증가시키고 LF 및 LF/HF 비를 감소시켰으며 PSQI와 FS-14 점수도 낮추었고, 이상반응은 드물고 중대한 사례는 보고되지 않았다.",
+        "clinical_takeaway": "불면장애에서 침 치료는 자율신경 지표와 주관적 수면 지표 개선 가능성이 있으나, 근거의 확실성이 제한적이어서 임상 적용 시 해석에 주의가 필요하다.",
+        "limitations": "포함 연구의 이질성과 방법론적 한계로 인해 결론의 견고성이 낮거나 중등도에 그쳤다.",
+        "pico": {
+          "p": "불면장애 환자",
+          "i": "침 치료",
+          "c": "가짜침 또는 기타 대조 중 명확한 정보 없음",
+          "o": "HRV 지표와 주관적 수면의 질(PSQI), 피로도(FS-14), 이상반응"
+        }
+      },
+      "categories": [
+        "수면/정신",
+        "침구/전침"
+      ]
+    },
+    {
+      "id": "pmid-43241521",
+      "pmid": "43241521",
+      "doi": "10.1097/WNR.0000000000002331",
+      "title": "Bloodletting at twelve hand-well points attenuates traumatic brain injury by inhibiting ferroptosis via activation of the Janus kinase 2/signal transducer and activator of transcription 3 pathway.",
+      "journal": "Neuroreport",
+      "pub_date": "2026-12-18",
+      "authors": "Zhou Z, Wang G, Li T, Wang Y, Qin S, Li X et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241521/",
+      "abstract": "Traumatic brain injury (TBI) is the major cause of death and disability in the world now, but there are few effective treatments. Bloodletting at twelve hand-well points (BL), a traditional Chinese medicine therapeutic method, has shown protective effects in various neurological disorders, but its mechanism remains unclear. Here, we investigated whether BL attenuates TBI by modulating ferroptosis and explored the involvement of Janus kinase 2 (JAK2)/signal transducer and activator of transcription 3 (STAT3) signaling.\nAdult male Sprague-Dawley rats were subjected to controlled cortical impact-induced TBI and treated with BL, the ferroptosis inhibitor ferrostatin-1 (Fer-1) or the STAT3 inhibitor Stattic. Neurological function was assessed by the modified neurological severity score, brain water content, and Morris water maze. Ferroptosis was evaluated by Perls' Prussian blue staining. ELISA was used for malondialdehyde (MDA), glutathione (GSH), and superoxide dismutase (SOD) detection. Signaling pathways were screened using a protein chip array and validated by Western blot.\nBL treatment significantly improved neurological deficits, reduced brain edema, and attenuated neuronal loss in TBI rats, with effects comparable with those of Fer-1. BL inhibited TBI-induced ferroptosis, as evidenced by reduced iron deposition, decreased MDA, restored GSH and SOD, and normalized expression of transferrin receptor, divalent metal transporter 1, ferroportin, and ferritin heavy chain. Mechanistically, BL activated JAK2/STAT3 signaling, and pharmacological inhibition of STAT3 with Stattic reversed both the neuroprotective and anti-ferroptotic effects of BL.\nThis study shows that BL therapy can provide neuroprotection after TBI by inhibiting ferroptosis via the JAK2/STAT3 pathway, offering a mechanism for this ancient acupuncture to offer protection and thus proposing a new therapeutic approach for TBI.",
+      "first_seen": "2026-12-25 23:26:52 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
+      "title_ko": "열두 개의 수혈점 사혈이 JAK2/STAT3 경로 활성화를 통해 페롭토시스를 억제하여 외상성 뇌손상을 완화한다",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_type": "Clinical study",
+      "evidence_level": "중간",
+      "clinical_applicability": "보통",
+      "priority": "참고",
+      "safety_flags": [],
+      "summary_status": "complete",
+      "summary": {
+        "question": "열두 개의 수혈점 사혈이 외상성 뇌손상에서 페롭토시스를 억제해 신경보호 효과를 나타내는지와 JAK2/STAT3 경로가 관여하는지가 연구 질문이다.",
+        "methods": "성체 수컷 랫드의 제어 피질 충격성 외상성 뇌손상 모델에서 사혈, ferrostatin-1, STAT3 억제제를 적용하고 신경기능, 뇌부종, 철 침착 및 관련 생화학·신호전달 지표를 평가한 실험연구다.",
+        "results": "사혈은 외상성 뇌손상 후 신경학적 결손과 뇌부종, 신경세포 소실을 줄였고 페롭토시스를 억제했으며, STAT3 억제 시 이러한 효과가 소실되었다.",
+        "clinical_takeaway": "이 연구는 침구 자극이 전임상 외상성 뇌손상에서 철의존성 세포사멸 조절과 연관될 수 있음을 시사하지만, 임상 적용은 추가 검증이 필요하다.",
+        "limitations": "랫드 기반 전임상 연구로 인간 환자에서의 효과와 안전성은 확인되지 않았다.",
+        "pico": {
+          "p": "제어 피질 충격성 외상성 뇌손상을 유도한 성체 수컷 랫드",
+          "i": "열두 개의 손끝 혈위 사혈",
+          "c": "ferrostatin-1 또는 STAT3 억제제 조건과 비교한 대조 조건",
+          "o": "신경기능, 뇌부종, 철 침착, 페롭토시스 관련 지표"
+        }
+      },
+      "categories": [
+        "침구/전침",
+        "한약/본초"
+      ]
+    },
     {
       "id": "pmid-43192755",
       "pmid": "43192755",
@@ -14,7 +138,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43192755/",
       "abstract": "Zuojin Wan (ZJW), a classical traditional Chinese medicine (TCM) formula composed of Coptidis Rhizoma and Evodiae Fructus, has long been prescribed for gastrointestinal disorders. Although accumulating evidence supports its efficacy in experimental ulcerative colitis (UC), the systemically exposed constituents, molecular targets, and integrated regulatory networks coupling inflammation, lipid metabolism, gut microbiota, and mucosal repair remain inadequately defined.\nThis study aimed to characterize the pharmacological basis and potential multi-dimensional regulatory mechanisms of ZJW in experimental UC, with particular emphasis on its circulating constituents and their associations with host inflammatory lipid metabolism, intestinal barrier integrity, and microbiota homeostasis.\nA dextran sulfate sodium (DSS)-induced rat model of UC was established to evaluate the therapeutic effects of ZJW. Pharmacochemical analysis, network pharmacology, and integrated transcriptomic, proteomic, metabolomic, and metagenomic analyses were performed to identify potential regulatory mechanisms. Key findings were further investigated using molecular docking, surface plasmon resonance (SPR), enzyme activity assays, and molecular biological experiments. Clinical cohort data were analyzed to evaluate the relevance of the identified molecular signatures.\nZJW ameliorated DSS-induced experimental UC, with significant dose-related trends in colon length and inflammatory cytokines (Jonckheere-Terpstra test, q < 0.05). All ZJW-treated groups showed alleviation of mucosal injury, mucin depletion, and inflammatory infiltration. UHPLC-MS/MS identified 666 constituents in ZJW, of which 16 were detected in serum. Integrated network pharmacology and multi-omics analyses prioritized Phospholipase A2 group IIA (PLA2G2A) as a candidate molecular node associated with inflammatory lipid metabolism, with phospholipid and lysophospholipid alterations partially reversed by ZJW. SPR analysis demonstrated that coptisine and rutaevin bound to recombinant PLA2G2A, with apparent dissociation constants (KD) of 4.75 and 6.68 μM, respectively, while enzyme activity assays supported the inhibitory effect of ZJW on sPLA2-IIA activity. These effects were accompanied by reduced NF-κB activation. In parallel, ZJW enhanced Rap1/ERK-associated mucosal repair, with the p-ERK/ERK ratio reaching 3.68- and 10.08-fold of the model group level in the low- and high-dose groups, respectively. Metagenomic analysis revealed partial restoration of DSS-associated gut microbial dysbiosis. Furthermore, a six-gene diagnostic model comprising PLA2G2A, TJP1, CDH1, RAP1A, MAPK1, and MAPK3 achieved an AUC of 0.968 in the validation cohort.\nZJW ameliorates experimental UC through coordinated regulation of PLA2G2A-associated inflammatory lipid metabolism and Rap1/ERK-associated mucosal repair, accompanied by partial restoration of gut microbial homeostasis. SPR and enzyme activity assays provide additional evidence for the interaction of selected circulating constituents with PLA2G2A and the modulation of sPLA2-IIA activity. However, direct target engagement in vivo and the causal relationships among host inflammatory responses, lipid metabolism, and gut microbiota remain to be established.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "좌금환이 PLA2G2A 관련 염증성 지질대사와 점막 복구를 조절해 궤양성 대장염을 완화한다는 통합 다중오믹스 연구",
       "publication_types": [
         "Journal Article"
@@ -55,7 +179,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43186863/",
       "abstract": "Astragalus membranaceus (Fisch.) Bunge (Huangqi) has long been used in traditional Chinese medicine to reinforce \"healthy qi\" and support resistance to disease. This traditional use provides an ethnopharmacological basis for investigating host-directed interventions against viral infections.\nThis review critically evaluates the antiviral, immunomodulatory, anti-inflammatory, and vaccine-adjuvant evidence for Astragalus polysaccharides (APS), astragaloside IV (AS-IV), and flavonoids, with emphasis on evidence level, preparation standardization, and translational limitations.\nA structured narrative search of PubMed, Web of Science, and CNKI was conducted for records available through September 2026. Evidence was evaluated by experimental level, preparation type, and whether effects represented direct antiviral activity, host-mediated activity, or tissue protection.\nAstragalus contains multiple bioactive constituents, among which polysaccharides, astragaloside IV, and flavonoids exert prominent antiviral and immunoregulatory effects. Their underlying mechanisms include inhibiting viral replication, regulating host immune responses, modulating virus-induced inflammation and apoptosis, and mediating host-related signaling pathways.\nCurrent evidence supports distinct preclinical antiviral and host-modulatory activities of Astragalus constituents rather than an established clinically effective multi-target antiviral system. Future studies should prioritize standardized preparations, pharmacokinetics, causal target validation, safety assessment, and well-designed human studies.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "황기와 그 생리활성 성분: 바이러스 감염과 관련 염증에 대한 유망한 다중 표적 전략",
       "publication_types": [
         "Journal Article",
@@ -97,7 +221,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180036/",
       "abstract": "Cough variant asthma (CVA) is a common pediatric respiratory disease with limited safe therapeutic options. Huanglong Cough Oral Liquid (HL) is a clinically effective and safe traditional Chinese medicine formula for pediatric CVA treatment. In this study, we performed chemical characterization of HL constituents to clarify its material basis, while the precise molecular mechanism underlying its anti-CVA action remains poorly defined. TRPA1, implicated in cough hypersensitivity, was identified by transcriptome screening as a candidate target of HL.\nTo determine whether HL attenuates CVA-related inflammation through a TRPA1-dependent mechanism, and whether TRPA1 is required for the effects observed.\nPharmacological evaluation, calcium imaging, molecular docking, and TRPA1-knockout (TRPA1-KO) assays were performed. Wild-type (WT) and TRPA1-KO mice were subjected to ovalbumin sensitization and cinnamaldehyde challenge to establish CVA models. HL was administered orally, with the TRPA1 antagonist HC-030031 as positive control and the agonist AITC for target verification. Airway hyperresponsiveness, pulmonary histopathology, BALF inflammatory cells and cytokines, and TRPA1/TRPV1/CGRP/SP levels were assessed. Calcium imaging measured agonist-evoked Ca2+ influx, and molecular docking provided exploratory predictions of ligand poses.\nHL attenuated OVA-CA-induced increases in TRPA1, CGRP and SP immunoreactivity, reduced mustard oil-evoked Ca2+ influx, and attenuated airway hyperresponsiveness as assessed by Penh in WT mice. Co-administration of AITC partially attenuated these effects, consistent with TRPA1 dependence. HL did not affect TRPV1 levels or capsaicin-evoked Ca2+ influx. No such effects were observed in TRPA1-KO mice, indicating that TRPA1 is required. Docking predicted poses for several HL components within the ligand-binding pocket; these results are exploratory.\nHL attenuates allergic airway inflammation and airway hyperresponsiveness in the CVA model examined, and these effects require TRPA1, as shown by their absence in TRPA1-KO mice and by the partial attenuation produced by AITC.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "황룡 기침 경구액이 TRPA1 연관 신호를 통해 기침변이형 천식 마우스 모델의 알레르기성 기도 염증을 완화한다",
       "publication_types": [
         "Journal Article"
@@ -136,7 +260,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180035/",
       "abstract": "Shoutai Wan (STW), a traditional Chinese medicine formula first documented in Records of Traditional Chinese and Western Medicine in Combination (late Qing Dynasty), was originally indicated for recurrent spontaneous abortion (RSA) and embodies the therapeutic principle of tonifying the kidney and securing the Chong to prevent miscarriage. Modern pharmacological and clinical evidence has substantiated its efficacy in treating threatened miscarriage (TM) and RSA; nevertheless, the molecular basis for its pregnancy-protective effects remains poorly understood.\nThis study aimed to investigate whether STW promotes trophoblast invasion through the Wnt/β-catenin signaling pathway and LDHA-mediated glycolysis, thereby elucidating the molecular mechanism underlying its pregnancy-protective effect in TM with kidney deficiency pattern.\nA TM mouse model with kidney deficiency pattern was established by hydrocortisone combined with mifepristone. Placental tissues were collected on gestational day 14 for HE staining to assess histopathological changes. The expression of Wnt/β-catenin pathway components, MMP2/9, and TIMP1/2 was detected by Western blot, qRT-PCR, and immunohistochemistry. In vitro, HTR-8/SVneo trophoblast cells were treated with STW-containing serum with or without XAV-939 (Wnt inhibitor), 2-DG (glycolysis inhibitor), or LDHA knockdown. The same markers were assessed by Western blot and qRT-PCR, and cell migration, invasion, and lactate production were evaluated.\nSTW restored placental trilaminar architecture and the integrity of the decidua-trophoblast interface in TM mice. In vivo, STW activated the Wnt/β-catenin pathway, as evidenced by increased Wnt1, β-catenin, and c-Myc expression, and modulated the expression of invasion-related factors MMP2/9 and TIMP1/2. These molecular changes were recapitulated in HTR-8/SVneo cells, where STW also enhanced migration and invasion and increased lactate production. The Wnt inhibitor XAV-939 blocked STW-induced trophoblast migration and invasion, implicating the involvement of Wnt/β-catenin signaling. Similarly, both 2-DG treatment and LDHA knockdown abolished STW-induced migration and invasion while reversing the changes in Wnt pathway proteins. Importantly, exogenous lactate restored both Wnt/β-catenin activation and trophoblast invasion in the presence of 2-DG, indicating that glycolysis is required for STW-induced Wnt signaling.\nSTW promotes trophoblast invasion through coordinated activation of the Wnt/β-catenin pathway and LDHA-mediated glycolysis. The Wnt signaling is glycolysis-dependent, which may represent one mechanism underlying its protective effect against TM with kidney deficiency pattern. These findings suggest that glycolysis-dependent Wnt signaling may serve as a potential therapeutic target for TM.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "소태환이 Wnt/β-카테닌 신호와 해당과정을 통해 영양막 침윤을 촉진해 신허형 위협유산을 완화한다",
       "publication_types": [
         "Journal Article"
@@ -176,7 +300,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180034/",
       "abstract": "Gegen Qinlian Decoction (GQD) was first recorded in Treatise on Febrile Diseases. Its classical indication is diarrhea with inward invasion of pathogenic heat, arising when interior heat develops in the presence of an unresolved exterior pattern. The original dosage is recorded as half a jin of Puerariae lobatae radix, two liang of Glycyrrhizae radix et rhizoma and three liang each of Scutellariae radix and Coptidis rhizoma (Han dynasty measures). Modern clinical evidence indicates that GQD combined with aminosalicylates improves clinical response, symptoms, and inflammatory markers in UC. However, the material basis and mechanism by which this decoction reduces peptidyl arginine deiminase 4 (PAD4)-mediated citrullination remain insufficiently elucidated.\nTo screen small-molecule compounds from the clinically effective GQD that inhibit PAD4 enzyme activity and to confirm their efficacy and mechanism in alleviating UC.\nIn this study, a Padi4-/- mouse model of UC was established to verify the association between PAD4-mediated citrullination and UC. Monomeric compounds in GQD inhibiting PAD4 activity were screened based on the traditional Chinese medicine systems pharmacology database and analysis platform (TCMSP) database. The virtual screening results were validated by molecular dynamics simulation, surface plasmon resonance (SPR), and live-cell dynamic fluorescence imaging. Furthermore, an acute UC mouse model was established. Through intervention with the PAD4 inhibitor GSK484 and acefylline activator reversal experiments, body weight changes, thymus index, spleen index, inflammatory cytokine levels, citrullinated protein expression, and B cell activation levels were measured to confirm the mechanism by which the small-molecule compound alleviates UC.\nPadi4-/- significantly reduced citrullinated protein levels and inhibited B cell activation to alleviate UC. The small molecule glabridin (from Glycyrrhizae radix et rhizoma) obtained by virtual screening significantly inhibited PAD4 enzyme activity, and molecular dynamics (MD) simulation suggested that it may bind to VAL469 and HIS640 residues of PAD4. PAD activator reversal experiments showed that acefylline attenuated the inhibitory effects of glabridin on citrullinated proteins and B cell activation, thereby weakening its alleviation of UC.\nGlabridin alleviates UC inflammation by inhibiting PAD4-mediated citrullination and reducing B cell activation.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "감초 유래 글라브리딘이 PAD4를 표적으로 하여 단백질 시트룰린화를 억제하고 B세포 활성화를 줄여 궤양성 대장염을 완화한다",
       "publication_types": [
         "Journal Article"
@@ -216,7 +340,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180033/",
       "abstract": "Realgar (As4S4, xionghuang) and arsenic trioxide (As2O3, pishuang) are arsenic-containing mineral medicines with a long history in traditional Chinese medicine; As2O3 is now standard therapy for acute promyelocytic leukemia. Both have narrow therapeutic windows, and hepatotoxicity limits their clinical use. Because realgar is biotransformed to trivalent arsenic, arsenic methylation capacity may determine individual susceptibility to their hepatic adverse effects.\nThis study investigated whether AS3MT, the rate-limiting enzyme in arsenic methylation, governs susceptibility to As2O3-induced nonalcoholic steatohepatitis (NASH) and explored the underlying mechanisms.\nWild-type C57BL/6 mice received graded As2O3 doses for 28 days, and As3mt-knockout (As3mt-/-) and wild-type mice were compared under genotype-adjusted doses. Liver injury, lipid metabolism, oxidative stress, inflammation, and arsenic speciation were assessed with 4D-DIA proteomics and untargeted metabolomics. Hepatobiliary organoids from both genotypes provided ex vivo validation.\nAs2O3 caused dose-dependent hepatotoxicity with steatosis, oxidative stress, mitochondrial damage, and inflammation; multi-omics identified lipid metabolism as the most perturbed pathway. As3mt deficiency increased hepatic inorganic arsenic, reduced methylated metabolites, and aggravated steatosis, mitochondrial injury, oxidative stress, and inflammation. Mechanistically, As3mt deficiency suppressed AdipoR1-PPARα-mediated fatty acid oxidation and disrupted Nrf2/Mfn2-dependent antioxidant and mitochondrial homeostasis. Nuclear Nrf2 accumulated despite decreased Nrf2 mRNA, suggesting post-transcriptional activation that was insufficient to restore redox balance. Organoids reproduced the genotype-dependent susceptibility.\nAS3MT-dependent methylation capacity shapes susceptibility to As2O3-induced steatohepatitis. Dual disruption of AdipoR1/PPARα and Nrf2/Mfn2 provides a mechanistic basis for individualized safety monitoring of arsenic-containing mineral medicines.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "AS3MT 결핍은 AdipoR1/PPARα 및 Nrf2/Mfn2 경로의 이중 교란을 통해 아비산 삼산화물 유발 비알코올성 지방간염을 악화시킨다",
       "publication_types": [
         "Journal Article"
@@ -261,7 +385,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180032/",
       "abstract": "In traditional Chinese medicine, obstruction of the collaterals by phlegm and blood stasis (tán yū zǔ luò) is regarded as the principal pathogenic mechanism of chronic cerebral ischemia (CCI). Gut microbiota dysbiosis, metabolic disturbances, and ferroptosis may contribute to CCI-related cognitive impairment. Osmanthus fragrans flowers are traditionally considered to resolve phlegm (huà tán) and eliminate blood stasis (xiāo yū) and are rich in phenylethanoid glycosides (PhGs) with antioxidant and neuroprotective activities. However, their effects on CCI-related cognitive impairment and the potential underlying mechanisms remain unclear.\nTo evaluate the ameliorative effects of O. fragrans flower ethanol extract (OFE) on CCI-induced cognitive impairment and explore the associations between these effects and changes in the gut microbiota, metabolism, and ferroptosis.\nA CCI mouse model was established by right unilateral common carotid artery occlusion (rUCCAO). Behavioral assessments, cerebral blood flow measurements, and histopathological examinations were performed to evaluate the neuroprotective effects of OFE, and changes in oxidative stress and iron metabolism were assessed. 16S rRNA sequencing, untargeted metabolomics, Mendelian randomization (MR), and bioinformatics analyses were integrated to screen for key gut microbial taxa, differential metabolites, and ferroptosis-related targets. Western blotting (WB) and immunofluorescence staining were used to assess the expression of ferroptosis-related proteins.\nOFE significantly ameliorated cognitive impairment, cerebral hypoperfusion, and brain tissue injury in CCI mice, while attenuating oxidative stress and iron metabolism disturbances. Integrated analyses of 16S rRNA sequencing, untargeted metabolomics, and MR indicated that CCI was accompanied by gut microbiota dysbiosis and metabolic disturbances. OFE treatment reversed these alterations. Bioinformatics analyses, together with WB and immunofluorescence results, suggested that the protective effects of OFE against CCI may be associated with the regulation of ferroptosis-related processes, including iron homeostasis, xCT/GSH/GPX4-mediated antioxidant defense, and lipid peroxidation.\nOFE ameliorates CCI-related cognitive impairment, and this effect is associated with gut microbiota remodeling, alterations in bile acid- and glutathione-related metabolic profiles, and the inhibition of ferroptosis.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "목서꽃(Osmanthus fragrans) 에탄올 추출물이 만성 뇌허혈 관련 인지장애를 개선하며, 장내미생물·대사·페로프토시스와 연관됨",
       "publication_types": [
         "Journal Article"
@@ -300,7 +424,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172529/",
       "abstract": "Buzhong Tiaogan Decoction is an empirical traditional Chinese medicine formula that has been used in the management of colorectal cancer liver metastasis (CRLM) in clinical practice. However, its potential effects on gut microbial and metabolic profiles in CRLM require further investigation.\nTo determine whether Buzhong Tiaogan Decoction combined with chemotherapy modulates the gut microbiota and fecal metabolome, thereby alleviating colorectal liver metastasis via the gut-liver axis in mice.\nA mouse CRLM model was established and treated with chemotherapy alone or combined with Buzhong Tiaogan Decoction. Fecal microbiota were analyzed by 2bRAD-M sequencing, and fecal metabolites were profiled using untargeted LC-MS. Microbiota-metabolite correlations were assessed, and fecal microbiota transplantation was performed to evaluate microbiota-mediated effects.\nBuzhong Tiaogan Decoction combined with chemotherapy reshaped fecal microbial composition and functional potential compared with chemotherapy alone, with changes in differential taxa at the genus and species levels and enhanced carbohydrate metabolism-related functions. Metabolomics revealed distinct metabolic profiles, with differential metabolites mainly enriched in lipid metabolism, tryptophan metabolism, glutathione metabolism, and ABC transporter pathways. Correlation analysis indicated altered associations between key bacterial taxa and host metabolites. Fecal microbiota transplantation using Buzhong Tiaogan Decoction-associated donor microbiota reduced liver metastatic burden and improved the colonic mucus barrier in recipient mice.\nBuzhong Tiaogan Decoction may exert adjuvant anti-CRLM effects by remodeling gut microbiota, fecal metabolism, and microbiota-metabolite interactions, thereby improving the gut-liver axis-related microenvironment.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "부중조간탕이 장-간 축을 통해 대장암 간전이를 완화하는지에 대한 마우스 통합 장내미생물군-대사체 분석",
       "publication_types": [
         "Journal Article"
@@ -341,7 +465,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166810/",
       "abstract": "Kai-Xin-San (KXS) is a traditional Chinese medicine formula used to treat cognitive and emotional disorders. The neuroprotective mechanism of KXS in Alzheimer's disease (AD), especially its effect on mitochondrial dysfunction in microglia, remains unclear at present.\nThis study aimed to investigate whether KXS could improve the pathological features of AD by inhibiting serum/glucocorticoid regulated kinase 1 (SGK1) and regulating PINK1/Parkin-mediated mitophagy.\nAβ1-42 induced BV2 microglia cells were used to establish the AD cell model. Mitochondrial function was evaluated by reactive oxygen species (ROS), mitochondrial membrane potential (MMP), mitochondrial superoxide (MitoSOX), and mitophagy flux after KXS-medicated serum treatment. Neuroprotection was assessed in the BV2/HT22 co-culture system. RNA sequencing identified SGK1 as a key target. SGK1-PINK1 interaction was verified by silencing SGK1, overexpression and co-immunoprecipitation. APP/PS1 mice were treated with KXS with or without SGK1-IN-4. Spatial memory was assessed by the Morris water maze. Hippocampal mitochondrial structure and autophagosome were observed by transmission electron microscopy, and Aβ plaques by immunohistochemistry. Western blot was used to detect the expression of PINK1/Parkin and SGK1 related proteins.\nKXS-medicated serum could restore MMP in BV2 microglia induced by Aβ1-42, reduce ROS and MitoSOX, promote mitophagy, and inhibit NLRP3 inflammasome activation and neuronal apoptosis. Silencing SGK1 mimicked the therapeutic effect of KXS, whereas overexpression of SGK1 blocked these improvement effects. Co-immunoprecipitation showed that SGK1 and PINK1 were present in the same protein complex, indicating an association. In APP/PS1 mice, KXS improved spatial memory, reduced hippocampal Aβ plaque deposition, and reduced neuronal apoptosis. SGK1-IN-4 plus KXS showed no additional benefit over SGK1-IN-4 alone, consistent with KXS acting partly through SGK1 inhibition.\nKXS exerts neuroprotective effects in AD by inhibiting SGK1 and activating PINK1/parkin mediated mitophagy, suggesting that SGK1 may be a potential AD therapeutic target.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "개심산은 SGK1 및 PINK1/Parkin 매개 미토파지를 통해 알츠하이머병의 미토콘드리아 기능장애를 개선한다",
       "publication_types": [
         "Journal Article"
@@ -382,7 +506,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166809/",
       "abstract": "Jitou Huangjing, derived from Polygonatum sibiricum Red. and used as Polygonati Rhizoma (PR) in traditional Chinese medicine, has long been applied as an edible medicinal herb for tonifying Qi, nourishing Yin and moistening the lung. However, the small-molecule basis and disease-relevant mechanisms underlying its potential effects on pulmonary fibrosis remain unclear.\nThis study aimed to prioritize candidate compounds from PR and investigate their potential anti-fibrotic effects using integrated metabolomics, network pharmacology, transcriptomic analyses and experimental evaluation.\nPR constituents were characterized by untargeted liquid chromatography-tandem mass spectrometry (LC-MS/MS) metabolomics and integrated with TCMSP-derived active compounds screened by oral bioavailability and drug-likeness. Compound-related targets were collected from Traditional Chinese Medicine Systems Pharmacology Database and Analysis Platform (TCMSP) and intersected with pulmonary fibrosis-associated genes from public disease databases. Bulk RNA sequencing (RNA-seq) dataset GSE213001 was used for differential expression analysis, weighted gene co-expression network analysis (WGCNA), pathway activity analysis, immune-stromal signature scoring and machine learning-based hub gene screening. Additional analyses included protein-protein interaction (PPI) network analysis, single-cell RNA-seq analysis using GSE122960 and molecular docking. Male C57BL/6 mice were randomly assigned to the normal, bleomycin, pirfenidone, luteolin, and naringenin groups. Except for the normal group, which received an equal volume of saline via intratracheal instillation, all other groups received a single intratracheal instillation of bleomycin (5 mg/kg) to establish a pulmonary fibrosis model. Hematoxylin and eosin (HE) and MASSON trichrome staining were performed to evaluate histopathological alterations and collagen deposition in lung tissues. Assay kits, RT-qPCR, and WB were used to measure inflammation- and fibrosis-related markers. Luteolin and naringenin also were selected for validation in TGF-β1-stimulated HFL1 cells using CCK-8, wound-healing, RT-qPCR and Western blotting assays. T0901317, a liver X receptor (LXR) agonist, was used to examine whether LXR activation altered the cellular effects of luteolin and naringenin.\nA total of 42 candidate active compounds and 186 compound-related Gene Symbols were obtained from PR, yielding 182 common PR-pulmonary fibrosis targets. Transcriptomic analysis identified 2315 differentially expressed genes in idiopathic pulmonary fibrosis (IPF), and WGCNA mapped 63 common targets to IPF-associated modules. A multi-evidence scoring approach based on transcriptomic and network features prioritized 12 core candidate targets, including MMP2, MMP1, HMGCR and FASN. Enrichment analyses linked these targets to extracellular matrix remodeling, TGF-β signaling, IL-17 signaling, inflammatory regulation and lipid metabolism. Luteolin and naringenin were prioritized as candidate compounds putatively annotated in PR, and molecular docking predicted potential interactions with FASN, TNF-α and HMGCR. Compared with the normal group, mice in the bleomycin group exhibited marked lung tissue damage, accompanied by increased inflammatory cell infiltration and collagen deposition, as well as significantly elevated levels of inflammatory markers (IL-6 and TNF-α) and fibrosis-related markers (HYP, α-SMA, TGF-β1, and vimentin). Treatment with luteolin and naringenin ameliorated lung histopathological injury and reduced collagen deposition and inflammatory cytokine levels. In HFL1 cells, both compounds reduced TGF-β1-induced cell viability, migration and mRNA expression of ACTA2, COL1A1, COL3A1, FN1, FASN and HMGCR. Western blotting confirmed decreased protein expression of α-SMA, COL1A1, FASN and FN1. Co-treatment with T0901317 partially attenuated the effects of luteolin and naringenin on the measured cell viability and gene-expression outcomes.\nLuteolin and naringenin, prioritized as candidate compounds putatively annotated in Jitou Huangjing, attenuated fibrotic responses in TGF-β1-stimulated human lung fibroblasts and bleomycin-treated mice, accompanied by reduced FASN expression.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "폴리고나티 리조마의 후보 플라보노이드에 대한 멀티오믹스 우선순위화: FASN 감소와 관련된 루테올린과 나린게닌의 항섬유화 효과",
       "publication_types": [
         "Journal Article"
@@ -424,7 +548,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166807/",
       "abstract": "Huanglian-Wendan decoction (HLWDD) is a classical traditional Chinese medicine (TCM) prescription derived from Liu Yin Tiao Bian, traditionally used to treat disorders characterized by phlegm-heat and disturbance of the gallbladder, particularly symptoms such as insomnia, anxiety, palpitations, and mental restlessness. In contemporary clinical practice, HLWDD has been increasingly applied to metabolic and neuropsychiatric disorders, while pharmacological studies have demonstrated its anti-inflammatory, metabolic-regulatory, and neuroprotective effects. Given the close interplay between metabolic dysfunction and neuropsychiatric abnormalities in obesity-related depression (ORD), HLWDD may represent a promising therapeutic strategy. However, the mechanisms by which HLWDD ameliorates obesity-related depression, particularly those linking peripheral metabolic dysfunction to central immune dysregulation, remain largely unclear.\nTo investigate the therapeutic effects of HLWDD on ORD and elucidate its underlying cross-organ immunometabolic mechanism and bioactive constituent-target relationship.\nA high-fat diet (HFD) -induced mouse model of ORD was established to evaluate the therapeutic effects of HLWDD through behavioral, metabolic, histopathological, immunological, and transcriptomic analyses. Transcriptomic profiles of adipose tissue and the hippocampus were integrated to identify convergent molecular alterations. UPLC-Q-TOF/MS, molecular docking, cellular thermal shift assay (CETSA), and surface plasmon resonance (SPR) were used to characterize circulating constituents and investigate compound-target interactions. Mechanistic validation was further performed in LPS-stimulated BV2 microglia and a BV2/HT-22 co-culture system.\nHLWDD ameliorated metabolic dysfunction and depression-like behaviors in HFD-induced obese mice and modulated immune phenotypes in both adipose tissue and the hippocampus. Cross-tissue transcriptomic analyses revealed convergent alterations in ErbB signaling, leading to the identification of ErbB4 as a candidate immunometabolic regulatory node. Glycyrrhizic acid (GA), identified as a circulating constituent of HLWDD, directly interacted with ErbB4, as supported by CETSA and SPR (KD = 4.59 μM). Functional studies further showed that GA modulated ErbB4/Akt/STAT3 signaling, suppressed pro-inflammatory microglial polarization and neuroinflammation, and protected neuronal structural integrity, whereas dacomitinib (Dac) co-treatment appeared to attenuate these effects in vitro.\nHLWDD alleviates metabolic dysfunction and depression-like behaviors in HFD-induced obese mice, accompanied by changes in ErbB4 signaling and immunometabolic responses. The identification and experimental validation of the GA-ErbB4 interaction and the in vitro effects of GA provide a basis for further investigation of its contribution to the pharmacological actions of HLWDD.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "황련온담탕이 HFD 유도 비만 마우스의 우울 유사 행동을 ErbB4 신호와 면역대사 조절 변화와 함께 완화한다",
       "publication_types": [
         "Journal Article"
@@ -467,7 +591,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166802/",
       "abstract": "Jiuwei Yinao Granules (JWYN), a marketed proprietary nine-herb Chinese medicinal product derived from the Kaixin San recorded in the Qianjin Yaofang for forgetfulness, is clinically indicated for vascular dementia (VaD) in China. Nevertheless, its phytochemical profile and the specific quality markers (Q-markers) underlying its neuroprotective activity remain undefined.\nTo identify the neuroprotective Q-markers of JWYN by integrating brain-penetrating component screening with uniform-design-based combination deconvolution.\nA chemistry-to-exposure-to-effect triple-strategy was implemented, comprising comprehensive UPLC-HRMS chemical profiling, brain-penetrating screening, five-principle Q-marker evaluation, and uniform-design-driven multi-component deconvolution. Brain-to-serum (B/S) ratios were used as semi-quantitative indices of blood-brain barrier penetration. The five candidates were additionally quantified in serum and brain by validated UPLC-QQQ-MS/MS, and their contents were determined in three batches of JWYN. Candidate Q-markers were validated in oxygen-glucose deprivation (OGD) and glutamate (MSG)-induced excitotoxicity models in SH-SY5Y cells using cell-viability, reactive oxygen species (ROS), and Western blot assays.\nA total of 300 compounds across 30 structural classes were identified. Among 143 absorbed constituents, 129 were detected in serum, 106 in brain tissue, and 92 in both compartments. Five brain-penetrating compounds including 2,3,5,4'-tetrahydroxystilbene-2-O-β-D-glucoside (THSG), tanshinone IIA, ginsenoside Re, 3-n-butylphthalide (NBP), and paeoniflorin satisfied all five adapted Q-marker principles. Uniform-design regression pointed to THSG and ginsenoside Re as the principal neuroprotective contributors. Their binary combination (TG-Re) restored cell viability to 87.6%, significantly outperforming edaravone (70.0%; p < 0.05). TG-Re also attenuated ROS elevation and restored the synaptic proteins PSD95 and synaptophysin. Consistent neuroprotection by TG-Re was further confirmed in a glutamate-induced excitotoxicity model.\nTHSG and ginsenoside Re were identified as the candidate neuroprotective Q-markers of JWYN. Notably, this brain-exposure-anchored triple-strategy offers a transferable paradigm for the discovery of quality markers in neuroactive traditional Chinese medicine formulae.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "구오이 이뇌 과립의 신경보호 Q-marker 발견: 뇌 노출 기반 화학-노출-효과 전략",
       "publication_types": [
         "Journal Article"
@@ -508,7 +632,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43160455/",
       "abstract": "Danggui Shaoyao San (DSS) is a traditional Chinese medicine formula used in prescriptions intended to promote blood circulation and regulate fluid metabolism. Previous experimental work suggests renoprotective effects, but changes in the glomerular endothelial glycocalyx (EG) have received limited attention.\nTo investigate the effects of DSS on proteinuria and glycocalyx-associated changes in adriamycin (ADR)-induced nephrotic syndrome (NS) (ADR-NS), with particular attention to heparanase (HPSE).\nMale rats with ADR-NS received DSS, prednisone acetate, or sulodexide for four weeks. Urinary protein, serum biochemical indices, renal morphology, and glycocalyx-related markers were assessed. Complementary experiments used DSS-containing serum (DSS-S) in primary rat glomerular endothelial cells (GEnCs) and a human endothelial-podocyte glomerulus-on-a-chip (GOAC) system. Outcomes were evaluated by biochemical assays, microscopy, ELISA, western blotting, and RT-qPCR.\nDSS-treated rats showed lower urinary protein excretion and improvements in several biochemical and renal morphological indices relative to ADR alone. These changes were accompanied by lower renal HPSE expression, higher Syndecan-1(SDC-1)expression, and changes in urinary glycocalyx-associated markers. DSS-S altered soluble EG-related markers in primary rat GEnCs and inflammatory and cellular readouts in perfused endothelial-podocyte co-cultures. Responses varied across endpoints and doses; a uniform dose-response relationship was not established.\nLower proteinuria following DSS treatment coincided with changes consistent with glomerular EG preservation and lower HPSE expression in experimental NS. The findings support further investigation of EG remodeling in the response to DSS, but do not establish direct HPSE inhibition, HPSE-dependent mediation, or restoration of selective filtration in the GOAC system.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "당귀작약산이 아드리아마이신 유발 신증후군에서 단백뇨를 줄이는 효과와 사구체 내피 글리코칼릭스 개선의 연관성",
       "publication_types": [
         "Journal Article"
@@ -547,7 +671,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43160454/",
       "abstract": "Acanthopanax senticosus (Rupr. et Maxim.) Harms (syn. Eleutherococcus senticosus), a well-known traditional Chinese medicine, is documented to tonify qi, activate blood circulation, and ameliorate forgetfulness and mental fatigue. Its roots and rhizomes have been clinically used for centuries for symptoms associated with qi-blood deficiency, including dizziness and cognitive impairment. Polysaccharides represent one major bioactive constituent from this medicinal plant. Although polysaccharides of Acanthopanax senticosus (ASP) exhibit documented neuroprotective potential, their precise molecular mechanisms against cerebral ischemia-reperfusion injury (CIRI) remain poorly defined. CIRI is a major secondary pathological complication following ischemic stroke, contributing to global disability and mortality and hindering neurological recovery after vascular recanalization. The ferritinophagy-ferroptosis axis mediated by nuclear receptor coactivator 4 (NCOA4) plays a pivotal role in driving neuronal damage during CIRI.\nTo investigate the neuroprotective effects of ASP against CIRI and its underlying molecular mechanism, with a focus on the ferritinophagy-ferroptosis signaling axis.\nQuantitative proteomics combined with systematic in vivo and in vitro assays were performed using the middle cerebral artery occlusion/reperfusion (MCAO/R) rat model, oxygen-glucose deprivation/reoxygenation (OGD/R) neuronal model, and Erastin-induced ferroptosis cell model.\nASP markedly mitigated neuronal injury in vivo, an effect accompanied by altered ferritinophagy-related molecular profiles and partial restoration of neuronal iron homeostasis. Functional cellular assays further indicated that ASP modulates FTH1 turnover in an NCOA4-associated manner and rescues erastin-triggered ferroptotic damage in vitro.\nCollectively, these findings indicated that ASP confers neuroprotection against CIRI accompanied by alterations in NCOA4-associated ferritinophagy-driven and ferroptosis-related molecular profiles. This work provided preclinical experimental evidence indicating that ASP may serve as a candidate for further preclinical investigation targeting ischemic stroke.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "오가피 유래 다당류가 대뇌 허혈-재관류 손상을 완화하며 NCOA4 관련 페리티노파지와 철 항상성 변화와 연관됨",
       "publication_types": [
         "Journal Article"
@@ -586,7 +710,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43154213/",
       "abstract": "Abelmoschus manihot (L.) Medicus is a medicinal plant in the Malvaceae family. In traditional Chinese medicine, its dried corolla has the effects of clearing heat and detoxifying and promoting diuresis to relieve strangury, and is commonly used to treat kidney and bladder related disorders. Hyperoside (Hyp), a major bioactive flavonoid glycoside in A. manihot (L.), has antioxidant, anti-inflammatory, and renoprotective effects and has shown protective potential against kidney injury induced by various factors. Zearalenone (ZEN) is a common mycotoxin in livestock and poultry feed that can cause damage to multiple organs, including the kidneys, but effective interventions remain limited. Whether Hyp can alleviate ZEN-induced kidney injury in pigs remains unclear.\nThis study aimed to investigate whether Hyp alleviates ZEN-induced renal injury in pigs and to explore the underlying molecular mechanisms.\nThis study combined in vivo and in vitro experiments. A pig model of renal injury was established by oral gavage of ZEN (8 mg/kg). To evaluate the protective effect of Hyp, Hyp (2.5 mg/kg) was administered by oral gavage. Histopathological changes and oxidative stress levels in pig kidney tissues were examined by H&E staining, Masson staining, Sirius red staining, DHE staining, and transmission electron microscopy (TEM). Integrated network pharmacology and bioinformatics analyses were used to screen the core potential targets of Hyp. Molecular docking and cellular thermal shift assay (CETSA) were used to validate the binding of Hyp to SRC. Immunofluorescence, Western blotting, and quantitative real-time PCR (qRT-PCR) were used to detect the expression levels of indicators related to mitophagy, mitochondrial dynamics, necroptosis, and fibrosis in pig kidney tissues and PK-15 cells, so as to clarify the molecular mechanism by which Hyp alleviates ZEN-induced renal injury in pigs.\nHyp significantly ameliorated ZEN-induced renal fibrosis in pigs. Further studies showed that Hyp alleviated ZEN-induced necroptosis and mitochondrial dysfunction. Notably, we found that Hyp directly binds to SRC. Pharmacological intervention targeting SRC significantly attenuated ZEN-induced necroptosis and renal fibrosis, whereas FUNDC1 silencing markedly attenuated the protective effect mediated by Hyp. These findings indicate that SRC/FUNDC1-mediated mitophagy plays a critical role in Hyp-mediated protection against ZEN-induced renal fibrosis in pigs.\nHyp alleviated ZEN-induced necroptosis and mitochondrial dysfunction by modulating the SRC-FUNDC1 axis and restoring FUNDC1-mediated mitophagy. This study provides a mechanistic basis for the potential application of Hyp in alleviating mycotoxin-induced kidney injury in livestock.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "황속에서 유래한 하이페로사이드가 SRC/FUNDC1 경로 매개 미토파지를 조절해 돼지의 제랄레논 유발 신장 섬유화를 완화한다",
       "publication_types": [
         "Journal Article"
@@ -625,7 +749,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143163/",
       "abstract": "Classical traditional Chinese medicine (TCM) formulas and medicinal materials prescribed for forgetfulness, cognitive decline, and frailty are widely studied to clarify how their preparations preserve neural integrity and late-life function.\nTo critically evaluate the potential of TCM interventions to mitigate age-related functional decline and neurodegeneration-related injury using Caenorhabditis elegans as an experimental platform.\nSearches across five databases through 11 July 2026 yielded a 229-report register (184 core or mixed TCM reports). Interventions were appraised by botanical provenance, preparation chemistry, dose design, phenotypic outcomes, and causal mechanistic tests, alongside independent dual coding of 40 sampled reports.\nDiverse TCM formulas, extracts, and constituents extend ordinary lifespan within defined concentration windows, although survival gains and acute stress resistance do not uniformly predict late-adult motor or cognitive preservation. Across disease models, active preparations mitigate toxin-induced deficits in dopaminergic and gamma-aminobutyric acid systems, modulate acetylcholinesterase activity and serotonin-challenge responses, and attenuate muscle amyloid-β, polyglutamine, or α-synuclein proteotoxicity. Improved redox balance and mitochondrial function commonly accompany these phenotypic benefits. Furthermore, mutant and RNA interference tests implicate insulin/insulin-like growth factor 1, mitogen-activated protein kinase, or autophagy-lysosome signaling in specific longevity and neuroprotective outcomes in an endpoint- and preparation-dependent manner.\nTCM preparations offer promising leads against age-related functional decline and proteotoxic neurodegeneration. Advancing these candidates requires pairing chemically defined preparations and concentration-response designs with causal genetic tests matched to the responding tissue and function.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "선충 Caenorhabditis elegans에서 항노화와 신경보호를 위한 전통중의학: 민족약리학적 기원과 기전 근거를 연결한 비판적 고찰",
       "publication_types": [
         "Journal Article",
@@ -667,7 +791,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143162/",
       "abstract": "Peiyuan tongnao capsule (PTC) is a traditional Chinese medicine oral preparation approved by the national medical products administration (NMPA) in June 2002 for improving neurological function in the recovery phase of ischemic stroke, with good therapeutic effects; however, its mechanism is still unclear.\nImmunomodulation plays a crucial role in neural remodeling during the recovery phase of cerebral ischemia. This study aimed to investigate whether immunomodulation is a potential therapeutic target through which PTC promotes long-term neurological recovery.\nWe evaluated the effect of PTC on long-term neurological recovery after cerebral ischemia using a mouse transient middle cerebral artery occlusion (tMCAO) model and administering PTC by gavage daily for 28 days. Single-nucleus RNA sequencing (snRNA-seq) and metabolomics were used to explore the potential mechanisms of PTC.\nPTC reduced ipsilateral brain tissue loss, alleviated neuronal damage, and alleviated cognitive impairment in mice. snRNA-seq showed that PTC regulated immune responses in brain-resident immune cells, including Trem2+ microglia and brain border cells. Notably, PTC also regulated cell-cell communication of these cells related to synaptic function and immune response signaling pathways. Immunofluorescence staining showed that PTC improved synaptic function and promoted a shift of Trem2+ microglia and brain border cells toward an anti-inflammatory phenotype. Furthermore, metabolomics showed that lipid metabolism was closely associated with PTC-mediated regulation of immune response and the enhancement of synaptic plasticity.\nOur study highlights that regulating brain resident immune cells is a potential therapeutic target for improving long-term neurological recovery after cerebral ischemia, and provides evidence supporting the clinical application of PTC.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "Peiyuan tongnao 캡슐이 Trem2+ 미세아교세포와 뇌 경계 세포를 재조정해 허혈성 뇌손상 후 장기 회복을 촉진한다: 다중오믹스 분석",
       "publication_types": [
         "Journal Article"
@@ -706,7 +830,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085600/",
       "abstract": "Xanthium strumarium L. has long been used in traditional Chinese medicine and shows anti-inflammatory potential; whether its aqueous extract ameliorates psoriasis-like skin inflammation and which fractions are responsible remain unclear.\nTo determine whether the aqueous extract of Xanthium strumarium ameliorates imiquimod (IMQ)-induced psoriasis-like inflammation, identify its active fractions, and characterize their pharmacological features.\nAn IMQ-induced psoriasis-like mouse model was used. The aqueous extract was separated by LH-20 gel chromatography into five fractions (XA1-XA5). Activity was screened using zebrafish survival and tail amputation-induced neutrophil recruitment assays; active fractions were then evaluated in IMQ-treated mice by PASI-like scoring, histology, Ki67 staining, cytokine detection, proteomic and transcriptomic analyses, LC-MS/MS, and western blotting.\nThe aqueous extract alleviated IMQ-induced psoriasis-like lesions. Zebrafish screening and subsequent mouse experiments identified XA4 and XA5 as the main active fractions. Both reduced epidermal hyperplasia, keratinocyte proliferation, and inflammatory infiltration, and lowered IL-17, IL-23, IL-6, IL-1β, and TNF-α relative to IMQ. Both showed IL-17 signaling enrichment and lower p-mTOR and Raptor, with additional AMPK-related proteomic changes after XA5. LC-MS/MS revealed distinct chemical profiles.\nThe aqueous extract ameliorated IMQ-induced psoriasis-like lesions, and XA4 and XA5 were identified as its principal active fractions with partially overlapping IL-17- and AMPK-mTOR-related molecular changes. These findings advance the understanding of X. strumarium from crude-extract to fraction-resolved pharmacology.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "Xanthium strumarium L.의 수성 추출물과 활성 분획이 imiquimod 유발 건선 유사 피부염을 IL-17 및 AMPK-mTOR 관련 변화와 함께 개선함",
       "publication_types": [
         "Journal Article"
@@ -745,7 +869,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234371/",
       "abstract": "Thermal stimulation and transdermal moxibustion-origin compounds (TMOCs) represent two indispensable effectors of moxibustion, wherein TMOCs penetrate the skin and act on local tissues. Owing to their distinct physical and biochemical properties, thermal and chemical moxibustion effects have long been investigated independently. This review integrates these two core components to establish a holistic mechanistic framework for moxibustion therapy. We first elaborate the thermal-mediated signaling cascades involving transient receptor potential (TRP) channels and the HSF1/HSP stress system. We then summarize current evidence confirming the tissue deposition and compound-specific pharmacological activities of TMOCs following moxibustion intervention. Finally, we elucidate potential crosstalk mechanisms linking heat stimulation and TMOC bioavailability, including compound release, cutaneous penetration, molecular sensing, and cellular stress responses. Existing data supports the concurrent action of thermal and chemical inputs and identifies multiple convergent signaling nodes. Nevertheless, direct evidence illustrating how thermal cues modulate local TMOC exposure or how TMOCs reshape cellular thermal responses remains insufficient in moxibustion research. Integrating thermal and chemical stimuli within a unified biological paradigm provides a refined, testable framework to decipher the multilevel mechanisms underlying moxibustion efficacy.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "뜸 치료를 이해하기 위한 열과 화학을 넘어선 새로운 생물학적 프레임워크",
       "publication_types": [
         "Journal Article"
@@ -784,7 +908,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43235225/",
       "abstract": "Tachycardia is a risk factor for cardiovascular dysfunction. Our previous studies have confirmed that electroacupuncture (EA) at Neiguan acupoint (PC6) alleviates stress-induced tachycardia, and that this effect involves modulation of neuronal activity in the dorsomedial hypothalamus (DMH). However, the neural pathway through which the DMH mediates the effects of EA at PC6 on stress-induced tachycardia remains unclear. Here, we explored whether a pathway from the dorsal peduncular cortex (DP) to the DMH, via corticotropin-releasing factor (CRF) signaling, contributes to the ameliorative effect of EA at PC6 on stress-induced tachycardia.\nAn immobilization stress rat model was established to induce tachycardia. Electrocardiogram (ECG) was recorded to analyze heart rate (HR). Viral tracing techniques were employed to map the pathway from DP CRFergic neurons to the DMH (DPCRF-DMH) and to determine its cardiac innervation. Immunofluorescence staining was used to label c-Fos for detecting neuronal activity. High-performance liquid chromatography-mass spectrometry (HPLC-MS) was used to measure the CRF level in the DMH. Real-time quantitative polymerase chain reaction (qPCR) and Western blots were used to assess the expression of CRF receptors in the DMH. Chemogenetic approaches were applied to modulate DMH-projecting CRFergic neurons in the DP. Pharmacological methods were used to block CRF receptors within the DMH.\nCRFergic neurons in the DP project to the DMH and innervate the heart to regulate cardiac function. EA at PC6 alleviates stress-induced tachycardia and stress-associated increases in the activity of both DMH-projecting DP CRFergic neurons and DMH neurons, as well as in the CRF levels and the expression of CRF type 1 receptor (CRFR1) and CRF type 2 receptor (CRFR2) in the DMH. Chemogenetic inhibition of DMH-projecting CRFergic neurons in the DP reduces stress-induced tachycardia. However, this inhibition does not affect HR in stressed rats following EA at PC6. Similarly, while blockade of CRF receptors in the DMH also attenuates stress-induced tachycardia, it does not influence HR in stressed rats after EA at PC6.\nOur findings indicate that CRFergic transmission from the DP, acting on CRFR1 and CRFR2 in the DMH, contributes to stress-induced tachycardia, and mediates the ameliorative effect of EA at PC6 on this cardiovascular response.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "DPCRF-DMH 경로가 스트레스 유발 빈맥에 대한 PC6 전침의 개선 효과에 기여한다",
       "publication_types": [
         "Journal Article"
@@ -865,8 +989,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43236464/",
       "abstract": "Comorbid insomnia disorder and major depressive disorder are common and mutually reinforcing conditions associated with greater symptom severity, poorer quality of life and more complex clinical management. Prefrontal-limbic circuit dysfunction-particularly altered functional coupling between the amygdala and dorsolateral prefrontal cortex (dlPFC)-has been proposed as a candidate neural correlate of this comorbidity, but direct evidence from patients with the comorbid condition remains limited. Acupuncture has been reported to improve sleep quality and depressive symptoms in some clinical trials, and preliminary neuroimaging and preclinical findings suggest that it may modulate large-scale brain networks and prefrontal-limbic activity. However, whether acupuncture specifically alters amygdala-dlPFC functional connectivity in comorbid insomnia and depression has not been tested in adequately powered clinical studies. In this hypothesis-driven narrative review, we synthesise human clinical and neuroimaging evidence, animal and preclinical findings, and evidence from other disorders to develop a testable circuit-based model. No systematic search, formal study selection, risk-of-bias assessment or meta-analysis was performed; references were selected for conceptual relevance. We hypothesise that acupuncture may be associated with altered amygdala-dlPFC functional coupling and broader multi-node prefrontal-limbic dynamics, potentially influencing the reciprocal relationship between emotional and sleep disturbance.",
       "first_seen": "2026-12-24 23:29:33 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
-      "title_ko": "",
+      "last_seen": "2026-12-25 23:26:52 UTC",
+      "title_ko": "불면-우울 공병에서 침 치료와 편도체-배외측 전전두피질 연결성: 가설 중심 서술적 고찰",
       "publication_types": [
         "Journal Article",
         "Review"
@@ -876,18 +1000,18 @@
       "clinical_applicability": "낮음",
       "priority": "보류",
       "safety_flags": [],
-      "summary_status": "missing",
+      "summary_status": "complete",
       "summary": {
-        "question": "",
-        "methods": "",
-        "results": "",
-        "clinical_takeaway": "",
-        "limitations": "",
+        "question": "침 치료가 불면-우울 공병에서 편도체와 배외측 전전두피질의 기능적 연결성에 영향을 줄 수 있는지 평가하고자 했다.",
+        "methods": "불면-우울 공병의 회로 기반 모델을 제시한 가설 중심 서술적 고찰로, 체계적 검색이나 정식 메타분석은 시행하지 않았다.",
+        "results": "직접 검증된 임상 근거는 부족하지만, 침 치료가 편도체-dlPFC 기능적 결합과 전전두-변연계 네트워크를 조절할 가능성이 제안되었다.",
+        "clinical_takeaway": "불면과 우울이 동반된 환자에서 침 치료의 잠재적 신경회로 기전은 흥미롭지만, 임상 적용 근거는 아직 충분히 확립되지 않았다.",
+        "limitations": "체계적 문헌검색과 비뚤림 평가가 없고, 제시된 결론은 가설적 수준에 머문다.",
         "pico": {
-          "p": "",
-          "i": "",
-          "c": "",
-          "o": ""
+          "p": "불면장애와 주요우울장애가 공존하는 환자",
+          "i": "침 치료",
+          "c": "명확한 정보 없음",
+          "o": "편도체-dlPFC 기능적 연결성 및 수면·우울 증상"
         }
       },
       "categories": [
@@ -906,7 +1030,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43233351/",
       "abstract": "Chronic salpingitis is a major cause of pain and infertility, underscoring the need for novel therapeutic strategies. While standard treatments have limitations, Traditional Chinese Medicine provides a multi-target alternative. This study aimed to evaluate the efficacy of Modified Xuefu Zhuyu Decoction (MXZD) in a rabbit model of chronic salpingitis and examined its interaction with the TGF-β1/Smads/CTGF pathway.\nChronic salpingitis was induced by bilateral intraoviductal inoculation with a mixed bacterial suspension. Beginning 20 days after inoculation, rabbits received saline, MXZD at 6.88 or 13.76 g crude drug/kg/day, SB431542, or moxifloxacin for four weeks. Control rabbits underwent saline inoculation. Five rabbits per group were used for serum cytokine measurements and oviductal tissue analyses, and five additional rabbits per group underwent mating for pregnancy assessment.\nCompared with controls, untreated model rabbits exhibited epithelial detachment, inflammatory cell infiltration, increased collagen deposition, and higher serum concentrations of tumour necrosis factor α, interleukin 1β, and interleukin 6. MXZD treatment reduced serum cytokine concentrations and was associated with less histological injury and collagen deposition. Oviductal levels of TGF-β1, Smad2, Smad3, Smad4, and CTGF were also lower after MXZD treatment. Pregnancy was observed in 4/5 control rabbits, 0/5 untreated model rabbits, 1/5 low-dose MXZD rabbits, and 3/5 high-dose MXZD rabbits.\nIn this rabbit model, MXZD alleviated chronic salpingitis‑related inflammation and fibrosis and improved pregnancy outcomes. These beneficial effects were associated with downregulation of the TGF‑β1/Smads/CTGF signalling pathway.",
       "first_seen": "2026-12-23 23:44:14 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "변형 혈부축어탕이 TGF-β1/Smads/CTGF 신호경로를 통해 토끼 만성 난관염을 완화한다",
       "publication_types": [
         "Journal Article"
@@ -989,7 +1113,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43231594/",
       "abstract": "",
       "first_seen": "2026-12-23 23:44:14 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "",
       "publication_types": [
         "Journal Article"
@@ -1028,7 +1152,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43231079/",
       "abstract": "This study aimed to investigate the effects of electroacupuncture (EA) at ST36, GB34, ST25 and LR14 on sphincter of Oddi dysfunction (SOD) induced by a high-cholesterol (HC) diet in rabbits.\nWe induced SOD in rabbits through an 8-week HC diet and established four experimental groups: a normal control group, an untreated model group (HC), an EA-treated model group (EA) and a sham EA-treated model group receiving stimulation at sites not corresponding to traditional acupuncture point locations (SEA). Changes in sphincter of Oddi (SO) pressure were assessed through SO manometric measurements, and the expression levels of nuclear factor (NF)-κB p65, NF-κB p50, stem cell factor (SCF), c-Kit, and α-actin were analyzed by immunohistochemistry and Western blotting.\nLong-term HC feeding significantly elevated serum cholesterol levels. The untreated model group exhibited higher SO baseline pressure compared with controls, while the EA-treated group showed a significant reduction in SO baseline pressure compared with the model group. Immunohistochemical analysis revealed that c-Kit expression in SO tissue increased by 50% in EA versus HC groups. In addition, NF-κB p65/p50, SCF, c-Kit and α-actin levels showed reductions in both HC and SEA groups compared with controls, which revealed that EA treatment restores expression of these proteins to near-normal levels.\nEA at ST36, GB34, ST25 and LR14 effectively ameliorated diet-induced SOD by upregulating the NF-κB/SCF/c-Kit/α-actin axis for interstitial cells of Cajal regeneration and smooth muscle coordination.",
       "first_seen": "2026-12-23 23:44:14 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "전침이 c-Kit 발현 조절을 통해 고콜레스테롤 식이로 유발된 오디괄약근 기능장애를 완화한다",
       "publication_types": [
         "Journal Article"
@@ -1349,7 +1473,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43230165/",
       "abstract": "The effect of adjunctive acupuncture on disability after acute subcortical infarction remains uncertain. This trial will compare Shi's Xingnao Kaiqiao acupuncture plus conventional therapy with conventional therapy alone. Neuroimaging and prediction analyses will examine associations with recovery as exploratory objectives.\nThis prospective, two-center, assessor-blinded exploratory randomized controlled trial will recruit 120 patients aged 18 to 80 years with a first-ever single subcortical infarction involving the basal ganglia or corona radiata. Participants will be randomized 1:1 to Shi's Xingnao Kaiqiao acupuncture plus conventional therapy or conventional therapy alone. Acupuncture will be given once daily, five days per week for four weeks. The primary outcome is the full modified Rankin Scale (mRS; 0-6) at 90 days after stroke onset, analyzed using proportional odds regression. Secondary clinical assessments will include the National Institutes of Health Stroke Scale and modified Barthel Index at four weeks and 90 days. Resting-state functional MRI will be obtained at baseline and four weeks. Neuroimaging and outcome prediction analyses will be exploratory, and prediction performance will be evaluated by internal validation.\nThe trial will provide a preliminary estimate of the effect of adjunctive acupuncture on 90-day disability. Exploratory analyses will examine cortical network changes and evaluate candidate predictors of recovery. Any prediction model will require independent validation.\nITMCTR2025002097.",
       "first_seen": "2026-12-23 23:44:14 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "기저핵 또는 방사관을 침범한 급성 피질하경색에서 Shi's Xingnao Kaiqiao 침법의 보조 치료: 다기관 무작위대조시험 프로토콜",
       "publication_types": [
         "Journal Article"
@@ -1428,7 +1552,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43226984/",
       "abstract": "",
       "first_seen": "2026-12-22 23:51:25 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "",
       "publication_types": [
         "Letter"
@@ -1467,7 +1591,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43226149/",
       "abstract": "Anorectal pain disorders, previously known as functional anorectal pain (FARP) and still commonly referred to as such in surgical literature, involve chronic or recurring pain in the anus and rectum without any identifiable organic cause. Due to the non-specific nature of the symptoms, these disorders are often overlooked and mistaken for surgical conditions. This review summarizes the diagnostic approach and stepwise management of these disorders, focusing on the questions that colorectal surgeons frequently encounter: which patients do not require surgery, which might potentially benefit from it, which procedure to choose, and what to expect afterward. Diagnosis relies on a detailed patient history, digital rectal examination, and the Rome V criteria, supplemented selectively by anorectal manometry with balloon expulsion testing, dynamic imaging, electromyography, and endoscopy. In levator ani syndrome, physiological testing helps identify those most likely to benefit from biofeedback therapy.Management begins with conservative measures. Biofeedback is a key component. Acupuncture, either alone or in combination with biofeedback, may offer additional benefits, although the evidence is limited and suggests positive effects on anxiety and quality of life. Pharmacotherapy and local injections are considered secondary options with limited evidence. When conservative therapy is unsuccessful, neuromodulation remains an investigational approach. Surgery is not a reliable treatment for levator ani syndrome or unspecified anorectal pain without a defined structural abnormality. It should only be considered in cases with clearly defined structural abnormalities, as outcomes for primarily functional disorders are often poor, and operative failure should prompt a return to conservative care rather than further intervention. The overall quality of the evidence is low, and much of the surgical literature focuses on obstructed defecation rather than pain.",
       "first_seen": "2026-12-22 23:51:25 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "항문직장 통증 장애: 진단, 단계적 치료, 수술 적응증과 중단 시점에 대한 대장항문외과의 관점",
       "publication_types": [
         "Journal Article",
@@ -1709,7 +1833,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43225209/",
       "abstract": "Chronic eczematous dermatitis is a common inflammatory skin disorder characterised by persistent pruritus, lichenification, and a chronic or recurrent disease course. It encompasses conditions such as chronic eczema and neurodermatitis, both of which can substantially impair patients' quality of life. In traditional Chinese medicine, fire-needling acupuncture has long been used for the treatment of these conditions. However, high-quality clinical evidence supporting its efficacy remains limited. To address this gap, we designed a single-centre randomised controlled trial to compare the efficacy of the Digital Electric Fire-needling Acupuncture Device (EFNA) with topical halometasone cream in patients with chronic eczematous dermatitis.\nThis study is a single-centre, prospective, randomised, two-arm, parallel-controlled trial involving patients with chronic eczematous dermatitis. Eligible participants will first be stratified according to disease type, namely chronic eczema or neurodermatitis. Within each stratum, participants will be randomly assigned in a 2:1 ratio to either the treatment group or the control group. Participants will receive a 4-week treatment regimen with either EFNA or topical halometasone cream, followed by a 4-week follow-up period. The primary outcome will be the EASI score at week 4, analysed as the between-group difference adjusted for baseline EASI using analysis of covariance (ANCOVA). Secondary outcomes will include the target lesion area and severity score, pruritus visual analogue scale (VAS) score, Dermatology Life Quality Index (DLQI) score, skin hydration, sebum content, elasticity and pH, Hamilton Anxiety Rating Scale score, Hamilton Depression Rating Scale score, dermoscopic features of the target lesion, and the incidence of adverse events.\nThis study has been approved by the Ethics Committee of Dongzhimen Hospital Affiliated with Beijing University of Chinese Medicine (approval number: 2023DZMEC-562-02). Written informed consent will be obtained from all participants before enrolment. The trial will be conducted in accordance with the Declaration of Helsinki and its subsequent amendments. The findings of this study will be disseminated through publication in a peer-reviewed journal.\nChiCTR2400082503.",
       "first_seen": "2026-12-22 23:51:25 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "만성 습진성 피부염에서 디지털 전기 화침 침구 장치의 유효성: 무작위 대조시험 프로토콜",
       "publication_types": [
         "Journal Article"
@@ -1752,7 +1876,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219585/",
       "abstract": "To explore the improving effect of electroacupuncture (EA) at Shenting (GV24) and Baihui (GV20) points on sleep-disordered rats and its molecular mechanism of regulating the PGC-1α/NRF1/TFAM signaling pathway.\nSPF-grade SD rats were randomly divided into the control group, model group, estazolam group, EA group, and EA + PGC-1α inhibitor group, with 10 rats in each group. Sleep disorder was induced by p-chlorophenylalanine (PCPA). The body weight of rats was observed, and sleep indicators were detected by the righting reflex test; H&E staining and Nissl staining were used to observe hippocampal pathological changes and neuronal damage, and transmission electron microscopy was used to observe mitochondrial ultrastructure; the expression of NLRP3, levels of inflammatory factors and neurotransmitters, activity of mitochondrial respiratory chain complex Ⅰ, and protein expressions of PGC-1α, NRF1, and TFAM in the PGC-1α/NRF1/TFAM pathway were detected.\nCompared with the control group, the model group showed decreased body weight, shortened sleep duration, obvious hippocampal pathological damage, enhanced inflammatory response, abnormal mitochondrial function and neurotransmitter levels, and down-regulated protein expressions of the PGC-1α/NRF1/TFAM pathway (P < 0.05). Compared with the model group, the above indicators in the estazolam group and EA group were significantly improved (P < 0.05), and some indicators in the EA group were better than those in the estazolam group (P < 0.05). At the same time, PGC-1α inhibitor SR-18292 could significantly weaken the therapeutic effect of EA (P < 0.05).\nEA at Shenting (GV24) and Baihui (GV20) points can effectively improve the insomnia-like behavior phenotype of rats and reduce hippocampal damage, and its mechanism may be related to regulating the PGC-1α/NRF1/TFAM pathway, improving mitochondrial function, and inhibiting neuroinflammation.",
       "first_seen": "2026-12-22 01:29:15 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "전침은 PGC-1α/NRF1/TFAM 신호경로 조절을 통해 쥐의 수면장애를 완화한다",
       "publication_types": [
         "Journal Article"
@@ -1793,7 +1917,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43222308/",
       "abstract": "Migraine remains a challenging neurological disorder with limited therapeutic options and frequent side effects associated with conventional pharmacotherapy. Acupuncture has shown promising clinical efficacy in migraine management; its mechanism is believed to involve central serotonergic (5-HT) modulation, yet real-time and in situ monitoring of 5-HT dynamics in the living brain during acupuncture remains technically challenging. To address this gap, we fabricated a Cu2+-doped hydrogen-bonded organic framework-based microelectrode (CFE/CNT-COOH/Cu@PFC-1), which exhibited excellent selectivity toward 5-HT and outstanding anti-biofouling capability against protein adsorption in complex biological media. In vivo measurements in the dorsal raphe nucleus further enabled reliable and sensitive detection of 5-HT with a low detection limit of 32.9 nM, allowing continuous monitoring of 5-HT fluctuations in episodic and chronic migraine models. The monitoring results revealed that acupuncture at LR3 differentially regulates 5-HT levels, with a rapid but transient increase in episodic migraine and a sustained recovery in chronic migraine, which correlates with distinct analgesic and neuromodulatory effects. This work demonstrates the great potential of the hydrogen-bonded organic frameworks in improving the selectivity, sensitivity, and anti-fouling capability of microelectrodes, while in situ and in real time revealing the dynamic changes of 5-HT and the therapeutic mechanism during acupuncture at the microscopic level.",
       "first_seen": "2026-12-22 01:29:15 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "편두통 침 치료 기전을 밝히기 위한 수소결합 유기 프레임워크 기반 미세전극",
       "publication_types": [
         "Journal Article"
@@ -1872,7 +1996,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43220450/",
       "abstract": "This Perspective aims to share the opportunities, challenges, and lessons learned from 8 embedded pragmatic clinical trials (ePCTs) evaluating non-drug pain interventions, including physical therapy, acupuncture, individual or group-based mind-body therapies, transcutaneous electrical nerve stimulation therapy, Tai Chi mind-body approaches, chiropractic, and telehealth exercise programs with particular emphasis on enhancing interest-holder engagement by targeting mutually relevant challenges and goals. Principal Investigators and key personnel from the 8 trials, in collaboration with leaders from the National Institutes of Health Pragmatic Trials Collaboratory, identified cross-cutting themes and insights during the clinical embedding and deployment of non-drug pain interventions across diverse geographic regions, health care systems, and service modalities. We provide illustrative examples of opportunities, challenges, and corresponding solutions from each of the 8 trials. ePCTs generate highly translatable evidence that can accelerate the adoption of effective non-drug pain interventions in real-world settings. Beyond producing research findings, ePCTs often create added value by strengthening relationships among patients, clinicians, health systems, community organizations, and policy stakeholders. Trial resources and expertise can help expand access to evidence-based care for rural, underserved, and other hard-to-reach populations while enhancing local clinical capacity. This engagement with patients, care providers, clinicians, and health care systems can promote lasting change that extends beyond the study period, creating a win-win for researchers, patients and their communities. However, significant challenges remain in securing sustained stakeholder engagement and securing long-term organizational support including ongoing commitment from health care system leadership particularly in the face of competing priorities and resource constraints. The conduct of ePCTs evaluating non-drug pain interventions can enhance the reach, integration and sustainability of evidence-based therapies across a variety of settings, including primary and specialty care, community health, orthopedic practices, and acute care hospitals. By engaging patients, clinicians (including physical therapists and other rehabilitation providers), administrators, policymakers, and community partners throughout the research process, these ePCTs can foster conditions that support continued implementation and broader dissemination beyond the duration and confines of the clinical trial. Recognizing and intentionally cultivating these added-value opportunities may increase the long-term impact and sustainability of pragmatic trials while improving pain care for diverse populations.",
       "first_seen": "2026-12-22 01:29:15 UTC",
-      "last_seen": "2026-12-24 23:29:33 UTC",
+      "last_seen": "2026-12-25 23:26:52 UTC",
       "title_ko": "비약물 통증 중재를 위한 실용적 임상시험: 가치와 지속가능성 향상의 기회",
       "publication_types": [
         "Journal Article"
@@ -1898,125 +2022,6 @@
       },
       "categories": [
         "침구/전침"
-      ]
-    },
-    {
-      "id": "pmid-43219287",
-      "pmid": "43219287",
-      "doi": "10.1002/ptr.70565",
-      "title": "Study on the Effects of Salt-Processed Psoraleae Fructus on Bone Metabolism-Related Indicators in Osteoporotic Mice and Associated Mechanisms Based on Dynamic Component-Efficacy Associations.",
-      "journal": "Phytotherapy research : PTR",
-      "pub_date": "2026-12-21",
-      "authors": "Zhou J, Wang B, Li H, Guan D, Men Z, Liu Z et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219287/",
-      "abstract": "This study aimed to identify associations between compositional changes and efficacy from the perspective of component-efficacy relationships. Changes in the potential bone metabolism-related effects of Psoraleae Fructus before and after salt processing were examined alongside preliminary evidence from chemical composition, pharmacodynamics, and metabolomics. The potential processing mechanism was also explored to provide a reference for research on the processing mechanisms of traditional Chinese medicine. In vitro components and in vivo tissue distribution were analyzed via high performance liquid chromatography and ultra-high performance liquid chromatography coupled with quadrupole time-of-flight tandem mass spectrometry. Serum metabolomics and osteoporotic mouse models assessed organ indices and bone biomarkers. Differential features were identified using t-tests, while Pearson correlation and partial least squares regression constructed a component-efficacy network. Nine characteristic markers were preliminarily identified. Renal concentrations of psoralen (PSO) and isopsoralen (IPSO) were higher after salt processing. Nineteen putatively annotated differential metabolites were screened. Compared with the raw product, the salt-processed product was associated with changes in organ indices, serum bone-turnover and related biochemical markers, and the femoral dry-to-wet ratio, suggesting changes in bone metabolic status. However, direct evidence of bone phenotype from micro-CT and histomorphometry was lacking and requires further validation. Correlations were observed among chemical components, putatively annotated metabolites, and efficacy indicators, and a predictive \"component-efficacy\" network was constructed. Salt processing optimized the chemical composition of Psoraleae Fructus. At the sampling time point, renal concentrations of PSO and IPSO were higher, and the endogenous metabolic profile had changed. These changes were associated with the measured efficacy-related indicators. A research approach based on \"component-efficacy\" associations was established to investigate the potential salt-processing mechanism of Psoraleae Fructus, providing a reference for studies of the processing mechanisms of Traditional Chinese medicines.",
-      "first_seen": "2026-12-22 01:29:15 UTC",
-      "last_seen": "2026-12-22 23:51:25 UTC",
-      "title_ko": "골다공증 마우스에서 염제 보골지의 골대사 관련 지표와 작용기전 연구",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "염제한 보골지가 골다공증 마우스의 골대사 관련 지표에 어떤 변화를 보이는지와 그 성분-효능 연관성을 규명하고자 했다.",
-        "methods": "고성능액체크로마토그래피와 질량분석으로 성분과 조직 분포를 분석하고, 골다공증 마우스와 혈청 대사체 분석으로 골지표를 평가한 뒤 상관분석과 PLS 회귀로 성분-효능 네트워크를 구축했다.",
-        "results": "염제 후 보골지는 성분 조성이 최적화되었고 PSO와 IPSO의 신장 농도 및 내인성 대사체 프로파일과 골대사 관련 지표가 함께 변화했다.",
-        "clinical_takeaway": "본 연구는 염제가 보골지의 화학 성분과 대사체, 일부 골대사 지표를 변화시킬 수 있음을 시사하지만, 실제 골형태학적 근거는 부족해 해석에 주의가 필요하다.",
-        "limitations": "micro-CT와 조직형태학적 검증이 없어 직접적인 골 표현형 근거가 부족하다.",
-        "pico": {
-          "p": "골다공증 마우스",
-          "i": "염제한 Psoraleae Fructus",
-          "c": "생보골지",
-          "o": "골대사 관련 지표와 혈청 대사체 변화"
-        }
-      },
-      "categories": [
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-43218036",
-      "pmid": "43218036",
-      "doi": "10.1016/j.jep.2026.122827",
-      "title": "Baicalein ameliorates IBS-D via the intestinal PPARγ-LXRα/β-AREG axis to maintain epithelial homeostasis.",
-      "journal": "Journal of ethnopharmacology",
-      "pub_date": "2026-12-20",
-      "authors": "Ji HY, Wang R, Ding C, Du K, Liu X, Diao J et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218036/",
-      "abstract": "Scutellaria baicalensis Georgi (family Lamiaceae), commonly known as Huang Qin, is a medicinal herb whose dried root has been traditionally used in traditional Chinese medicine for clearing heat and drying dampness, purging fire and detoxification, and for treating damp-heat dysentery, diarrhea and other intestinal disorders. Baicalein, a major bioactive flavonoid in S. baicalensis, has demonstrated therapeutic efficacy in preclinical models of diarrhea-predominant irritable bowel syndrome (IBS-D). However, the precise mechanism by which baicalein acts on the intestinal epithelium remains incompletely characterized, and its low oral bioavailability suggests that its therapeutic effects may involve local actions within the intestinal tract. These considerations provide the ethnopharmacological rationale for investigating baicalein as an intestinal epithelial targeting agent in IBS-D.\nThis study aimed to determine whether baicalein ameliorates IBS-D from a novel perspective by directly targeting intestinal epithelial PPARγ to remodel epithelial homeostasis and restore barrier integrity, and to define the mechanisms responsible.\nTherapeutic effects were evaluated in an IBS-D rat model through behavioral tests, histopathological examination, and in vivo intestinal permeability assays. Untargeted metabolomics and metagenomics were performed to profile systemic metabolic and gut microbial alterations. A mouse colonic organoid model of IBS-D was innovatively established to assess the direct regulation of epithelial proliferation, apoptosis, and barrier function by baicalein. Molecular docking, luciferase reporter assays, cellular thermal shift assay (CETSA) and drug affinity responsive target stability (DARTS) were employed to validate PPARγ as a direct binding target; RT-qPCR and Western blotting were used to decipher the downstream repair mechanisms.\nBaicalein significantly alleviated diarrheal symptoms, visceral hypersensitivity, and comorbid depressive-like behaviors in IBS-D rats, while restoring colonic barrier integrity, reducing epithelial permeability, and reversing gut microbiota dysbiosis and metabolic disturbances. Mechanistically, baicalein directly bound to and activated intestinal PPARγ, which in turn initiated the LXRα/β-AREG axis. The secreted AREG engaged EGFR and induced its phosphorylation, promoting epithelial proliferation and suppressing apoptosis.\nThese findings demonstrate that baicalein ameliorates IBS-D by activating the intestinal PPARγ-LXRα/β-AREG pathway to maintain epithelial homeostasis, providing a modern pharmacological rationale for the traditional use of S. baicalensis in treating diarrhea-related disorders.",
-      "first_seen": "2026-12-22 01:29:15 UTC",
-      "last_seen": "2026-12-22 23:51:25 UTC",
-      "title_ko": "백출근의 바이칼레인이 장 상피 PPARγ-LXRα/β-AREG 축을 통해 IBS-D를 개선한다",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "Clinical study",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [],
-      "summary_status": "complete",
-      "summary": {
-        "question": "바이칼레인이 과민성장증후군 설사형(IBS-D)에서 장 상피 항상성을 회복해 증상을 완화하는지 평가했다.",
-        "methods": "IBS-D 랫드 모델과 쥐 결장 오가노이드에서 행동검사, 조직검사, 장 투과성 평가, 오믹스 분석, 분자결합 검증과 발현 분석을 시행한 전임상 연구다.",
-        "results": "바이칼레인은 IBS-D 증상과 장 점막 장벽 손상을 완화했으며, 장 상피 PPARγ를 직접 활성화해 LXRα/β-AREG-EGFR 경로를 통해 상피 증식과 생존을 촉진했다.",
-        "clinical_takeaway": "황금 유래 성분인 바이칼레인이 IBS-D의 장 장벽 및 상피 항상성에 작용할 가능성을 시사하지만, 임상 적용은 추가 검증이 필요하다.",
-        "limitations": "설명은 주로 동물과 오가노이드 전임상 자료에 근거해 인간 환자에서의 효능과 안전성은 명확하지 않다.",
-        "pico": {
-          "p": "IBS-D 랫드 모델 및 결장 오가노이드",
-          "i": "바이칼레인",
-          "c": "명확한 정보 없음",
-          "o": "설사 증상, 내장 과민성, 장 장벽 기능, 상피 증식/사멸"
-        }
-      },
-      "categories": [
-        "한약/본초"
-      ]
-    },
-    {
-      "id": "pmid-43218034",
-      "pmid": "43218034",
-      "doi": "10.1016/j.jep.2026.122835",
-      "title": "Sagacious Confucius' Pillow Elixir ameliorates cognitive impairment by regulating NLRP3 through the autophagy and ubiquitin-proteasome pathways.",
-      "journal": "Journal of ethnopharmacology",
-      "pub_date": "2026-12-20",
-      "authors": "Li S, Song M, Hao Z, Bu Y, Li W, Zhao Z et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218034/",
-      "abstract": "In traditional Chinese medicine, mild cognitive impairment (MCI) is commonly associated with the accumulation of phlegm-turbidity, kidney deficiency, and disturbance of the mind. Sagacious Confucius' Pillow Elixir (SCPE) is a traditional Chinese medicinal formula documented in ancient Chinese medical texts that comprises four medicinal ingredients in equal proportions: Yuanzhi (Polygala tenuifolia Willd.), Shichangpu (Acorus tatarinowii Schott), Guijia (Testudinis Carapax et Plastrum), and Longgu (Os Draconis). Traditionally, SCPE is believed to tonify the kidney, resolve phlegm-turbidity, and calm the mind and has been used primarily to treat forgetfulness. In clinical practice, SCPE has been used as an adjunctive treatment for MCI. However, the precise pharmacological mechanisms underlying its therapeutic effects on MCI remain poorly understood.\nThis study aimed to elucidate the mechanisms by which SCPE exerts its therapeutic effects on MCI by inhibiting NLRP3 inflammasome-driven pyroptosis via the autophagy-ubiquitin-proteasome pathway.\nPrevious studies demonstrated that SCPE at 4.6 g/kg/day was effective in SAMP8 mice. SAMP8 mice were used as an animal model of MCI, with selected groups receiving stereotaxic intracerebral injections of an adeno-associated virus overexpressing Nlrp3. SAMR1 mice served as controls. SCPE was administered for 28 days. Behavioral performance was assessed using nesting, novel object recognition, and Y-maze tests, while hippocampal injury was evaluated through histological, immunofluorescence, and ultrastructural examinations. High-performance liquid chromatography coupled with high-resolution mass spectrometry was employed to characterize the chemical profile of SCPE. In vitro, SH-SY5Y cells treated with lipopolysaccharide, nigericin, and VX-765 and 293T cells expressing wild-type or K496R-mutant NLRP3 were used to investigate cellular injury and NLRP3 regulation following pharmacological modulation of autophagy and proteasomal inhibition. Changes in NLRP3 and proteins associated with autophagy and ubiquitination were analyzed using Western blotting, co-immunoprecipitation, and cycloheximide chase assays.\nChemical profiling yielded 89 putatively annotated compounds, including tenuifolin and β-asarone. SCPE attenuated neuronal death in the hippocampal CA1 and CA3 regions of SAMP8 mice and enhanced autophagic and ubiquitin-proteasome-mediated degradation. Mechanistically, SCPE reduced the protein levels of NLRP3, a key component of the NLRP3 inflammasome, through autophagy- and ubiquitin-proteasome-dependent mechanisms. SCPE promoted autophagy in neuronal cells, at least in part, by inhibiting the PI3K/AKT/mTOR signaling pathway. In the 293T overexpression system, the K496R mutation attenuated the SCPE-induced reduction in NLRP3 protein levels, enhancement of the NLRP3-CBL-B interaction, and increase in NLRP3-associated K48-linked ubiquitination, suggesting that K496 contributes to SCPE-mediated regulation of NLRP3 in this cellular system. Furthermore, the autophagy and ubiquitin-proteasome pathways exhibited potentially complementary and compensatory effects, possibly mediated by p62. Together, these pathways may constitute a coordinated degradation system that maintains neuronal homeostasis.\nOverall, SCPE modestly ameliorated cognitive impairment in SAMP8 mice. Mechanistically, SCPE reduced NLRP3 protein levels through the autophagy and ubiquitin-proteasome pathways, thereby suppressing NLRP3 inflammasome activation and attenuating neuronal death. These findings suggest that SCPE is a potential therapeutic candidate for MCI.",
-      "first_seen": "2026-12-22 01:29:15 UTC",
-      "last_seen": "2026-12-22 23:51:25 UTC",
-      "title_ko": "성자공자침액이 자가포식 및 유비퀴틴-프로테아좀 경로를 통해 NLRP3를 조절하여 인지장애를 개선한다",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_type": "Safety",
-      "evidence_level": "중간",
-      "clinical_applicability": "보통",
-      "priority": "참고",
-      "safety_flags": [
-        "interaction"
-      ],
-      "summary_status": "complete",
-      "summary": {
-        "question": "SCPE가 경도인지장애에서 NLRP3 염증소체 관련 기전을 통해 인지기능을 개선하는지 평가했다.",
-        "methods": "SAMP8 마우스와 세포모델에서 SCPE를 투여하고 행동검사, 조직학적 분석, 단백질 발현 분석으로 자가포식·유비퀴틴-프로테아좀 경로와 NLRP3 변화를 조사했다.",
-        "results": "SCPE는 SAMP8 마우스의 인지장애를 일부 완화하고 해마 신경세포 사멸을 줄였으며, 자가포식과 유비퀴틴-프로테아좀 분해를 통해 NLRP3 단백질을 낮췄다.",
-        "clinical_takeaway": "동물·세포 연구 수준에서 SCPE의 경도인지장애 보조치료 가능성이 시사되지만, 임상적 효능과 안전성은 추가 검증이 필요하다.",
-        "limitations": "동물 및 세포실험 결과이므로 사람 MCI에 대한 효과와 안전성을 직접 결론내릴 수 없다.",
-        "pico": {
-          "p": "SAMP8 마우스 및 세포모델의 경도인지장애/신경손상",
-          "i": "Sagacious Confucius' Pillow Elixir(SCPE) 투여",
-          "c": "SAMR1 대조군 및 비처치/기전조작 조건",
-          "o": "인지기능, 해마 신경세포 손상, NLRP3 단백질과 자가포식·유비퀴틴-프로테아좀 관련 지표"
-        }
-      },
-      "categories": [
-        "한약/본초"
       ]
     }
   ]
